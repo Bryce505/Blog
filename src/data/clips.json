@@ -1,5 +1,134 @@
 [
   {
+    "source": "x",
+    "month": "2026-11",
+    "title": "Claude 终极入门指南：100 小时实测，一篇讲透",
+    "clippedAt": "2026-11-29 07:41",
+    "publishedAt": "2026-03-06",
+    "priority": "中",
+    "keywords": [
+      "Claude",
+      "提示工程",
+      "Claude Code",
+      "Cowork",
+      "模型选择",
+      "AI 工作流"
+    ],
+    "summary": "作者结合一年多的使用经验和上百小时的实测，系统梳理了 Claude 的全套用法。文章先对比 Claude 与 ChatGPT 的产品哲学差异：前者直接帮你做，后者告诉你怎么做；然后依次讲订阅档位（免费、Pro、Max）、三段式提示公式（场景、任务、规则）、上下文管理习惯、Sonnet、Opus、Haiku 三款模型的选用原则，以及连接器、Chrome 扩展、自定义样式、Projects、研究模式等基础功能；也介绍了 Claude Code、Cowork、Skills、插件等高级工具。结论是：判断一个人是否真会用 Claude，标准是看他有没有把它从「问答工具」变成「工作流的一部分」。",
+    "insights": [
+      "Claude 与 ChatGPT 的本质差异不在模型智力，而在产品设计哲学：一个替你执行，一个给你步骤。",
+      "三段式提示公式（场景、任务、规则）能超越 90% 的用户，因为大多数人失败在提示词而非模型。",
+      "模型选择遵循「先 Sonnet，不够用换 Opus，小事用 Haiku」，选错模型比写错提示词更浪费资源。",
+      "Extended Thinking 的真正价值在于质检，而非炫技。推理链路公开后，哪一步有漏洞一眼就能看出来。"
+    ],
+    "verdict": "内容覆盖全面、实操建议可信，但多是功能罗列与已知观点的整合，缺少独到论证，适合作为入门速查而非精读材料。",
+    "url": "https://x.com/yanhua1010/status/2029748928091148665?a=jpW1WK10-Bf_j5R4b7c&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-11/Claude_%E7%BB%88%E6%9E%81%E5%85%A5%E9%97%A8%E6%8C%87%E5%8D%97%EF%BC%9A100_%E5%B0%8F%E6%97%B6%E5%AE%9E%E6%B5%8B%EF%BC%8C%E4%B8%80%E7%AF%87%E8%AE%B2%E9%80%8F-148665.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-11",
+    "title": "Google AI 会员隐藏额度接入 Antigravity 的 4 个工具",
+    "clippedAt": "2026-11-29 07:40",
+    "publishedAt": "2026-11-25",
+    "priority": "中",
+    "keywords": [
+      "Google AI 会员",
+      "Colab CLI",
+      "Antigravity",
+      "MCP",
+      "云抵扣金",
+      "额度变现"
+    ],
+    "summary": "作者称 Google AI Pro/Ultra 会员每月附带的 Colab 计算单元（A100）、$10–$100 谷歌云抵扣金、Flow 积分和 5–30TB Drive 空间，多数人从未使用就过期。他给出 4 个可接入 Antigravity 的命令行/MCP 工具：官方 Colab CLI 直接拉起云端 A100 跑脚本；Google Developer Program 激活云抵扣金调用 Gemini 与 GCP 接口；开源 gflow-cli 调 Veo 拍视频、Nano Banana 生图；官方 gws CLI 读写 Drive、Gmail、Docs。主张在一个对话框内闭环完成算力、接口、生成与存储。",
+    "insights": [
+      "订阅制 AI 会员的真实价值常藏在附赠的计算额度和云抵扣金里，未使用即作废，属于最容易被忽略的隐性收益。",
+      "把官方 CLI 封装成 MCP 工具挂进 Agent，可让「算力调度—API 调用—内容生成—文件存储」在单一对话窗口内闭环，省去网页端来回切换。",
+      "Colab 计算单元按需拉起、跑完自动销毁，是低成本获取 A100 做一次性任务的思路。",
+      "此类「白嫖清单」需自行核验：额度数值、地区可用性和 CLI 稳定性都可能与描述不符。"
+    ],
+    "verdict": "工具清单具体可操作、附了官方仓库链接，有实用价值；但表述带营销腔（「白送」「榨干」），额度数字未给出处，需自行验证后再动手。",
+    "url": "https://x.com/mingzi206/status/2125600991924142405?a=yVEFIpTiDOsF4Dkfkl4&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-11/Google_AI_%E4%BC%9A%E5%91%98%E9%9A%90%E8%97%8F%E9%A2%9D%E5%BA%A6%E6%8E%A5%E5%85%A5_Antigravity_%E7%9A%84_4_%E4%B8%AA%E5%B7%A5%E5%85%B7-142405.md"
+  },
+  {
+    "source": "weixin",
+    "month": "2026-11",
+    "title": "默沙东发表《自然》",
+    "clippedAt": "2026-11-28 19:19",
+    "publishedAt": "2026-11-28",
+    "priority": "高",
+    "keywords": [
+      "多肽合成",
+      "NCPS",
+      "混合酸酐活化",
+      "2,6-二甲基吡啶",
+      "PMI",
+      "连续流合成"
+    ],
+    "summary": "多肽药合成长期依赖C到N固相化学法，需反复保护/脱保护，溶剂与废弃物负担重。默沙东联合康龙化成、合全药业模仿核糖体N到C组装，开发出无保护氨基酸的连续N到C合成法（NCPS）：以廉价DMBCl生成混合酸酐活化，2,6-二甲基吡啶起三重调控作用：加速酸酐生成、抑制恶唑酮消旋、消除副产物干扰；DMBCl优先酰化N端（>35:1），过量试剂自校正互淬抑制过加成。该体系兼容20种天然及N-甲基化、D型、大位阻非天然氨基酸，差向异构≤1.0%。八肽连续七步偶联仅一次分离，PMI降至42；地加瑞克分离次数减少约十倍，司美格鲁肽片段外消旋<0.1%；流动合成仪单步偶联不足1小时。",
+    "insights": [
+      "模仿核糖体N到C方向、直接用无保护氨基酸组装，从原理上绕开固相合成的反复保护/脱保护，是工艺范式而非改良。",
+      "突破点不在新试剂本身，而在2,6-二甲基吡啶的多重调控加过量试剂自校正互淬，同时压住消旋与过加成两个老问题。",
+      "经济性主要来自后处理：地加瑞克分离次数降约十倍、PMI仅19/AA，说明评价工艺应看分离次数与过程质量强度而非只看收率。",
+      "模块化流动合成仪把单步偶联压到1小时内、实验室通量8 kg/天，为放大提供降低批次报废风险的路径。"
+    ],
+    "verdict": "《自然》原创方法学，附PMI、分离次数、通量等工业化量化指标，对多肽与工艺化学读者信息密度高；非相关领域可只读摘要。",
+    "url": "https://mp.weixin.qq.com/s/M-FJNmfrNP9q4UA3ktcKTQ",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/2026-11/%E9%BB%98%E6%B2%99%E4%B8%9C%E5%8F%91%E8%A1%A8%E3%80%8A%E8%87%AA%E7%84%B6%E3%80%8B-M-FJNm.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-11",
+    "title": "Google 官方 20 个 Agent 仓库清单",
+    "clippedAt": "2026-11-28 15:44",
+    "publishedAt": "2026-11-27",
+    "priority": "低",
+    "keywords": [
+      "Google Agent 生态",
+      "ADK",
+      "A2A 协议",
+      "MCP 工具",
+      "Agent Skills"
+    ],
+    "summary": "作者鼓吹把 Gemini 4 Neon 的 /swarm 从“裸跑”升级成完整工程团队，列出 20 个 Google 系开源仓库，并按用途分组：对话与 SDK（gemini-cli、cookbook、gemini-skills）、构建 agent（adk-python、agents-cli、agent-starter-pack）、员工技能（agent-skills、Google skills、stitch-skills）、编排与协议（ax、A2A、agentmesh、genkit）、工具（chrome-devtools-mcp、mcp-toolbox、langextract、mantis）。建议先只上 3 个：gemini-cli 对话、adk-python 构建、agent-skills 补技能，再让 Antigravity 判断项目真正需要哪些。结尾引流到其长文。",
+    "insights": [
+      "作者的核心主张不是模型更强，而是给模型配齐 harness（终端、框架、技能、工具）才榨得出性能。",
+      "仓库按“对话—构建—技能—编排—工具”分层，是可复用的 agent 技术栈心智模型。",
+      "落地建议是渐进式：先接 3 个核心仓库，而不是一次性堆 20 个。",
+      "清单本身是资源索引，真正的操作方法被留在外链长文里。"
+    ],
+    "verdict": "本质是带强营销口吻的仓库罗列加引流帖，没有原创论证或可操作方法，只适合当书签收藏而非精读。",
+    "url": "https://x.com/0xMovez/status/2126337525581050102?a=FV-K6MxMM7czLZe_6dg&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-11/Google_%E5%AE%98%E6%96%B9_20_%E4%B8%AA_Agent_%E4%BB%93%E5%BA%93%E6%B8%85%E5%8D%95-050102.md"
+  },
+  {
+    "source": "weixin",
+    "month": "2026-11",
+    "title": "从 /grill-me 到 PStack，他构建了自己的AI循环工作流",
+    "clippedAt": "2026-11-28 12:45",
+    "publishedAt": "2026-11-03",
+    "priority": "高",
+    "keywords": [
+      "智能体工作流",
+      "上下文工程",
+      "塑形（Shaping）",
+      "pstack",
+      "herdr",
+      "验证驱动"
+    ],
+    "summary": "Damian Galarza 一年来工作流的更新：从只用 Claude Code 变成 Claude Code、Codex、Pi 三套框架并用，靠终端复用器 herdr 统一调度。智能体可自行建工作树，启动并提示其他智能体，还能把部分任务卸载到本地 DGX Spark 上的模型。上下文来源除代码库外，还经 MCP/CLI 接入 Linear 工单、Sentry 生产错误、Fireflies 会议记录和 Notion/Obsidian 笔记。核心是四段循环：塑形，用 Matt Pocock 的 grilling 技能把问题追问成规格和纵向切片工单；构建，用 pstack 的 23 个执行手册和 24 条原则，不做长计划；评审，由六个专家智能体从不同视角审查，并独立核实每条发现；发布，用 conventional-commits 和堆叠式 PR。结论是工具会换但工作形状不变。",
+    "insights": [
+      "工具每年都在换，可迁移的是工作的形状：喂好上下文、把问题塑形清楚、让智能体自证正确，这三点在任何框架里都成立。",
+      "塑形与计划模式不同：塑形是在谈“怎么做”之前先无情访谈、确认问题被理解，做得好就几乎不需要计划模式；pstack 因此刻意不带计划技能，认为规格即代码。",
+      "验证是委派的前提：只有每个智能体都能证明自己的改动有效，编排者才敢分发工作；评审也设核实闸门，未核实的推测性发现一律丢弃。",
+      "代码库是智能体最可靠的记忆，它会照抄既有模式，所以纠错应尽量往代码推：先用架构让错误不可能发生，再用静态分析，最后才是规则和技能。"
+    ],
+    "verdict": "这是一份有具体工具、技能命名和可操作步骤的一线工作流复盘，给出了可迁移的方法论（塑形、验证、四段循环），并非泛泛的 AI 编程观点重复。",
+    "url": "https://mp.weixin.qq.com/s/-H_c1TpLWmOBlhF6jgMGMg",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/2026-11/%E4%BB%8E_grill-me_%E5%88%B0_PStack%EF%BC%8C%E4%BB%96%E6%9E%84%E5%BB%BA%E4%BA%86%E8%87%AA%E5%B7%B1%E7%9A%84AI%E5%BE%AA%E7%8E%AF%E5%B7%A5%E4%BD%9C%E6%B5%81--H_c1T.md"
+  },
+  {
     "source": "weixin",
     "month": "2026-11",
     "title": "CDE - 生物制品稳定性研究的意义及挑战",
