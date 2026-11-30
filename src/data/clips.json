@@ -2,6 +2,254 @@
   {
     "source": "x",
     "month": "2026-11",
+    "title": "50本成功人士书单：低成本跃迁",
+    "clippedAt": "2026-11-29 19:07",
+    "publishedAt": "2026-11-28",
+    "priority": "低",
+    "keywords": [
+      "书单",
+      "名人推荐",
+      "认知提升",
+      "阅读方法",
+      "成功学"
+    ],
+    "summary": "文章列出50本所谓由盖茨、芒格、巴菲特、贝佐斯、库克长期推荐的书，按思维模型与决策、商业创业、历史文明、科学认知、自我成长五类各10本，每本配一句推荐语，并给出先读前10本、每月精读2本的执行方案。论据主要是名人背书与简短断言，缺少具体来源核验和内容展开；结论是读这些书能实现低成本人生跃迁。",
+    "insights": [
+      "书单的分类框架可作选书索引，但“成功人士都在读”的权威背书无法逐一验证，不宜当作可靠推荐。",
+      "每本书仅有一句点评，信息密度偏低，更多是标签化概括而非可操作的读书笔记。",
+      "“先读前10本、每月2本”的节奏有可执行性，但“读书等于低成本人生跃迁”是营销化的因果承诺。"
+    ],
+    "verdict": "这是典型的名人书单拼盘加焦虑营销，缺少来源核验、独到观点和深入解读，实用价值主要在书目索引而非文章本身。",
+    "url": "https://x.com/DtDt666/status/2126511265204109338?a=PgQSZqlZt0WZv6xu6nQ&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-11/50%E6%9C%AC%E6%88%90%E5%8A%9F%E4%BA%BA%E5%A3%AB%E4%B9%A6%E5%8D%95%EF%BC%9A%E4%BD%8E%E6%88%90%E6%9C%AC%E8%B7%83%E8%BF%81-109338.md"
+  },
+  {
+    "source": "weixin",
+    "month": "2026-11",
+    "title": "LC-MS/MS 六个电压参数，到底在\"压\"什么？（配图深度版）",
+    "clippedAt": "2026-11-29 18:27",
+    "publishedAt": "2026-10-29",
+    "priority": "中",
+    "keywords": [
+      "LC-MS/MS",
+      "电压参数优化",
+      "碰撞能量CE",
+      "去簇电压DP",
+      "方法转移",
+      "离子源"
+    ],
+    "summary": "文章沿离子从喷雾到检测器的路径，逐一拆解 LC-MS/MS 六个电压：IS（喷雾电离）、DP/Fragmentor/锥孔电压（去簇兼防源内裂解）、CE（碰撞能量）、EP（入口聚焦）、CXP（碰撞室出口聚焦）、CEM（检测器增益）。作者强调这些参数没有通用默认值：IS 应\"能低则低\"，因为流速和极性会反向影响它，SCIEX 新离子源建议以 250 V 步进在更低区间优化；DP 在不同型号上位置甚至被取消（7500 改由 QJet 与 IQ0 压差去簇）；CE 影响最大且曲线峰顶尖锐，必须精调，而 DP 曲线有较宽平台、容错大。文中给出 SCIEX/Agilent/Waters 三家叫法对照、各型号典型优化范围与文献数据（同一平台上不同化合物最优锥孔电压 10–32 V），最后总结五步优化法、单针多 CE 高通量技巧和\"按症状查电压\"的排查表。",
+    "insights": [
+      "六个电压串成一条离子传输流水线，方法不稳往往不是样品问题，而是某一环电压失配，可按\"喷雾→进样→聚焦→碎裂→出射→检测\"逐段定位。",
+      "IS 并非固定 5500 V，原则是\"在信号不损失前提下能低则低\"——电压过高会同时抬高噪声和源内裂解；且新一代离子源的工作电压整体低于旧款，方法转移时直接套用会失准。",
+      "DP 与 CE 的优化曲线性格不同：DP 有较宽平台、可粗调；CE 峰顶尖锐、偏一点响应就掉，因此 CE 才应精调并取峰顶。",
+      "电压最优值是逐化合物、逐仪器型号确定的，没有全局默认值，必须把每条优化曲线存档，避免用 A 机经验套 B 机；仪器整体灵敏度下滑时先怀疑 CEM 老化而非前级电压。"
+    ],
+    "verdict": "内容是把分散的参数知识整合成一条排查链路，三家叫法对照表和\"症状→电压→动作\"排查表对做方法开发的人实用，但整体仍属常规参数科普，缺少原创实验或新观点，非质谱实操者读来收益有限。",
+    "url": "https://mp.weixin.qq.com/s/PT-PNH6kf8iQ1y8vKRnsxA",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/2026-11/LC-MSMS_%E5%85%AD%E4%B8%AA%E7%94%B5%E5%8E%8B%E5%8F%82%E6%95%B0%EF%BC%8C%E5%88%B0%E5%BA%95%E5%9C%A8%E5%8E%8B%E4%BB%80%E4%B9%88%EF%BC%9F%EF%BC%88%E9%85%8D%E5%9B%BE%E6%B7%B1%E5%BA%A6%E7%89%88%EF%BC%89-PT-PNH.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-11",
+    "title": "Google One 隐藏免费订阅档被挖出",
+    "clippedAt": "2026-11-29 17:14",
+    "publishedAt": "2026-11-28",
+    "priority": "中",
+    "keywords": [
+      "Google One",
+      "隐藏订阅SKU",
+      "iOS请求改写",
+      "薅羊毛",
+      "账号撤销风险"
+    ],
+    "summary": "作者称 GitHub 上有项目研究 Google One 的订阅 SKU，通过改写 iOS 端请求，让 Google One 加载隐藏套餐，列表中包含 Pro 免费 18 个月、15 个月、12 个月档，以及 Ultra 首月 0 美元；工具已更新到 v8.0.0，并做了本地切换界面，无需手动改代码。作者也提醒：SKU 存在不代表账号有领取资格，能弹出免费价格也不保证后续不被撤销，安装第三方证书、开启 HTTPS 解密还有安全风险。",
+    "insights": [
+      "Google One 后台存在大量未公开的订阅 SKU（18、15、12 个月免费档），说明促销配置按渠道和地区高度碎片化。",
+      "客户端请求可改写、服务端只按 SKU 校验，反映订阅体系对客户端可信边界的依赖较薄弱。",
+      "「能看到 SKU」与「有资格领取」、「显示免费」与「不被追回」是三件不同的事，薅羊毛的实际收益极不确定。",
+      "为省订阅费而安装第三方证书并开启 HTTPS 解密，安全成本可能高于收益。"
+    ],
+    "verdict": "给出了具体工具、原理和风险提示，比纯转发有信息量，但本质仍是薅羊毛信息分享，成功率不可验证，实操门槛与风险需自行承担。",
+    "url": "https://x.com/JamesDa55049936/status/2126609795301908508?a=hPgD3PzSnK4TAQ2WcKo&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-11/Google_One_%E9%9A%90%E8%97%8F%E5%85%8D%E8%B4%B9%E8%AE%A2%E9%98%85%E6%A1%A3%E8%A2%AB%E6%8C%96%E5%87%BA-908508.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-11",
+    "title": "老程序员教你如何用好 AI 重构提示词",
+    "clippedAt": "2026-11-29 14:04",
+    "publishedAt": "2026-11-28",
+    "priority": "中",
+    "keywords": [
+      "AI 重构",
+      "提示词",
+      "架构治理",
+      "技术债",
+      "Vibe Coding"
+    ],
+    "summary": "作者认可卡兹克那份「架构降熵」提示词的价值，但提醒直接整段丢给 AI 会跑偏，并给出四条实操建议：把重构议题拆开、逐项迭代，避免 AI 注意力分散；在独立分支上先试跑，再挑出有价值的部分合并；注意工程原则之间（DRY、YAGNI、解耦）会互相冲突，需要人来决定取舍；明确删旧代码还是保兼容，AI 倾向于新写一套，再包一层兼容旧代码，结果两套逻辑长期并存。结论：AI 时代更需要人来划定边界、多做判断，架构可直接照抄优秀开源仓库。",
+    "insights": [
+      "重构提示词不应整段执行，一次只推进一个痛点并保留文档，否则 AI 注意力分散、产出失焦。",
+      "工程原则彼此冲突（DRY vs YAGNI、高内聚 vs 解耦），缺少业务判断力的 AI 会左右互搏，取舍必须由人拍板。",
+      "AI 为求稳最爱「新写一套优雅实现再包兼容层」，结果技术债不减反增，删旧代码需人类明确授权。",
+      "与其打磨提示词，不如直接照抄优秀开源仓库的架构，这是更高效率的路径。"
+    ],
+    "verdict": "对使用 AI 做代码重构的人有实操价值，四条经验来自实践，但属于经验补充而非系统方法论。",
+    "url": "https://x.com/hylarucoder/status/2126566152314978733?a=ls4DqqGd7kgqLJxIe94&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-11/%E8%80%81%E7%A8%8B%E5%BA%8F%E5%91%98%E6%95%99%E4%BD%A0%E5%A6%82%E4%BD%95%E7%94%A8%E5%A5%BD_AI_%E9%87%8D%E6%9E%84%E6%8F%90%E7%A4%BA%E8%AF%8D-978733.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-11",
+    "title": "Antigravity自定义Agent暗涨4倍额度",
+    "clippedAt": "2026-11-29 14:03",
+    "publishedAt": "2026-11-28",
+    "priority": "中",
+    "keywords": [
+      "Antigravity",
+      "自定义Agent",
+      "额度倍率",
+      "上下文缓存",
+      "/compact",
+      "成本控制"
+    ],
+    "summary": "作者称 Antigravity 自 1.5.17 起对「自定义 Agent」悄悄按 4 倍额度扣费，GitHub Issue 有人控制变量实测并报 Bug，官方回复「这是故意的」，更新日志未提及，原本能用 4 小时的额度现在 10 分钟耗尽。作者给出三步自救：停用 --agent、.agents 与插件自带的自定义 Agent，切回内置默认 Agent；把规范挪进 AGENTS.md / GEMINI.md，固定流程改写为 Skills；避免超长上下文，常用 /compact 压缩。",
+    "insights": [
+      "计费倍率可能在更新日志之外悄悄调整，成本异常要靠实测数据而非 release notes 判断。",
+      "用 AGENTS.md / GEMINI.md 加 Skills 可以替代自定义 Agent 达到同样的流程约束，同时避开额外扣费倍率。",
+      "超长上下文一旦缓存失效就要全价重算，长会话应主动压缩而不是无限堆叠上下文。",
+      "单一 Issue 与个人实测尚未被广泛复现，结论需自行验证后再据此调整工作流。"
+    ],
+    "verdict": "有具体 Issue 出处和可立即执行的三条省钱操作，实用性强，但属单一个案且带情绪化表述，宜先自行核实倍率再决定是否精读。",
+    "url": "https://x.com/linlin454136/status/2126649952948597203?a=iVZLPXUzuzVIgj-wPnc&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-11/Antigravity%E8%87%AA%E5%AE%9A%E4%B9%89Agent%E6%9A%97%E6%B6%A84%E5%80%8D%E9%A2%9D%E5%BA%A6-597203.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-11",
+    "title": "Google Flow 学习资源合集",
+    "clippedAt": "2026-11-29 13:56",
+    "publishedAt": "2026-11-28",
+    "priority": "低",
+    "keywords": [
+      "Google Flow",
+      "AI 视频生成",
+      "Veo",
+      "提示词技巧",
+      "教程合集"
+    ],
+    "summary": "作者称玩透 Google Flow 基本就掌握了 AI 视频生成，理由是每月赠送 1000 积分、生图不扣费，适合练手做片。帖中列出五个资源：官方入口、Google 官方五条提示词技巧博客、帮助文档、两个 YouTube 教程（入门到角色一致性、进阶电影级工作流）。内容以资源罗列为主，末尾提到该推文由 neon 一键生成。",
+    "insights": [
+      "Flow 的核心优势是免费额度大：每月 1000 积分且生图不计费，适合低成本反复练习。",
+      "学习路径可按官方提示词技巧、帮助文档、YouTube 实操教程的顺序推进，先打基础，再练角色一致性与运镜。",
+      "角色一致性和工作流串联（Veo 与 Nano Banana）是 AI 视频从玩具走向成片的关键能力。"
+    ],
+    "verdict": "只是资源链接罗列，无原创观点或方法细节，收藏链接即可，无需精读。",
+    "url": "https://x.com/aronhouyu/status/2126622129676513573?a=NhP17j7p_aDp5rmcndg&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-11/Google_Flow_%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%BA%90%E5%90%88%E9%9B%86-513573.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-11",
+    "title": "11月28日羊毛汇总与防坑提醒",
+    "clippedAt": "2026-11-29 13:37",
+    "publishedAt": "2026-11-28",
+    "priority": "低",
+    "keywords": [
+      "羊毛汇总",
+      "Gemini",
+      "VPS 避雷",
+      "公益站",
+      "数据泄露"
+    ],
+    "summary": "这是一份社群每日羊毛清单，前半列了 15 条可薅的优惠：谷歌 Ultra 0 元试用恢复、20x 每月 100 美元云赠金、Gemini 美区年付五折、学生转日区、电信 Xing-4.1 限免、多个公益站开放注册，以及 StarStack、云笔记等开源小工具。后半是 13 条防坑：谷歌一折 Ultra 开始清退封号、Gemini 年付刷出 99 却扣 199 且退款被拒、Ultra 额度被薅废、GoDaddy 37.5GB 数据泄露、多家 VPS 和公益站跑路或 pending 不回工单、免费域名跑路、一键翻墙脚本裸奔节点、DeepSeek 因语法错误误删磁盘。整体是资讯罗列，无原创分析。",
+    "insights": [
+      "低价区/一折渠道的 Ultra 账号正在被批量清退，退款也未必到账，贪便宜的成本可能高于省下的钱",
+      "促销价刷得出来不代表扣款价一样，支付页点「继续」前需核对实际扣款金额",
+      "打着公益旗号的 AI 站点已有跑路先例，只试用不充值是最低风险的用法",
+      "让 AI 执行删除类命令前应自己先读一遍语法，误删磁盘的代价远高于省下的时间"
+    ],
+    "verdict": "纯资讯罗列，条目多但每条仅一两句，无分析与方法，价值主要在各条外链本身。",
+    "url": "https://x.com/fanfankp/status/2126490554263371980?a=gQS2jr7EknYzXt-WPjw&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-11/11%E6%9C%8828%E6%97%A5%E7%BE%8A%E6%AF%9B%E6%B1%87%E6%80%BB%E4%B8%8E%E9%98%B2%E5%9D%91%E6%8F%90%E9%86%92-371980.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-11",
+    "title": "转发推荐：Agent 时代的必读文章",
+    "clippedAt": "2026-11-29 13:35",
+    "publishedAt": "2026-11-28",
+    "priority": "低",
+    "keywords": [
+      "转发推荐",
+      "Anthropic",
+      "Agent",
+      "长文链接"
+    ],
+    "summary": "这是一条转发性质的推文：作者说自己认真读了几遍某篇长文，感叹 Anthropic 内部工程师对「人类理解」之深，并附上 @addyosmani 的文章链接。帖子里没有转述文章观点，也没有给出论据或例子，信息只停留在推荐和赞叹。",
+    "insights": [
+      "帖子本身不含可读内容，价值全在外部链接的那篇文章上",
+      "「Anthropic 工程师对人类理解很深」只是主观评价，没提供任何具体论据"
+    ],
+    "verdict": "只是转发链接加情绪化推荐，摘要里没有任何可直接获取的信息，要看内容必须打开原文。",
+    "url": "https://x.com/miles_mazy/status/2126612311381008610?a=Z5zpCv3TiEGnoAg7gUs&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-11/%E8%BD%AC%E5%8F%91%E6%8E%A8%E8%8D%90%EF%BC%9AAgent_%E6%97%B6%E4%BB%A3%E7%9A%84%E5%BF%85%E8%AF%BB%E6%96%87%E7%AB%A0-008610.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-11",
+    "title": "4 个打通多个 Agent 的开源工具",
+    "clippedAt": "2026-11-29 13:28",
+    "publishedAt": "2026-11-28",
+    "priority": "中",
+    "keywords": [
+      "多 Agent 协作",
+      "Skills 同步",
+      "MCP 配置",
+      "开源工具",
+      "远程控制"
+    ],
+    "summary": "作者针对「电脑里同时装了 Antigravity、Claude Code、Codex、WorkBuddy，但配置各自独立、技能要装四遍」的问题，推荐 4 个 GitHub 开源项目：agent-sync 一键同步 5 大工具的 Skills 与 MCP 配置；antigravity-codex 在 Antigravity 内敲 /codex 直接调用 Codex；f5 让多模型在同一任务上并排运行并对比 diff；pocketagents 用手机远程控制本地多个 Agent。最后作者给出按使用场景对应这四个工具的搭配建议。",
+    "insights": [
+      "多个 AI 编程工具并存时，真正的主要成本是配置和技能在不同工具之间互不相通，导致重复维护，而非模型能力本身。",
+      "agent-sync 那类「改一次规则，多个工具同时生效」的统一配置层，比再选一个更强的模型更能节省时间。",
+      "f5 的并排运行和 diff 对比把「选哪个模型」从凭感觉变成看同一任务的实际产出，属于可迁移的评估方法。",
+      "这 4 个工具组合起来形成「配置统一、按需调用、同台评估、远程操控」的互补使用方式，适合有多个 AI 会员的重度用户。"
+    ],
+    "verdict": "这是一份有价值的工具清单，并给出了按场景搭配的建议，但每条只有一句话介绍，也没有实际使用体验或配置细节，因此收藏链接的价值大于精读本文。",
+    "url": "https://x.com/cheery9998/status/2126604762091307065?a=T2BuTxS8NwGW9mn5Nkw&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-11/4_%E4%B8%AA%E6%89%93%E9%80%9A%E5%A4%9A%E4%B8%AA_Agent_%E7%9A%84%E5%BC%80%E6%BA%90%E5%B7%A5%E5%85%B7-307065.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-11",
+    "title": "20个Gemini智能体开源仓库清单",
+    "clippedAt": "2026-11-29 12:03",
+    "publishedAt": "2026-11-28",
+    "priority": "中",
+    "keywords": [
+      "Gemini",
+      "AI Agent",
+      "开源仓库清单",
+      "ADK",
+      "Skills",
+      "MCP"
+    ],
+    "summary": "作者把 Gemini/Antigravity 生态里 20 个 GitHub 仓库按用途分成五类，做成一份清单：基础工具（gemini-cli、cookbook、gemini-skills）、构建 Agent（adk-python、adk-recipes、agents-cli、agent-starter-pack）、专业技能（Addy Osmani 的 agent-skills、google/skills、stitch-skills，以及「大象-金鱼」协作模式仓库）、多 Agent 编排（ax、A2A、agentmesh、genkit）、实用工具（chrome-devtools-mcp、mcp-toolbox、langextract、mantis）。主要依据是各仓库的功能定位和 Star 数。结论是不要一上来全装，建议先以 Antigravity CLI 作为交互入口、adk-python 负责构建、agent-skills 补齐工程能力这三件起步，再把帖子丢给编程智能体，让它按项目需要挑工具。",
+    "insights": [
+      "「大象+金鱼」模式：一个 Agent 保留完整上下文做设计，另一个不带上下文独立审查，用视角差暴露设计漏洞。",
+      "清单类内容的最佳用法不是人工逐个评估，而是丢给编程智能体，让它对照你的项目给出安装建议。",
+      "在 Agent 能力栈里，决定输出质量的往往是 Skills（工程流程规范）这一层，而非模型或框架本身。",
+      "工具选型应遵循最小可用三件套（入口 CLI + 构建框架 + 技能库），再按需扩展，避免一次性堆满依赖。"
+    ],
+    "verdict": "是一份可直接当书签的仓库索引，还给了明确的上手顺序，但除清单和 Star 数外没有原创论证，且部分仓库名与数据需自行核实。",
+    "url": "https://x.com/HeLi8866/status/2126521014733648244?a=WOfUxWua_xW7b-J-2EI&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-11/20%E4%B8%AAGemini%E6%99%BA%E8%83%BD%E4%BD%93%E5%BC%80%E6%BA%90%E4%BB%93%E5%BA%93%E6%B8%85%E5%8D%95-648244.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-11",
     "title": "Claude 终极入门指南：100 小时实测，一篇讲透",
     "clippedAt": "2026-11-29 07:41",
     "publishedAt": "2026-03-06",
