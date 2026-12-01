@@ -1,6 +1,161 @@
 [
   {
     "source": "x",
+    "month": "2026-12",
+    "title": "谷歌Gemini Agent课程中文字幕分享",
+    "clippedAt": "2026-12-01 07:56",
+    "publishedAt": "2026-11-30",
+    "priority": "低",
+    "keywords": [
+      "Gemini",
+      "AI Agent",
+      "Neon",
+      "Antigravity",
+      "课程资源",
+      "GEMINI.md"
+    ],
+    "summary": "这是一条课程资源推荐帖：作者说谷歌推出了一门 1 小时的官方课，讲如何用 Gemini 和 Neon 搭建 AI Agent，还提供了官方 GEMINI.md 文档，据称这份文档汇总了整门课中的 Agent 设计模式，直接粘贴到 Antigravity 就能用。作者自制了中文字幕版，并列出时间轴：核心设计模式、评估体系 Evals、图编排工程、Agent 执行闭环、记忆系统四层级，同时附上 Google Docs 链接。帖中没有展开任何技术细节，内容以引流和分享资料为主。",
+    "insights": [
+      "帖子本身没有原创观点，但作者提供的时间轴可以作为搭建 Agent 的学习路线图：设计模式→Evals→图编排→执行闭环→记忆分层。",
+      "把一整套 Agent 设计模式压缩进 GEMINI.md，便于直接交给编码 Agent 执行，这体现了一种新工作方式：用提示词文档承载架构规范，做脚手架式搭建。",
+      "评估体系（Evals）被排在课程前半程，说明在 Agent 工程中，评估不是附属环节，而是先于实现的基础设施。"
+    ],
+    "verdict": "这条帖子属于资源转发加引流，还夹带夸张措辞，没有实质内容可读；需要时直接看原课程或文档即可，不必花时间精读这条帖子。",
+    "url": "https://x.com/MarkBaii/status/2127224847755292925?a=KDwkI-CYqQ-29T2-rMM&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/%E8%B0%B7%E6%AD%8CGemini_Agent%E8%AF%BE%E7%A8%8B%E4%B8%AD%E6%96%87%E5%AD%97%E5%B9%95%E5%88%86%E4%BA%AB-292925.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "Gemini 4 Neon + Antigravity，拆解最核心的 Orchestrator 与 Swarm 玩法（实战全解）",
+    "clippedAt": "2026-12-01 07:20",
+    "publishedAt": "2026-11-30",
+    "priority": "高",
+    "keywords": [
+      "Antigravity",
+      "Orchestrator",
+      "/swarm",
+      "Subagent",
+      "Gemini 4 Neon",
+      "多模型调度"
+    ],
+    "summary": "作者认为 Google 靠 Gemini 4 Neon 加 Antigravity 的 Orchestrator、Subagent、/swarm 三项能力重回牌桌。关键数据：Neon 每题平均输出 2385 token，一轮花 7.99 美元，反超 Opus 5.5 的 2.74 美元；Orchestrator 让 Neon 只做规划、Hydrogen 执行，成功率接近全程顶级模型，省 24% 额度、快 19%。Subagent 用独立窗口隔离探索产生的冗余上下文，并可通过 MCP 接入本地 Codex 异步审 diff。/swarm 用 Git worktree 物理隔离、共享公告板交接、只读 verifier 交叉核对行号，代价是 4-5 倍额度，只适合能拆成 3-4 个独立目录的大任务。文末给出 AGENTS.md 与 verifier.md 的最小配置和 30 分钟上手流程。",
+    "insights": [
+      "顶级模型贵在判断力而非敲代码：Neon 输出量是 Opus 5.5 的四倍，全程单跑反而更贵，正解是只让它写 Plan。",
+      "省额度的前提是低频切换：跨模型接力要重建 KV Cache，反复报错来回切可能比单模型更烧钱。",
+      "Subagent 与 swarm 的真正价值是上下文隔离，把翻文件、grep 日志的过程保留在子窗口，只回传几百字结论，保持主对话前缀稳定。",
+      "异构模型担任只读 verifier 逐行核对路径与行号，能抓住同模型自写自审时的瞎编问题。"
+    ],
+    "verdict": "给出具体成本数据、缓存机制解释和可直接落地的配置文件与上手流程，信息密度高且可操作，非泛泛评测。",
+    "url": "https://x.com/ai_edisonZ/status/2127305248041754920?a=-_kFJNlkuWJh_R5ocfo&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/Gemini_4_Neon_%2B_Antigravity%EF%BC%8C%E6%8B%86%E8%A7%A3%E6%9C%80%E6%A0%B8%E5%BF%83%E7%9A%84_Orchestrator_%E4%B8%8E_Swarm_%E7%8E%A9%E6%B3%95%EF%BC%88%E5%AE%9E-754920.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "当 Agent 替你工作时，如何保持独立思考？",
+    "clippedAt": "2026-12-01 07:18",
+    "publishedAt": "2026-11-30",
+    "priority": "高",
+    "keywords": [
+      "认知缴械",
+      "理解债",
+      "验证闭环",
+      "监督悖论",
+      "提示词质量",
+      "责任不可外包"
+    ],
+    "summary": "作者提出把人与Agent的关系分三层：认知外包（结果主导权仍在己）、判断让渡（输出直接变输入）、认知缴械（AI产出直接成结论）。滑坡是渐进的：从逐字读，到一目十行，到只看大纲，最终形成“理解债”和“需求债”。他给出可操作的自检问题：提问前先有自己的假设；分清是让AI帮思考还是替思考；设想结论在什么条件下为错；主动让模型扮演反方；敢不敢当着后续维护人的面打赌。验证环节要警惕“测试全绿”的假象，先问它证明了什么、没验证什么，并看原始命令输出而非总结。核心结论：具体工作与多数检查可外包，责任和“做什么、为何做、影响谁、愿付什么代价”不可外包。",
+    "insights": [
+      "认知退化不是一次性决定，而是从逐字读→扫大纲→只看结论的渐进滑坡，每一步都显得合理，因此极难自我察觉。",
+      "“测试全绿”和“排版工整、语气笃定”都不再是质量信号——通过只证明某一维度没错，往往恰恰漏掉了写测试时犯的同一个错。",
+      "人的思考位置从流程中间移到两端：前端写清需求与上下文，末端审查证据与决策，中间的执行可以放心交给Agent。",
+      "监督悖论：审查Agent所需的能力，恰恰是因为过度使用AI而最先退化的那部分，所以必须刻意安排“校准练习”。"
+    ],
+    "verdict": "作者是有实践积累的工程管理者，给出了分层框架、自检清单和具体动作，信息密度高且可立即上手，不是泛泛而谈的AI焦虑文。",
+    "url": "https://x.com/MarkBaii/status/2127214025541050517?a=fIiTiKAQVDUlpEwnuJM&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/%E5%BD%93_Agent_%E6%9B%BF%E4%BD%A0%E5%B7%A5%E4%BD%9C%E6%97%B6%EF%BC%8C%E5%A6%82%E4%BD%95%E4%BF%9D%E6%8C%81%E7%8B%AC%E7%AB%8B%E6%80%9D%E8%80%83%EF%BC%9F-050517.md"
+  },
+  {
+    "source": "weixin",
+    "month": "2026-11",
+    "title": "抗体哪里最容易断裂？IgG CE-NR碎片表征案例",
+    "clippedAt": "2026-11-30 20:07",
+    "publishedAt": "2026-11-30",
+    "priority": "中",
+    "keywords": [
+      "CE-SDS",
+      "IgG碎片",
+      "强制降解",
+      "IdeS酶切",
+      "切割位点",
+      "抗体表征"
+    ],
+    "summary": "文章解读BMS发表于ABC的IgG碎片表征研究，提出一套非还原CE-SDS碎片峰鉴定流程：先用热、酸、碱和糖化等强制降解富集碎片，再通过部分还原、PNGase F脱糖加标、IdeS酶切及胰蛋白酶LC-MS确认片段大小和切割位点。以IgG-A为例，热降解出现p14、p18、p25、p26、p27等峰；结合还原迁移变化和IdeS定位，鉴定出Clip A（Fab区约13–15 kDa重链断裂）、Clip B（铰链区）和Clip C（Fc区），并比较IgG1/2/3/4的共性。结论是铰链区和Fab区是常见断裂热点，该流程易实施，可支持方法稳健性、工艺和序列设计。文末含CE-SDS试剂产品推广。",
+    "insights": [
+      "非还原CE-SDS碎片峰不能只凭迁移率判断，需结合部分还原、脱糖加标、IdeS酶切和LC-MS逐层定位断点。",
+      "IgG常见断裂包括铰链区Clip B、Fab区约13–15 kDa的Clip A以及Fc区Clip C，不同IgG的Fc切割位点差异较大。",
+      "p14+p27与p18+p25分子量互补，提示互补碎片对，可用于辅助判断CE-SDS峰归属。",
+      "无糖基化IgG可能与碎片共迁移，单靠CE-SDS峰易误判，需通过加标或酶解确认。"
+    ],
+    "verdict": "专业信息密度较高且流程具体，但属于文献二次解读并带产品推广，适合按需查阅而非优先精读。",
+    "url": "https://mp.weixin.qq.com/s/RuDwuqJV0P7Ua2UTENmWGQ",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/2026-11/%E6%8A%97%E4%BD%93%E5%93%AA%E9%87%8C%E6%9C%80%E5%AE%B9%E6%98%93%E6%96%AD%E8%A3%82%EF%BC%9FIgG_CE-NR%E7%A2%8E%E7%89%87%E8%A1%A8%E5%BE%81%E6%A1%88%E4%BE%8B-RuDwuq.md"
+  },
+  {
+    "source": "weixin",
+    "month": "2026-11",
+    "title": "培训｜Nature再次轰动！质谱领域引起大变革！百年难题将被攻克！",
+    "clippedAt": "2026-11-30 20:04",
+    "publishedAt": "2026-11-30",
+    "priority": "低",
+    "keywords": [
+      "原生质谱",
+      "糖基化异质性",
+      "依那西普Etanercept",
+      "生物药可比性",
+      "课程营销",
+      "标题党"
+    ],
+    "summary": "文章开头用一段约三百字的科研简介做引子：采用高分辨率原生质谱（native MS）在低电荷状态下获得更高空间分辨率，结合蛋白酶与糖苷酶酶解，把亚基层面的信息传递到完整蛋白层面，从而在治疗性融合蛋白Etanercept（依那西普）上解析糖链异质性与糖型归属，作者称该方法可作为指纹工具评估批间变异、支撑工艺变更后的可比性研究。但正文其余九成以上内容是培训招生广告：罗列AI蛋白质设计、虚拟细胞、CADD/AIDD、AI多肽与抗体设计等八大专题的逐日课程大纲、授课时间、讲师背景、5880—6380元的报价与赠课优惠，以及可付费申请的证书。结论部分实为报名引导，开头的质谱研究并未展开论证，只是引流素材。",
+    "insights": [
+      "开篇那段是真实且有用的方法学信息：native MS的电荷状态越低空间分辨率越高，这是解析完整蛋白糖群异质性的关键，再配合酶解可把糖型信息从亚基追溯到完整蛋白。",
+      "标题宣称的“Nature轰动”“百年难题攻克”在正文中没有任何文献、数据或引用支撑，属于用科研钩子引流卖课。",
+      "对不打算报班的人来说，全文有效信息只有开头一段，其余是课程排期与报价，可直接跳过。",
+      "若真需要该糖基化表征方法，应按“native MS + Etanercept + glycan heterogeneity”检索原始论文，而非依赖二手转述。"
+    ],
+    "verdict": "标题与正文严重不符，实质是培训课程广告，有效科研信息仅开头一小段且无出处，精读性价比极低。",
+    "url": "https://mp.weixin.qq.com/s/0T6ILyyDZ2IdHUjBSYe4qg",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/2026-11/%E5%9F%B9%E8%AE%AD%EF%BD%9CNature%E5%86%8D%E6%AC%A1%E8%BD%B0%E5%8A%A8%EF%BC%81%E8%B4%A8%E8%B0%B1%E9%A2%86%E5%9F%9F%E5%BC%95%E8%B5%B7%E5%A4%A7%E5%8F%98%E9%9D%A9%EF%BC%81%E7%99%BE%E5%B9%B4%E9%9A%BE%E9%A2%98%E5%B0%86%E8%A2%AB%E6%94%BB%E5%85%8B%EF%BC%81-0T6ILy.md"
+  },
+  {
+    "source": "weixin",
+    "month": "2026-11",
+    "title": "齐鲁制药 - 治疗性单克隆抗体中葡萄糖醛酸化的结构表征、功能评价与工艺来源分析",
+    "clippedAt": "2026-11-30 12:08",
+    "publishedAt": "2026-11-30",
+    "priority": "高",
+    "keywords": [
+      "葡萄糖醛酸化",
+      "治疗性单克隆抗体",
+      "翻译后修饰",
+      "电荷异质性",
+      "CHO细胞培养",
+      "CMC工艺控制"
+    ],
+    "summary": "齐鲁制药等以一株CHO表达的IgG4单抗（mAb1）为模型，系统表征了报道较少的酸性修饰——葡萄糖醛酸化（+176 Da）。经IEX分级、2D-LC/MS与肽图分析确认，该修饰是葡萄糖醛基共价结合于N端及赖氨酸，共9个位点、无共有序列基序，显著富集于酸性电荷变异体。以葡萄糖醛酸应激孵育制备梯度样品，修饰水平最高达79.53%，结合活性与细胞生物活性未见一致性下降；约19%修饰时FcRn亲和力与2万种人蛋白芯片非特异性结合均与对照相近。培养基中检不出游离葡萄糖醛酸、HCCF为115.7 ng/mL、下游各步低于检出限，来源定位至上游CHO培养。四株抗体中两株IgG4有修饰、两株IgG1无，提示亚类易感性但需验证。结论限于体外属性。",
+    "insights": [
+      "葡萄糖醛酸化是非酶促、非序列依赖的修饰：9个位点间无共有氨基酸基序，占用率跨度约50倍，主要取决于赖氨酸/N端氨基的溶剂可及性与局部微环境。",
+      "功能风险可能被高估：即使修饰水平达79.53%（远超常规工艺范围），抗原结合与生物活性仍未出现修饰水平依赖的下降，19%水平下FcRn亲和力与非特异性结合也无差异。",
+      "修饰来源被锁定在上游：培养基组分检不出游离葡萄糖醛酸，仅HCCF检出115.7 ng/mL，下游各步均降至检出限以下，控制策略应指向减少培养后期细胞死亡或调控UDP-GlcA积累，而不是下游清除。",
+      "上清游离葡萄糖醛酸浓度与修饰程度并非线性关系（mAb1底物更高但修饰略低于mAb2），提示抗体自身结构易感性是另一关键变量，两株IgG4有修饰、两株IgG1无仅为假说生成性观察。"
+    ],
+    "verdict": "结构鉴定、功能评价与工艺溯源三段式设计完整，数据具体（9个位点、79.53%应激水平、HCCF 115.7 ng/mL），并给出可操作的上游控制方向，对生物药CMC与分析表征从业者信息密度高。",
+    "url": "https://mp.weixin.qq.com/s/Vyqfp9jIJH0hQS72KkC_VQ",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/2026-11/%E9%BD%90%E9%B2%81%E5%88%B6%E8%8D%AF_-_%E6%B2%BB%E7%96%97%E6%80%A7%E5%8D%95%E5%85%8B%E9%9A%86%E6%8A%97%E4%BD%93%E4%B8%AD%E8%91%A1%E8%90%84%E7%B3%96%E9%86%9B%E9%85%B8%E5%8C%96%E7%9A%84%E7%BB%93%E6%9E%84%E8%A1%A8%E5%BE%81%E3%80%81%E5%8A%9F%E8%83%BD%E8%AF%84%E4%BB%B7%E4%B8%8E%E5%B7%A5%E8%89%BA%E6%9D%A5%E6%BA%90%E5%88%86%E6%9E%90-Vyqfp9.md"
+  },
+  {
+    "source": "x",
     "month": "2026-11",
     "title": "50本成功人士书单：低成本跃迁",
     "clippedAt": "2026-11-29 19:07",
