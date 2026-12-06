@@ -2,6 +2,363 @@
   {
     "source": "x",
     "month": "2026-12",
+    "title": "ChatGPT Pro 首月 2 折促销",
+    "clippedAt": "2026-12-06 06:56",
+    "publishedAt": "2026-12-05",
+    "priority": "低",
+    "keywords": [
+      "ChatGPT Pro",
+      "OpenAI 促销",
+      "订阅折扣",
+      "Codex",
+      "羊毛"
+    ],
+    "summary": "帖子称 OpenAI 官方推出限时优惠：ChatGPT Pro 首月由 100 美元/月降到 20 美元/月，约合 140 元人民币，首月可省近 600 元，含前沿 Pro 模型、更多 Codex 与智能体额度及 100GB 空间，并提醒已有账号的用户去升级页查看是否弹出该优惠，首月后可随时取消。",
+    "insights": [
+      "这是限时首月折扣而非长期降价，实际成本仍需按续费原价衡量",
+      "对高频使用 Codex 和智能体的用户，Pro 额度提升可能比模型本身更有价值",
+      "此类优惠按账号灰度发放，去升级页看到才算数，不宜直接当作普适活动"
+    ],
+    "verdict": "纯促销信息，无论据无分析，链接带有引流性质，只需知道有折扣即可，不必精读。",
+    "url": "https://x.com/jackluos3lpo/status/2129046319620882443?a=C4x66Uwixa2-rPj3f3g&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/ChatGPT_Pro_%E9%A6%96%E6%9C%88_2_%E6%8A%98%E4%BF%83%E9%94%80-882443.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "月均 30 多元用上 Gemini 4 Neon：日区 Google AI Pro 学生认证、CC Switch 多号轮换与 T3 Code 接入教程",
+    "clippedAt": "2026-12-06 06:51",
+    "publishedAt": "2026-12-05",
+    "priority": "中",
+    "keywords": [
+      "Google AI Pro",
+      "日区学生优惠",
+      "CC Switch",
+      "T3 Code",
+      "SheerID 认证"
+    ],
+    "summary": "作者先讲 Clash Verge 挂日本节点开 TUN、清残留 Google One、用日本公寓地址绑卡（全币种卡或新加坡 Starryblu），再用 SheerID 学生认证或网购认证名额订 720 日元/月 Google AI Pro（约 30 多元，最长 4 年 75% 折扣），最后用 CC Switch 管多号看配额一键切换，接入 T3 Code 调用 Gemini 4 Neon 等。",
+    "insights": [
+      "跨区订阅的核心不是支付卡，而是干净的地区 IP、真实日本账单地址和无历史残留三件套",
+      "学生认证已形成灰色产业链，SheerID 名额可代为核验，同一资格同时解锁 Plus 与 Pro 档",
+      "多账号轮换把单号 5 小时/每周配额上限转化为可控的总额度池",
+      "通过 CC Switch 与 T3 Code 把配额切换成本降到菜单栏一次点击，避免退出重登打断编码节奏"
+    ],
+    "verdict": "步骤完整、实测细节多，但本质是跨区订阅与账号轮换的操作教程，涉及合规灰区，值得参考而非精读。",
+    "url": "https://x.com/zureA255062/status/2129112331368231087?a=yrN16DsusYEG0_W4GyE&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/%E6%9C%88%E5%9D%87_30_%E5%A4%9A%E5%85%83%E7%94%A8%E4%B8%8A_Gemini_4_Neon%EF%BC%9A%E6%97%A5%E5%8C%BA_Google_AI_Pro_%E5%AD%A6%E7%94%9F%E8%AE%A4%E8%AF%81%E3%80%81CC_Switch_%E5%A4%9A%E5%8F%B7%E8%BD%AE-231087.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "16个开源视频自动化工具清单",
+    "clippedAt": "2026-12-06 06:47",
+    "publishedAt": "2026-12-05",
+    "priority": "中",
+    "keywords": [
+      "开源工具清单",
+      "AI 视频剪辑",
+      "动效引擎",
+      "Remotion",
+      "Colab 算力",
+      "Agent 工作流"
+    ],
+    "summary": "作者整理了一份面向 AI 视频制作的 16 个开源工具清单，分为四类：剪辑自动化与口播（SeeCut、pyJianYingDraft、Editroom、gbro-collage-broll）、素材字幕与算力（Real-ESRGAN、Faster-Whisper、Colab CLI、gflow-cli）、动效与编程视频引擎（Manim、Theatre.js、Magic UI、GSAP、Motion Canvas、Remotion、HyperFrames、Vibe Motion Skills）。每项标注 star 数与 GitHub 链接，意在配合 Neon/Carbon、Gemini 等 Agent 从零散动效走到成片，把剪辑、转写、超分、免费 GPU 算力串成一条管线。清单原始出处为 @double_burger_2。",
+    "insights": [
+      "真正的价值不在单个工具，而在把「剪辑自动化—转写卡点—超分—云端 GPU」串成一条可交给 Agent 执行的管线。",
+      "pyJianYingDraft 这类「生成剪映草稿」的项目是关键衔接点：AI 做粗剪，人在成熟软件里微调，比全自动更现实。",
+      "Colab CLI 与 gflow-cli 把会员附赠的 L4/A100 算力和 Veo 出片能力暴露给命令行/Agent，是低成本跑重活的实际路径。",
+      "清单以 star 数作为质量信号，便于快速筛掉不活跃项目，但多数条目未给使用门槛与踩坑说明。"
+    ],
+    "verdict": "分类清晰、带 star 数与链接的工具清单，对做 AI 视频管线的人有收藏价值，但本质是资源罗列，没有原创观点或方法论证，属于查阅型而非精读型。",
+    "url": "https://x.com/2363yzzy/status/2128993502004703563?a=Nqdq0cY0nZEhC36c-cI&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/16%E4%B8%AA%E5%BC%80%E6%BA%90%E8%A7%86%E9%A2%91%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E5%85%B7%E6%B8%85%E5%8D%95-703563.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "如何把 AI Agent 用到“可怕”的强（Claude、Grok Bot、Gemini 等）",
+    "clippedAt": "2026-12-05 23:26",
+    "publishedAt": "2026-12-05",
+    "priority": "高",
+    "keywords": [
+      "AI Agent",
+      "提示词工程",
+      "记忆系统",
+      "Evals",
+      "Skills",
+      "工作流自动化"
+    ],
+    "summary": "这是一篇系统性的 AI Agent 实战指南：作者认为，拉开差距的关键在于围绕同一个模型搭一整套外围配置，只用聊天框提问远远不够。全文分七部分：一是像给新员工派活一样写 Brief（目标/背景/完成标准/避坑/自检，并先反问 5 个问题）；二是用纯文本文件夹做记忆系统（AGENTS.md、me.md、voice.md、facts.md 等，配合 handoff 与子代理缓解上下文腐烂）；三是把重复工作沉淀成单页 Skill；四是用 pass/fail 判卷的 Eval 客观衡量每次改动，甚至让 Agent 在夜间自行迭代 Skill；五是用 taste.md 把品味写成文件；六是多 Agent 并行（git worktree、审查员、待办 Brief 储备）；七是接入 MCP 工具与定时任务，并配安全底线。",
+    "insights": [
+      "Brief 中「动手前先问我最多 5 个问题」这一句，比其余所有内容加起来都更能提前暴露思路漏洞。",
+      "Eval 的价值在于让配置改动方向可测：只认通过/不通过、每次只改一处、分数不涨就回滚，并用留存的盲测题防作弊。",
+      "把 Agent 的瓶颈当成诊断信号：若它多数时间在等你，就该改 Brief 而非加订阅；重复交代同一件事，说明记忆库缺了这条信息。",
+      "品味与授权边界都可以写成文件（taste.md、可自作主张清单），从而把「只有你懂的判断」变成可复用的资产。"
+    ],
+    "verdict": "信息密度高，七部分均给出可直接复制的提示词与文件模板，构成一套完整可操作、可迁移的 Agent 工程方法。",
+    "url": "https://x.com/Hugh96Mh/status/2129041710378557728?a=45OWpFLBLGfWlgy55C8&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/%E5%A6%82%E4%BD%95%E6%8A%8A_AI_Agent_%E7%94%A8%E5%88%B0%E2%80%9C%E5%8F%AF%E6%80%95%E2%80%9D%E7%9A%84%E5%BC%BA%EF%BC%88Claude%E3%80%81Grok_Bot%E3%80%81Gemini_%E7%AD%89%EF%BC%89-557728.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "AI 纪录片 5 步出片流水线",
+    "clippedAt": "2026-12-05 20:17",
+    "publishedAt": "2026-11-30",
+    "priority": "中",
+    "keywords": [
+      "AI 纪录片",
+      "分镜脚本",
+      "Google Flow",
+      "BaoCut",
+      "提示词库",
+      "AI 视频流水线"
+    ],
+    "summary": "帖子推荐了一套个人可复刻的 AI 纪录片制作流程：先从 3500 星的提示词库挑选电影级镜头模板，再用 Gemini 4 Neon 把选题拆成每 15 秒一个视觉转折的分镜脚本，接着锁定统一暗调出关键帧，交给 Google Flow 生成 5-8 秒微动态，最后用开源剪辑 Agent BaoCut 自动转写、配音、加双语字幕，并压低人声、配低沉氛围 BGM。作者称一人即可做出小工作室质感，但工具命名（Gemini 4 Neon）与星数均未经核实。",
+    "insights": [
+      "把长视频拆成「每 15 秒一个视觉转折点」，是用文本模型控制节奏、避免 AI 视频拖沓的关键约束。",
+      "先批量出统一色调静帧、确认像剧照后再生成微动态，比直接出视频更省成本且画风更稳。",
+      "纪录片质感的一半来自声音：语速、底噪与极轻氛围音，比画面参数更影响「高级感」。",
+      "真正可复用的是流程骨架（模板→分镜→静帧→动态→声音），具体工具名可替换。"
+    ],
+    "verdict": "五步流水线框架可迁移、附有可验证的 GitHub 仓库，但工具命名与数据存疑、内容偏工具罗列，适合扫一眼后自行核实再用。",
+    "url": "https://x.com/cheery9998/status/2127277192732418554?a=0SmTDnS2-5wN3uRb938&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/AI_%E7%BA%AA%E5%BD%95%E7%89%87_5_%E6%AD%A5%E5%87%BA%E7%89%87%E6%B5%81%E6%B0%B4%E7%BA%BF-418554.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "AI 视频Bot（2D/3D）：从想法到成片一手实战全流程（附完整提示词）",
+    "clippedAt": "2026-12-05 20:10",
+    "publishedAt": "2026-11-09",
+    "priority": "高",
+    "keywords": [
+      "AI视频制作",
+      "Claude Code",
+      "Seedance",
+      "提示词工程",
+      "成本控制",
+      "工作流"
+    ],
+    "summary": "作者言川复盘自己20天做出2.4万粉丝、70万播放的AI视频流水线，把它组织成一个五层“bot”：你定目标；导演Claude Code负责拆镜头、写提示词、派活；能力层由Gemini出图、Seedance生成视频、Blender建3D、Lyria配乐、Python/ffmpeg/Azure配音剪辑；反馈层另开agent查剧本、画面、声音；记忆层用规则文件、skill和账本沉淀偏好。流程分六步：想清受众、选路线（代码、3D、生成、实拍）、写稿分镜并交叉挑错、先出样片、正式制作、验收发布。五个实战案例交代了真实成本：三条片子视频生成费为0，另两条分别¥248和¥346。核心原则是先用便宜办法把片子做对，再花大钱做好看。",
+    "insights": [
+      "把AI视频生产组织成“CEO—导演—能力层—反馈层—记忆层”五层结构，人只在预算、样片、成片三个关口介入，其余交给agent自行运转。",
+      "关键帧约¥1一张而视频按秒计费，所以所有画面问题必须在批量生成前暴露，这是最省钱的一步。",
+      "代码和Blender能画的（文字、图表、粒子、几何体）就不生成，作者三条片子视频生成费为0，代价是渲染时间（一条渲了7.5小时）。",
+      "声音要前置：无解说的片子必须先定一整首配乐再按它剪画面，反过来贴音乐必然对不上、返工最贵。"
+    ],
+    "verdict": "信息密度极高，同时给出可复用的五层工作流、六步流程、直接可抄的提示词和真实成本账本，不是泛泛而谈的科普。",
+    "url": "https://x.com/yanchuanlab/status/2119785596273168892?a=cfqcIbVZPx5XkHhVuMM&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/AI_%E8%A7%86%E9%A2%91Bot%EF%BC%882D3D%EF%BC%89%EF%BC%9A%E4%BB%8E%E6%83%B3%E6%B3%95%E5%88%B0%E6%88%90%E7%89%87%E4%B8%80%E6%89%8B%E5%AE%9E%E6%88%98%E5%85%A8%E6%B5%81%E7%A8%8B%EF%BC%88%E9%99%84%E5%AE%8C%E6%95%B4%E6%8F%90%E7%A4%BA%E8%AF%8D%EF%BC%89-168892.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "超详细｜Antigravity + Gemini 4 自动化剪辑教程 0-1",
+    "clippedAt": "2026-12-05 18:58",
+    "publishedAt": "2026-11-30",
+    "priority": "高",
+    "keywords": [
+      "Gemini 4 Neon",
+      "Antigravity",
+      "AI 剪辑",
+      "Editroom",
+      "Vibe Motion",
+      "动效生成"
+    ],
+    "summary": "作者用两周时间、几十条片子，实测 Gemini 4 Neon 驱动的自动化剪辑流程。核心论点是：Neon 本身不生成视频，它靠「写代码画画面」（HyperFrames 把网页逐帧截成 MP4）和「调剪辑软件接口」两种方式剪片；它真正的优势是能直接读视频，而不是靠抽帧截图去猜，因此能从参考片里拆出风格规则，并自己看片挑错。文章拆出三种剪法：Editroom 开源剪辑软件通过 MCP 开放 40 多个操作按钮，让 Agent 用大白话剪多轨口播；Vibe Motion 用 2D 画布、网页元素、3D、着色器等不同画法生成动效；数字人网感口播则靠喂一条对标视频，让模型自动吐出配色、B-roll 节奏、卡点规则。每节附实操步骤、避坑清单和可复制的提示词，结论是「你给它看什么，它就剪成什么」，参考视频比长提示词更值钱。",
+    "insights": [
+      "Gemini 系列能直接读视频而非抽帧看图，这让它具备「知道哪里不对」的审片能力，剪辑的瓶颈从动手转向眼光。",
+      "给一条优质参考视频，比写一整套 skill 规则更高效：模型能自己拆出配色、节奏、卡点等风格规则，但长期做号需替换成自己的视觉语言以免复刻过像。",
+      "Editroom 用 MCP 把剪辑软件变成 40 多个按钮，本质是「按按钮」而非模拟鼠标，对模型能力要求低，理论上任何能接 MCP 的 Agent 都能剪。",
+      "AI 剪片最典型的「一眼假」来自字太小、机位呆、画面顿挫和元素互相遮挡，提示词里加一句「做完自己截图检查」就能显著改善。"
+    ],
+    "verdict": "信息密度极高，给出三套可复制的实操路径、开源仓库、避坑清单和提示词，并有「直接读视频」这一独到判断，值得精读并动手试。",
+    "url": "https://x.com/leaf_sanren/status/2127390179979850070?a=fQGEizcVPhMhnouw6Qs&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/%E8%B6%85%E8%AF%A6%E7%BB%86%EF%BD%9CAntigravity_%2B_Gemini_4_%E8%87%AA%E5%8A%A8%E5%8C%96%E5%89%AA%E8%BE%91%E6%95%99%E7%A8%8B_0-1-850070.md"
+  },
+  {
+    "source": "weixin",
+    "month": "2026-12",
+    "title": "谷歌悄悄开源了神级Skill，这下可以爽用Gemini了",
+    "clippedAt": "2026-12-05 18:42",
+    "publishedAt": "2026-12-05",
+    "priority": "高",
+    "keywords": [
+      "Antigravity",
+      "Gemini",
+      "Skill",
+      "前端设计",
+      "深度调研",
+      "提示词规则"
+    ],
+    "summary": "作者实测了 Google 官方在 github.com/google-gemini/demolab 开源的两个 Antigravity Skill：gemini-frontend-design 与 deep-research，并给出「直接让 Antigravity 自己去装」的一句话安装方式。前端 Skill 内含 245 行硬规则：首屏文案最多一两句、禁止堆参数条、禁用千篇一律的配色（黑底霓虹紫、暖米色配陶土红）、写完必须自起服务并截电脑和手机两端的图自检；同一提示词下，网页从 50 到 60 分提升到 70 到 80 分。deep-research 只有 21 行、5 步流程：先拆 3 到 5 个互不重叠子问题、并行子 Agent、限定搜索步数、优先一手信源、卡住的直接取消、最后输出带可点击引用的独立报告并单列证据边界；实测从 2 分钟搜 11 次、4800 字零引用，变成 9 分钟、5300 字、26 个一手链接加 3 张 Mermaid 图。结论：两个都值得装，但随手查概念时不必开 deep-research。",
+    "insights": [
+      "提升 AI 产出质量的关键往往不在模型能力，而在于把「大家吐槽的 AI 味」逐条写成硬性禁止规则。",
+      "gemini-frontend-design 的本质是「做减法」：砍掉冗余文案与装饰元素，把 50 分的底子抬到 75 分，显著降低后续返工成本。",
+      "deep-research 的价值不在搜得更多，而在并行拆分不重叠子问题、限定每路预算，并强制标注证据边界与「查不到」。",
+      "官方 SKILL.md 只有 21 行和 245 行，说明规则有效与否取决于精准命中痛点，而非篇幅。"
+    ],
+    "verdict": "给出可直接复制的安装指令，并用同题对比实测加源码规则拆解说明两个 Skill 到底改了什么，属于能立刻上手操作的方法型内容。",
+    "url": "https://mp.weixin.qq.com/s/kSjZhcjTaQvNDelRM9YN_A",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/2026-12/%E8%B0%B7%E6%AD%8C%E6%82%84%E6%82%84%E5%BC%80%E6%BA%90%E4%BA%86%E7%A5%9E%E7%BA%A7Skill%EF%BC%8C%E8%BF%99%E4%B8%8B%E5%8F%AF%E4%BB%A5%E7%88%BD%E7%94%A8Gemini%E4%BA%86-kSjZhc.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "买edu邮箱薅学生优惠的推广帖",
+    "clippedAt": "2026-12-05 15:52",
+    "publishedAt": "2026-12-04",
+    "priority": "低",
+    "keywords": [
+      "edu邮箱",
+      "学生优惠",
+      "薅羊毛",
+      "推广引流",
+      "账号合规"
+    ],
+    "summary": "帖子教人先到某网站购买 edu 教育邮箱，再去另一个聚合站找支持教育优惠的产品，重点薅 Gemini、谷歌云、微软云、Notion、GitHub、阿里云等大厂的学生福利，声称一年能省几千元；若某厂商不认某所大学的邮箱，就再买另一个学校的邮箱反复试。本质是给两个站点引流的推广内容，且利用虚假学生身份获取优惠，违反多数平台的服务条款。",
+    "insights": [
+      "所谓「学生优惠攻略」的核心是购买教育邮箱冒充学生身份，属于违反平台条款的操作。",
+      "「换一所大学的邮箱再试」说明厂商的验证只认域名后缀，风控存在明显漏洞。",
+      "这类帖子真正的目的是给卖邮箱和优惠聚合站导流，信息价值低于其推广目的。"
+    ],
+    "verdict": "纯推广引流帖，方法涉及身份造假与违反服务条款，无可信论据或可迁移价值。",
+    "url": "https://x.com/xiping_ai/status/2128776932938457111?a=AmqAj9cHzQJvJDedlis&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/%E4%B9%B0edu%E9%82%AE%E7%AE%B1%E8%96%85%E5%AD%A6%E7%94%9F%E4%BC%98%E6%83%A0%E7%9A%84%E6%8E%A8%E5%B9%BF%E5%B8%96-457111.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "软件曾吞噬世界，如今却要活活饿死 - Andrew Wilkinson【译】",
+    "clippedAt": "2026-12-05 15:49",
+    "publishedAt": "2026-12-04",
+    "priority": "高",
+    "keywords": [
+      "SaaS",
+      "AI 吞噬软件",
+      "护城河",
+      "按席位收费",
+      "智能体",
+      "迁移成本"
+    ],
+    "summary": "投资人 Andrew Wilkinson 以二十年收购并持有 SaaS 公司的经历为背景，提出「软件作为商业品类已经走到尽头」。论据包括：Stack Overflow 月提问量暴跌 99%；Chegg 市值蒸发 99%；Character.ai、Tome、Jasper 被模型的原生功能吞并；Anthropic 发布 Claude Cowork 后，SaaS 板块两天蒸发 2850 亿美元；一名工程师用 Claude 十天净室复刻 Adobe 七款旗舰应用。他进一步推演：当生成一个 Excel 从 50 小时压缩到 8 秒，用户不再「切换」软件，而是由对话入口直接生成工具；「专注」作为护城河随之失效，按席位收费的商业模式也会随之崩塌，软件将沦为像铝箔纸一样常见、边际利润趋近于零的商品，只有手握廉价算力的巨头和掌握现实资产的公司能幸存。",
+    "insights": [
+      "软件不会消失，消失的是利润率、护城河和靠软件致富的财富神话——数量暴增与价值归零同时发生。",
+      "「专注」曾是初创对抗巨头的唯一防线，但当人力编制变成近乎无限的算力，机会成本消失，细分市场不再安全。",
+      "AI 真正杀死的是迁移成本与客户锁定这两道人为护城河；一旦智能体能自动迁移数据，切换阻力归零。",
+      "按席位收费模式必死于算术：五个智能体干三十人的活，客户会砍掉二十九个席位。"
+    ],
+    "verdict": "作者以二十年 SaaS 持有者身份给出反直觉的行业终局判断，配有大量具体案例与时间表推演，对软件从业者和投资者都有直接决策价值。",
+    "url": "https://x.com/0xlangeai/status/2128662817230500292?a=wxH_9yJB1HhVm-O_xeg&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/%E8%BD%AF%E4%BB%B6%E6%9B%BE%E5%90%9E%E5%99%AC%E4%B8%96%E7%95%8C%EF%BC%8C%E5%A6%82%E4%BB%8A%E5%8D%B4%E8%A6%81%E6%B4%BB%E6%B4%BB%E9%A5%BF%E6%AD%BB_-_Andrew_Wilkinson%E3%80%90%E8%AF%91%E3%80%91-500292.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "Software Ate the World. Now It’s Starving to Death.",
+    "clippedAt": "2026-12-05 15:48",
+    "publishedAt": "2026-12-01",
+    "priority": "高",
+    "keywords": [
+      "SaaS 估值崩塌",
+      "内联生成软件",
+      "切换成本护城河",
+      "按席位定价",
+      "软件商品化",
+      "提示框截流"
+    ],
+    "summary": "作者有二十年SaaS投资经验，现判断“软件”作为品类正在终结。他列出一串案例：Stack Overflow月提问量从20万跌至1400；Chegg裁员三分之二、市值蒸发99%；Character.ai 破产；Tome 关停；Jasper 被 ChatGPT 免费功能冲垮；Anthropic 发布 Cowork 后 48 小时内抹去 2850 亿美元 SaaS 市值。更关键的是工程师 Brandon Thomas 用 Claude 十天内克隆出 Adobe 七款旗舰应用。作者据此推演：模型能力若按当前增速，2031 年 8 秒即可生成 Excel。机制上，AI 占据提示框，在上游拦截用户意图并就地生成工具，从而摧毁切换成本护城河与按席位收费；当人力不再稀缺，“专注”也不再是壁垒。结论：软件会更多，但利润趋零，像铝箔一样商品化。",
+    "insights": [
+      "真正的威胁来自 AI 在上游提示框里就地生成工具，让用户根本不需要“切换”软件，而不只是开源克隆。",
+      "AI 让工程师、PM、设计师从稀缺人力变成近乎无限的算力，因此“大公司无法专注小 niche”这条护城河失效。",
+      "当 AI 代理替代人类使用者，90% 的界面失去存在意义，按席位收费的商业模式随之崩塌。",
+      "铝箔类比：行业总量会暴涨，但掌握廉价算力与规模者拿走利润，手艺人全部消失。"
+    ],
+    "verdict": "观点鲜明且反直觉，配以大量具体公司案例和量化推演，对判断 SaaS 投资与创业方向有直接参考价值（尽管结论偏激进）。",
+    "url": "https://x.com/awilkinson/status/2127434438682542350?a=Hhaf02Huyz2sFxB4sLQ&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/Software_Ate_the_World._Now_It%E2%80%99s_Starving_to_Death.-542350.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "Autoresearch Engineering: Build a Self-Improving AI Loop With Gemini 4 Neon (Full Course)",
+    "clippedAt": "2026-12-05 15:42",
+    "publishedAt": "2026-12-01",
+    "priority": "中",
+    "keywords": [
+      "自我改进循环",
+      "autoresearch",
+      "评分器锁定",
+      "上下文缓存成本",
+      "提示词优化",
+      "留出测试集"
+    ],
+    "summary": "作者认为大多数人仍在一个个提示词里手动反复修改 AI 输出，而正确做法是把草稿放进一个「自我改进循环」：一个可编辑的目标文件、一份锁定的评分清单、一份循环规则；让模型自主尝试几十上百次小改动，分数上升就保留，下降就回滚。文章以 Karpathy 的 autoresearch 项目为引，称 Gemini 4 Neon 的上下文缓存折扣（5 分钟内重复读取按 95% 折扣计费）让跑 100 轮只需几美元，并给出 Shopify 页面提速、MacBook 上本地纠错模型等例子。课程部分覆盖 Antigravity 环境搭建、三文件目录结构、跑前 30 秒快速验证、三条防作弊护栏（评分文件只读、限制轮数、留出隐藏测试集）以及四类可直接套用的模板，最后列出五个常见错误与局限：纯审美判断仍需人类。",
+    "insights": [
+      "循环能否成立的关键不在模型强弱，而在能否把「好」变成一个可自动执行、且 AI 改不动的评分标准。",
+      "必须保留一份 AI 看不到的隐藏测试集，否则优化出来的只是对测试用例的记忆而非真实提升。",
+      "成本可行性取决于检查速度：单轮检查控制在 60 秒内才能持续命中缓存折扣，超过 5 分钟成本可能跳升一个数量级。",
+      "用「分数持平取更短版本、增益低于阈值即丢弃」的规则抑制循环越改越臃肿，简单解优先。"
+    ],
+    "verdict": "方法框架（锁定评分器、隐藏测试集、限制轮数、缓存成本窗口）具体可迁移，但文中性能数字与产品版本无法核实，且夹杂关注引流与订阅推广，属于「有干货但需打折看」的教程。",
+    "url": "https://x.com/Argona0x/status/2127730480871047656?a=-MkvakGVLgBzLcLwvGw&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/Autoresearch_Engineering_Build_a_Self-Improving_AI_Loop_With-047656.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "万字长文，Orca保姆级从 0 到 1 教程",
+    "clippedAt": "2026-12-05 12:50",
+    "publishedAt": "2026-12-03",
+    "priority": "高",
+    "keywords": [
+      "Orca",
+      "Claude Code",
+      "智能体编排",
+      "工作树",
+      "Bot 定时任务",
+      "远程协同"
+    ],
+    "summary": "作者把自己 3 万多字的使用经验压缩成一份 Orca 全流程手册。Orca 是免费开源的桌面软件，把 Claude Code、Codex 等智能体放进同一窗口运行。文章按上手顺序讲：先装好并登录智能体，再装 Orca；首次引导里把打开方式设为聊天、关掉默认开启的 Yolo 模式并改为「请求批准」、关闭遥测；接着用临时文件夹跑通第一次对话，再逐节介绍界面与工作区、工作区看板、聊天与终端切换、分屏与浮动工作区、Markdown 编辑与选中段落让 AI 改稿、通知与防休眠、手机配对与 Tailscale 多机远程、Bot 与定时任务、Git 工作树与改动审查、浏览器注释与 /resume 恢复历史对话，最后附 Cua、ego lite 两个操作电脑与浏览器的搭配工具和快捷键表。",
+    "insights": [
+      "全新安装时 Yolo 模式默认开启、智能体改文件不询问，教程主张第一步就关掉并改为「请求批准」，安全性优先于顺滑体验。",
+      "同一文件夹下的多个工作区并不隔离文件，真正的并行隔离要靠 Git 工作树，并用 .worktreeinclude 补回被忽略的 .env 等文件。",
+      "智能体始终跑在本机，手机只是遥控器，所以「防止电脑休眠」和一台常开机器才是远程可用的真正前提。",
+      "即使看不懂代码，审阅改动也应先查三件事：是否动了无关文件、是否删了不该删的、是否把密钥写进了文件。"
+    ],
+    "verdict": "不是泛泛而谈的科普，而是覆盖安装、安全设置、隔离方案、远程与自动化的完整操作路径，步骤具体、有踩坑提示，可直接照着做。",
+    "url": "https://x.com/Pluvio9yte/status/2128488283781116005?a=zOOTgDRX0ts-7eYqtM4&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/%E4%B8%87%E5%AD%97%E9%95%BF%E6%96%87%EF%BC%8COrca%E4%BF%9D%E5%A7%86%E7%BA%A7%E4%BB%8E_0_%E5%88%B0_1_%E6%95%99%E7%A8%8B-116005.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "谷歌学生优惠一年 AI Pro 领取绕过技巧",
+    "clippedAt": "2026-12-05 11:57",
+    "publishedAt": "2026-12-03",
+    "priority": "低",
+    "keywords": [
+      "Google AI Pro",
+      "学生优惠",
+      "Cloud Shell",
+      "薅羊毛",
+      "验证绕过"
+    ],
+    "summary": "作者分享 Google 学生优惠免费领取一年 Google AI Pro 的方式：先打开官方学生优惠页；若提示「无法享受此优惠」，就进入 Google Cloud 控制台的 IAM 页面，激活 Cloud Shell 并点授权，等到弹出验证二维码后不直接扫，改用手机浏览器打开二维码下方的小字链接完成谷歌验证，再回到学生优惠页即可领取。帖子只给了操作步骤，没有说明原理，也没说明资格条件。",
+    "insights": [
+      "遇到「无法享受此优惠」提示时，可以先通过激活 Cloud Shell 完成账号验证，再返回优惠页试试。",
+      "在部分网页流程中，二维码下方的备用链接在手机上打开会比直接扫码更稳定。",
+      "这类漏洞的有效期很短，平台修复后就会失效，不必当作长期方案。"
+    ],
+    "verdict": "步骤已全部写在正文里，不需要再花时间精读；这类领取学生优惠的做法依赖平台漏洞，时效性很强，随时可能失效。",
+    "url": "https://x.com/0xjackkk/status/2128504792452641095?a=z7j8_MWdug6fa2Sb0RE&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/%E8%B0%B7%E6%AD%8C%E5%AD%A6%E7%94%9F%E4%BC%98%E6%83%A0%E4%B8%80%E5%B9%B4_AI_Pro_%E9%A2%86%E5%8F%96%E7%BB%95%E8%BF%87%E6%8A%80%E5%B7%A7-641095.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
     "title": "如果你兴趣广泛，千万别白白浪费接下来的 2 到 3 年 － Dan Koe 中文翻译",
     "clippedAt": "2026-12-05 07:04",
     "publishedAt": "2026-12-04",
