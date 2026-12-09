@@ -2,6 +2,181 @@
   {
     "source": "weixin",
     "month": "2026-12",
+    "title": "花99开 Google AI 会员，如果只用 Gemini 和 Antigravity 就亏大",
+    "clippedAt": "2026-12-09 13:11",
+    "publishedAt": "2026-11-26",
+    "priority": "中",
+    "keywords": [
+      "Google AI Pro",
+      "AI Studio 赠金",
+      "Google Flow",
+      "API 成本控制",
+      "提示词反解",
+      "订阅权益"
+    ],
+    "summary": "作者盘点黑五 99 美元一年的 Google AI Pro 会员中容易被忽略的权益：AI Studio 每月 10 美元 API 赠金（一年 120 美元，光这一项就回本）、Google Flow 每月 1000 免费视频积分，以及 YouTube、云盘、NotebookLM 和家庭共享。文中以“把视频反解成 AI 视频生成提示词脚本”的小项目为例，演示在 AI Studio 里用自然语言口述需求生成应用、创建 API Key、最低充 5 美元底金、手动领取月度赠金、并把消费上限设在低于赠金额度的完整流程，实测批量解析 5 个视频只花 0.35 美元。后半段介绍 Flow 按 15 秒分段出片、再用 Antigravity 合成的做法，并指出 Flow 未开放 API，只能手动操作。",
+    "insights": [
+      "订阅制 AI 会员的真实价值常不在主推的聊天或编程入口，而在附带的 API 赠金与视频积分，99 美元年费可换回 120 美元算力，单此一项即回本。",
+      "使用赠金前必须先充少量底金、关闭自动充值、把消费上限设在赠金额度之下，才能把“白拿”变成可控成本而非被反向扣费。",
+      "在 AI Studio 里低代码搭一个专用小应用（如视频转提示词脚本），比在 Agent 会话中反复口述更省订阅额度，且可复用、可分发给同事。",
+      "成本可量化：批处理 5 个视频仅约 0.07 美元/个，说明把一次性脚本放到 API 上跑，远比消耗交互式会话额度划算。"
+    ],
+    "verdict": "有具体可照做的领赠金、设上限和搭小应用流程，对已订阅者是实用攻略；但本质是权益清单加个人省钱经验，模型名称等信息未必可靠，未订阅者价值有限。",
+    "url": "https://mp.weixin.qq.com/s/pmCg-H0K87_F5_-ZVFIvcA",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/2026-12/%E8%8A%B199%E5%BC%80_Google_AI_%E4%BC%9A%E5%91%98%EF%BC%8C%E5%A6%82%E6%9E%9C%E5%8F%AA%E7%94%A8_Gemini_%E5%92%8C_Antigravity_%E5%B0%B1%E4%BA%8F%E5%A4%A7-pmCg-H.md"
+  },
+  {
+    "source": "weixin",
+    "month": "2026-12",
+    "title": "实测Nano Banana 3，又一个极致的偏科战神。",
+    "clippedAt": "2026-12-09 11:38",
+    "publishedAt": "2026-12-09",
+    "priority": "高",
+    "keywords": [
+      "Nano Banana 3",
+      "AI生图",
+      "图层拆分",
+      "透明通道",
+      "精准编辑",
+      "视觉感知"
+    ],
+    "summary": "作者通宵实测 Google 新发布的生图模型 Nano Banana 3，发现它是一台「偏科战神」：底层图像审美和生图质量几乎没有提升，基模仍是 Gemini 3.6 Flash 没换成 Gemini 4，但新增功能极强。文章用大量 Prompt 和对比图验证了五大能力：一是把一张成品图逆向拆成多个独立透明图层，并能补全被遮挡的文字与背景；二是原生直出带 Alpha 通道的 PNG，毛发、火焰、镂空等难抠素材在四种底色叠加下依然干净；三是精准编辑，支持自然语言、手绘标记和 Mask 蒙版三种方式，并支持用 HEX 色号锁定品牌色、上传字体替换文字；四是 8K 无损超分（仅 API，约 0.34 美元一次）和 SVG 直出；五是 API 里的稠密视觉感知，能做实例分割、度量深度估计和三维表面法线。结论是：它生图质量提升小，但对设计与 3D 工作流的提效巨大。",
+    "insights": [
+      "生图模型的竞争重心正从「画得好看」转向「可编辑、可拆解、可进入生产管线」，图层拆分和原生透明通道是这次最有产业价值的功能。",
+      "Google 命名跳到 3 却沿用旧的基模，使得底层审美停滞，但在工程化扩展能力上进取，说明模型能力可以拆成「审美天花板」和「工作流能力」两条独立演化的线。",
+      "Mask 蒙版编辑和 HEX 色号指定让 AI 生图首次能满足品牌 VI 的严格约束，这是商业物料真正被 AI 采纳的前提条件。",
+      "把实例分割、深度估计、表面法线塞进一个生图模型，意味着图片从「结果」变成「结构化数据输出」，能力边界正向整个计算机视觉和 3D 领域蔓延。"
+    ],
+    "verdict": "作者基于大量亲手实测给出具体 Prompt、参数与失败案例，信息密度高，且对设计与 3D 从业者提供了可直接迁移的工作流方法，远超常规发布资讯。",
+    "url": "https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/2026-12/%E5%AE%9E%E6%B5%8BNano_Banana_3%EF%BC%8C%E5%8F%88%E4%B8%80%E4%B8%AA%E6%9E%81%E8%87%B4%E7%9A%84%E5%81%8F%E7%A7%91%E6%88%98%E7%A5%9E%E3%80%82-OUc5Lk.md"
+  },
+  {
+    "source": "weixin",
+    "month": "2026-12",
+    "title": "FDA IND实操流程详解",
+    "clippedAt": "2026-12-08 21:21",
+    "publishedAt": "2026-12-08",
+    "priority": "低",
+    "keywords": [
+      "FDA IND",
+      "临床试验申请",
+      "eCTD",
+      "药品注册",
+      "临床暂停"
+    ],
+    "summary": "文章标题指向美国 FDA 新药临床试验申请（IND）的实际操作流程。按标题推测，内容应涉及 Pre-IND 会议沟通、IND 递交材料（CMC、药理毒理、临床方案）、eCTD 格式提交、30 天审评窗口、临床暂停（clinical hold）的应对以及年度报告等环节。但正文实际只有一张图片占位，没有可提取的文字，作者的具体论据、流程拆解和结论都无法核实，摘要只能依据标题推断主题范围。建议需要了解 IND 流程的读者直接打开原文看图，或另行查阅 FDA 官方指南。",
+    "insights": [
+      "IND 是候选药物进入人体试验的法定门槛，其关键流程是在 30 天审评窗口内不被提出临床暂停。",
+      "这类法规实操文章的价值通常在于把 Pre-IND 沟通、递交、年度报告等节点整理成可执行的清单。",
+      "本次正文只有图片，无法验证流程细节和时效性；判断质量必须打开原文，或对照 FDA 官方指南。"
+    ],
+    "verdict": "正文只有一张图片，没有可提取的文字，无法评估其信息密度和准确性；需要打开原文才能判断是否值得精读。",
+    "url": "https://mp.weixin.qq.com/s/HpM3QSDTQHGNyN1IYtGtbA",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/2026-12/FDA_IND%E5%AE%9E%E6%93%8D%E6%B5%81%E7%A8%8B%E8%AF%A6%E8%A7%A3-HpM3QS.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "提示词终极指南：土豆姐 lauren 是怎么跟 AI 对话的？（附 12 套大白话提示词写法）",
+    "clippedAt": "2026-12-08 17:39",
+    "publishedAt": "2026-12-07",
+    "priority": "高",
+    "keywords": [
+      "提示词工程",
+      "AI 编程",
+      "Agent",
+      "lauren",
+      "pstack",
+      "需求对齐"
+    ],
+    "summary": "作者梳理了 xAI Grok Bot 负责人 lauren（土豆姐）关于提示词的公开推文与 pstack 指南：核心是与更快的机器对齐需求，而非背诵模板。八条原则包括敢提高目标、动手前让 AI 复述目标、别要求最小改动、加「be empirical」、积累专业词汇、精简规则文档、先裸跑再固化检查、别迷信固定流程。文中还举了 Addy Osmani、Matt Pocock 等人的实践，并整理出 12 套场景化提示词写法及使用边界。结论是模型越强提示词越短。",
+    "insights": [
+      "要求 AI 做「最小改动」会让补丁式烂代码被后续 Agent 复制扩散，应直接修根因。",
+      "重复出现的纠错应固化成 Lint、类型检查等确定性代码，比堆提示词规则更省 Token 也更稳。",
+      "提示词里加「be empirical」并开放日志与运行权限，能逼 AI 用观测数据而非猜测下结论。",
+      "模型越强提示词越短，僵化的多层流程约六个月就会过时，真正管用的是说清问题加自动校验。"
+    ],
+    "verdict": "信息密度高，把多位一线实践者的可操作方法压缩成原则加场景化清单，附使用边界，可直接上手验证。",
+    "url": "https://x.com/SUOHA_AI/status/2129810628533440681?a=xa3b643A0gyUpI29u2I&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/%E6%8F%90%E7%A4%BA%E8%AF%8D%E7%BB%88%E6%9E%81%E6%8C%87%E5%8D%97%EF%BC%9A%E5%9C%9F%E8%B1%86%E5%A7%90_lauren_%E6%98%AF%E6%80%8E%E4%B9%88%E8%B7%9F_AI_%E5%AF%B9%E8%AF%9D%E7%9A%84%EF%BC%9F%EF%BC%88%E9%99%84_12_%E5%A5%97%E5%A4%A7%E7%99%BD%E8%AF%9D%E6%8F%90%E7%A4%BA%E8%AF%8D%E5%86%99%E6%B3%95%EF%BC%89-440681.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "用AI提取视觉设计语言",
+    "clippedAt": "2026-12-08 17:38",
+    "publishedAt": "2026-12-04",
+    "priority": "低",
+    "keywords": [
+      "extract-taste",
+      "设计语言",
+      "视觉参考",
+      "AI智能体",
+      "设计复现"
+    ],
+    "summary": "作者介绍新技能 extract-taste：输入视觉参考，就能在画布上复现其设计语言，包括排版、组件、布局和动效。他用 iPhone、SpaceX 相关网站和《The Life of Pablo》封面做了示例，称适用于任何视觉素材，可用来研究喜欢的设计，或让智能体代为分析。",
+    "insights": [
+      "把视觉参考拆解为排版、组件、布局、动效等可复用设计语言，而不是简单模仿外观。",
+      "该方法可用于逆向学习优秀设计，也可作为智能体进行设计研究的入口。",
+      "示例覆盖网页和专辑封面，说明思路可迁移到多种视觉媒介。"
+    ],
+    "verdict": "只是新技能发布和示例展示，没有具体操作步骤或深入分析，信息量有限。",
+    "url": "https://x.com/Ibelick/status/2128766346716500384?a=VuGrq4C-ghPgM3cpCWg&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/%E7%94%A8AI%E6%8F%90%E5%8F%96%E8%A7%86%E8%A7%89%E8%AE%BE%E8%AE%A1%E8%AF%AD%E8%A8%80-500384.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "Grok Bot 团队如何快速交付",
+    "clippedAt": "2026-12-08 17:37",
+    "publishedAt": "2026-11-15",
+    "priority": "低",
+    "keywords": [
+      "Grok",
+      "xAI",
+      "AIE 演讲",
+      "交付速度",
+      "工程效率"
+    ],
+    "summary": "这是 xAI 工程师发的一条推广帖，为他在 AI Engineer（AIE）大会上的演讲引流：分享 grok 的 @bot 团队如何在保证质量的前提下保持极快的交付速度。帖子本身没有展开任何方法、数据或案例，信息全在 YouTube 视频链接里，属于典型的链接转发式预告。",
+    "insights": [
+      "帖子只给出「快且不牺牲质量」的结论性主张，具体做法需看视频才能获取。",
+      "可作为线索：关注 xAI 团队在 bot 产品上的工程节奏与发布流程。"
+    ],
+    "verdict": "只是转发视频链接的推广帖，正文无实质内容，需打开外链才有信息。",
+    "url": "https://x.com/poteto/status/2121673563489140863?a=7gE7X3dhKo5UFU_ovJo&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/Grok_Bot_%E5%9B%A2%E9%98%9F%E5%A6%82%E4%BD%95%E5%BF%AB%E9%80%9F%E4%BA%A4%E4%BB%98-140863.md"
+  },
+  {
+    "source": "weixin",
+    "month": "2026-12",
+    "title": "官方点名，Gemini 的 4 个神级 Skill。",
+    "clippedAt": "2026-12-08 17:15",
+    "publishedAt": "2026-12-08",
+    "priority": "高",
+    "keywords": [
+      "Gemini Skills",
+      "gemini-frontend-design",
+      "deep-research",
+      "modern-web-guidance",
+      "gemini-api-dev",
+      "Agent 上下文管理"
+    ],
+    "summary": "作者介绍了 Gemini 官方推荐的 4 个 Skill，并用「装/不装」两组对比实测说明效果。gemini-frontend-design 出自 google-gemini/demolab 仓库，专门纠正 Gemini 写前端时的固定「AI 味」，还能自动调用 Nano Banana 2 生成配图，并在最后强制截图做整页视觉验收；官方盲测偏好率 67%，对比第三方 Skill 为 75%。deep-research 只有 21 行、5 条规则，启动 3 个并行子 Agent 查资料，产出 61 条一手链接并发现官网文档中的上下文窗口矛盾，但更慢、更费 Token。modern-web-guidance 由 Chrome、Edge、Firefox、MDN 共同维护，收录 280 项 Web 特性和 210 份指南，常驻上下文只占约 205 Token，229 个任务通过率从 55% 升到 98%。gemini-api-dev 提醒模型「知识已过时」，禁用旧模型、锁定 SDK 版本，准确率达 96%。结论是前端 Skill 必装，简单查询不必用 deep-research。",
+    "insights": [
+      "这几个 Skill 的共同设计原则是「克制」：常驻上下文的 SKILL.md 只有几十行到 200 多个 Token，具体知识靠关键词检索按需拉取，从而在能力与上下文成本之间取得平衡。",
+      "应对模型知识过时的手法不是把参数写死，而是只列在线文档链接并要求写代码前先拉取核对，这样官方新增参数后生成代码也不会过时。",
+      "收益有明确代价：deep-research 让耗时从 8 分钟增至 14 分钟、Token 从 20 万增至 28 万，简单事实查询应主动关掉，是否启用取决于收益与成本之比。",
+      "前端 Skill 的价值不止审美，而是把「自动生图配图 + 整页截图视觉验收」纳入流程，让设计质量有可验证的闭环。"
+    ],
+    "verdict": "有官方盲测与通过率数据、可复现的装/不装对比、耗时的 Token 成本量化，以及安装与组合使用的具体建议，信息密度高且可直接操作，值得精读。",
+    "url": "https://mp.weixin.qq.com/s/lgyLHCQGDoi7LBrKgprSNQ",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/2026-12/%E5%AE%98%E6%96%B9%E7%82%B9%E5%90%8D%EF%BC%8CGemini_%E7%9A%84_4_%E4%B8%AA%E7%A5%9E%E7%BA%A7_Skill%E3%80%82-lgyLHC.md"
+  },
+  {
+    "source": "weixin",
+    "month": "2026-12",
     "title": "FDA - 分析方法既定条件：科学原则、现状与实践考量",
     "clippedAt": "2026-12-08 07:45",
     "publishedAt": "2026-12-08",
