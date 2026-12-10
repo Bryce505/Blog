@@ -1,5 +1,418 @@
 [
   {
+    "source": "x",
+    "month": "2026-12",
+    "title": "Google Flow 一键成片引热议",
+    "clippedAt": "2026-12-10 12:28",
+    "publishedAt": "2026-12-08",
+    "priority": "低",
+    "keywords": [
+      "Google Flow",
+      "Gemini",
+      "一键成片",
+      "AI 视频",
+      "自动化"
+    ],
+    "summary": "作者用一句「Google 大善人」感慨 Gemini 4 Neon 配合 Google Flow 能纯自动化一键成片，并附上视频演示，同时表示「不希望太多人看到，因为 X 太卷了」，还引用了一篇 X 文章链接。帖子没有给出具体操作步骤、参数或效果细节，只是表达惊叹和稀缺感。",
+    "insights": [
+      "Google Flow 与 Gemini 组合已能实现从提示到成片的端到端自动化，视频生成的门槛进一步降低。",
+      "「不想太多人看到」这类稀缺话术在 AI 工具帖中常见，通常意味着缺少可复用的方法细节。"
+    ],
+    "verdict": "只是附带视频的感叹式分享，没有可操作步骤或论证，信息量接近零。",
+    "url": "https://x.com/369Serena/status/2130276203651387571?a=UJa-e3l6XjwrucjBbaQ&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/Google_Flow_%E4%B8%80%E9%94%AE%E6%88%90%E7%89%87%E5%BC%95%E7%83%AD%E8%AE%AE-387571.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "如何掌控金钱的游戏",
+    "clippedAt": "2026-12-10 12:27",
+    "publishedAt": "2026-12-09",
+    "priority": "高",
+    "keywords": [
+      "自由月数",
+      "指数基金",
+      "财富日",
+      "归零风险",
+      "收益落差",
+      "复利"
+    ],
+    "summary": "一篇系统性个人理财长文。作者18岁开始投资，动机是买回对时间的掌控权。文章主张放弃预测市场，改用「自由月数」（可变现资产÷月真实开销）和「知足线」衡量财富；引用贝森宾德研究指出，1926—2016年美股全部净财富由表现最好的4%公司创造，由此得出「全买指数」与「极少数深度持股」两条同样成立的路径。文中用巴菲特十年赌约、伯克希尔三次腰斩、晨星「收益落差」等数据论证：先避免归零，再谈复利。最后落地为「财富日」：每年花6小时走完8个模块，产出一页《个人财富操作手册》。",
+    "insights": [
+      "衡量财富的单位应是「自由月数」而非金额：压低生活成本会同时抬高分子、缩小分母，比涨薪更快买到说「不」的权利。",
+      "预测崩盘不是你的工作——市场净财富由约4%的公司创造，但没人能提前识别，所以宽基指数与集中持有少数深研企业是同一组数据支持的两条合法路径。",
+      "永久性亏损很少来自下跌本身，而是「暂时下跌」撞上「坐不住的人」：晨星测算投资者择时损耗累计约3.8万亿美元。",
+      "靠意志力扛过崩盘不可靠，应靠默认设置与提前写好的规则（决策卡片、「暴跌时的信」、强制冷静期）把决策权从未来的自己手里拿走。"
+    ],
+    "verdict": "信息密度高、数据均有出处，且提供可直接执行的年度八模块清单与模板，属于少数值得逐字精读并照着做的长文。",
+    "url": "https://x.com/boss_leo_liu/status/2130637492491813212?a=80mejpBshuNrKCsMbKw&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/%E5%A6%82%E4%BD%95%E6%8E%8C%E6%8E%A7%E9%87%91%E9%92%B1%E7%9A%84%E6%B8%B8%E6%88%8F-813212.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "下一个大风口，是一人内容工作室",
+    "clippedAt": "2026-12-10 12:26",
+    "publishedAt": "2026-12-09",
+    "priority": "高",
+    "keywords": [
+      "一人内容工作室",
+      "Claude Code",
+      "ChatCut",
+      "AI工作流",
+      "Skill复用",
+      "选题判断"
+    ],
+    "summary": "作者提出“一人内容工作室”会是内容行业下一个风口，核心不是一个人干五个人的活，而是把选题标准、脚本结构、视觉风格、复盘方法写进一份 Skill，让 AI 按流程执行，人只负责开头定方向和最后做决定。文中用 Claude Code + ChatCut 桌面版跑通一条 60 秒短片的完整链路：先读取抖音 35 条作品数据，按“收藏÷播放”排序后发现副业复盘类收藏率 2.6%–3.7%，而模型测评仅 0.2%–0.6%；接着生成素材并排版，约 4 分钟导出；再发布到抖音（停在发布按钮前）；最后复盘写回本地 review-log.md 供下轮选题。作者称这套方法做出 3 个万粉账号、商单变现六位数。",
+    "insights": [
+      "真正的变化不是出片变快，而是个人判断力不再受人手限制——流程可外包，判断必须留在自己手里。",
+      "选题依据是可量化的：用“收藏÷播放”而非播放量排序，能直接筛出高价值内容方向，不同品类差一个数量级。",
+      "把选题标准、禁用词、资产风格、必须停下来确认的环节都写成 SKILL.md，跑得越多越懂你的号，形成复利。",
+      "耗人的不是单步操作，而是步骤间的交接（导入导出、切软件、重填简介），AI 工作台的价值在于把交接环节消除在同一个上下文里。"
+    ],
+    "verdict": "有完整可复现的工具链、具体数据与操作指令，并给出可直接套用的 Skill 方法，信息密度远超常规 AI 工具测评。",
+    "url": "https://x.com/Pluvio9yte/status/2130634610698867065?a=q4ZXChJ_DK1X_sklGL8&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/%E4%B8%8B%E4%B8%80%E4%B8%AA%E5%A4%A7%E9%A3%8E%E5%8F%A3%EF%BC%8C%E6%98%AF%E4%B8%80%E4%BA%BA%E5%86%85%E5%AE%B9%E5%B7%A5%E4%BD%9C%E5%AE%A4-867065.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "[译] 1277 万阅读财富神文：你这辈子，只需要富一次",
+    "clippedAt": "2026-12-10 12:26",
+    "publishedAt": "2026-12-10",
+    "priority": "高",
+    "keywords": [
+      "财富日",
+      "自由月数",
+      "指数基金",
+      "归零风险",
+      "收益差",
+      "复利"
+    ],
+    "summary": "作者 Noah 从 18 岁起投资，主张用「方案 B」——做普通工作、把收入大头投入低费率指数——换取对自己时间的掌控权。全文给出一套可执行的「财富日」流程：每年花约 6 小时、分 8 个模块盘点净资产、现金跑道与真实储蓄率；用「自由月数」而非金额衡量财富；做归零风险审计（杠杆、不懂的衍生品、单一持仓、急用钱入市、无现金缓冲）；再通过诚实自测把自己归入指数定投派、核心+精选派或商业分析师派；最后为崩盘时的自己预写一封「崩盘信」和一页纸操作手册。论据包括巴菲特十年赌约、Bessembinder 关于 4% 公司创造全部净财富的研究、晨星收益差与「历史终结错觉」实验。",
+    "insights": [
+      "用「自由月数 = 可动用资金 ÷ 真实月开销」衡量财富，降低开销等于双倍加分，比盯着收益率更能指导实际决策。",
+      "「只需要富一次」意味着避开归零（杠杆、不懂的期权、单一持仓、急用钱入市）比追求高收益更重要，牛市里保守留下的现金就是崩盘时的弹药。",
+      "波动只是扳机，永久性亏损来自坐不住的人；把决策权提前写进规则（自动加入机制让参与率从 37.4% 升到 85.9%）。",
+      "大师建议互相矛盾是因为听众不同，最贵的错误不是选错方法，而是明明是第一种人（指数派）却幻想自己是第三种人（商业分析师）。"
+    ],
+    "verdict": "提供可直接执行的年度复盘框架与清单，每个数字都附逻辑和论文出处，属于有方法、有证据、可落地的长文，而非泛泛理财鸡汤。",
+    "url": "https://x.com/Hamburgerai/status/2130850737311850597?a=_y_KNzH1Uraxfs7k_ek&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/%5B%E8%AF%91%5D_1277_%E4%B8%87%E9%98%85%E8%AF%BB%E8%B4%A2%E5%AF%8C%E7%A5%9E%E6%96%87%EF%BC%9A%E4%BD%A0%E8%BF%99%E8%BE%88%E5%AD%90%EF%BC%8C%E5%8F%AA%E9%9C%80%E8%A6%81%E5%AF%8C%E4%B8%80%E6%AC%A1-850597.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "How to master the game of money",
+    "clippedAt": "2026-12-10 12:23",
+    "publishedAt": "2026-12-09",
+    "priority": "高",
+    "keywords": [
+      "自由月数",
+      "指数投资",
+      "归零风险",
+      "Bessembinder研究",
+      "操作手册",
+      "财富日"
+    ],
+    "summary": "作者18岁开始投资，目的不是成为专业投资者，而是为了掌控自己的时间。文章给出四条核心论据：一是没人能预测市场，巴菲特2008年公开表示不知下月涨跌却照样买入，其十年对冲基金赌局也以指数基金大胜收场；二是财富应以「能说不的月数」衡量，即自由月数等于可动用资金除以真实月支出，降低开支与储蓄同时发挥双重作用；三是只需富一次，亏损50%需涨100%才回本，杠杆、期权、集中持股、短期资金入市、无现金缓冲是常见归零路径；四是Bessembinder研究显示1926—2016年美股全部净财富由表现最好的4%公司创造，全球六万余只股票中仅2.4%。方法落点是「财富日」：每年用一天填一页操作手册，写明够了的金额、储蓄率、应急跑道、归零审计、投资者类型、三层资产配置、决策卡片（无卡片不买）与跌30%才拆的崩盘信。",
+    "insights": [
+      "衡量财富的单位不是账户金额，而是「能说不的月数」；削减开支同时提高储蓄率，会从两端拉长自由时间。",
+      "预测市场的能力可能根本不存在，可复制的是能承受自身错误的操作方式，而不是预测能力。",
+      "绝大多数个股终生跑不赢国库券，全部净财富由极少数公司创造；这一事实同时支持买全市场指数与「一生只需十余次正确决策」。",
+      "先把归零路径（杠杆、期权、集中持股、短期资金入市、无现金垫）逐条排除，安全本身就是崩盘时的买入弹药。"
+    ],
+    "verdict": "数据与研究支撑扎实，观点有反直觉之处，并给出可直接执行的年度复盘模板和一页式操作手册，信息密度明显高于常规理财科普。",
+    "url": "https://x.com/antibearthesis/status/2130369758831034744?a=pfU-uzKFixvzH5XmVzY&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/How_to_master_the_game_of_money-034744.md"
+  },
+  {
+    "source": "weixin",
+    "month": "2026-12",
+    "title": "Codex + Obsidian，直接封神！",
+    "clippedAt": "2026-12-10 12:07",
+    "publishedAt": "2026-12-09",
+    "priority": "中",
+    "keywords": [
+      "Obsidian",
+      "Codex",
+      "obsidian-skills",
+      "kepano",
+      "第二大脑",
+      "AI 知识管理"
+    ],
+    "summary": "作者介绍 Obsidian CEO kepano 开源的 8 个仓库（合计近 9 万 Star）如何与 Codex、Claude Code 等 Agent 结合，搭出一套「第二大脑」工作流。核心是两个仓库：kepano-obsidian 提供库结构（几乎不用文件夹，笔记平铺在根目录，靠双链和属性串联，只用 Attachments、Daily、Templates 三个管理目录），obsidian-skills 用 7 个 Skill 把 Obsidian 的双链、属性、Callout、Base、Canvas 写法教给 Agent。作者自己搭了一套：把 536 个 Codex 会话、11890 条消息导成 Markdown，配 Web Clipper 收件箱和 AGENTS.md 规则，形成“收集—整理—查旧账—留经验”四步日常流程。文末依次介绍 Web Clipper、Importer、Minimal、JSON Canvas 等配套仓库，并给出“先装两个就够”的建议，同时提醒别一次把上万条聊天全部交给模型，注意 token 成本和隐私边界。",
+    "insights": [
+      "真正让 AI 整理知识库的关键，在于让 Agent 懂 Obsidian 的格式规矩（双链、属性、Base），而不只是能读写文件；格式不对的 Agent 会把库越用越乱。",
+      "kepano 的库反直觉地几乎不用主题文件夹，分类交给“分类笔记 + Base 数据库视图”，结构是为“连起来”服务的——链接密度越高，Agent 读到的上下文越完整。",
+      "聊天记录只是原始资料，从其中提炼出的规则才配当“记忆”，而且旧结论仍需人工复核；共享记忆实际共享的只是文件，模型内部记忆并不互通。",
+      "可持续的知识库必须靠归档和链接维持，人工整理两周就会放弃，把这类枯燥工作交给 Agent 才能让系统活下来。"
+    ],
+    "verdict": "实操流程（四步日常、7 个 Skill、AGENTS.md 规则）和几条诚实提醒值得参考，但大半篇幅是仓库清单与公众号引流，核心信息直接看 kepano-obsidian 和 obsidian-skills 两个仓库的 README 更高效。",
+    "url": "https://mp.weixin.qq.com/s/CVq7hqyjuVoZnNcKajasPQ",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/2026-12/Codex_%2B_Obsidian%EF%BC%8C%E7%9B%B4%E6%8E%A5%E5%B0%81%E7%A5%9E%EF%BC%81-CVq7hq.md"
+  },
+  {
+    "source": "weixin",
+    "month": "2026-12",
+    "title": "质谱核心指标，搞清楚分辨率和质量精度",
+    "clippedAt": "2026-12-10 10:37",
+    "publishedAt": "2026-11-10",
+    "priority": "高",
+    "keywords": [
+      "分辨率",
+      "质量精度 ppm",
+      "四极杆",
+      "单同位素质量",
+      "平均质量",
+      "线性动态范围"
+    ],
+    "summary": "文章从一句看似矛盾的话切入——低分辨四极杆仪器为什么也能在高精度测定中表现出色——系统梳理了质谱的四个核心指标。分辨率 R=m/Δm（按 FWHM 计算）只决定能否把相邻峰拆开，文中用 R 从 500 到 2000 的示例、噻虫嗪与对硫磷相差 0.0138 Da 的示例，以及蛋白同位素峰簇，说明分辨率不足和分辨率充足时的分离效果；质量精度用 ppm 衡量实测值与理论值的偏差，作者还以 m/z 279.0913 在不同 ppm 窗口下候选分子式从 1 个增到 16 个为例，说明 ppm 收紧一点价值多大。关键结论是分辨率和质量精度并不绑定：未校准的高分辨仪器照样会偏几十 ppm。对短句的解释是：完整蛋白的同位素簇本就无需拆开，四极杆只要把平均质量的包峰质心反复测稳即可；如今生物药需要单同位素质量，QTOF 和 Orbitrap 才成为标配。另附灵敏度（LOD、LOQ 与 S/N）与线性动态范围的取舍。",
+    "insights": [
+      "分辨率只回答“峰能不能分开”，质量精度只回答“读数离理论值多远”，二者没有强绑定：校准没做好的高分辨仪器照样能偏几十上百 ppm。",
+      "关于“低分辨四极杆也能测得很准”这一说法的合理解释，是完整蛋白的同位素簇本来就不需要拆开；四极杆测的是包峰质心（平均质量），胜在重复性好。",
+      "ppm 窗口直接决定未知物鉴定的候选空间：m/z 279.0913 在 1 ppm 下只剩 1 个分子式，10 ppm 下有 16 个，因此收紧 ppm 就是减少排除工作。",
+      "分辨率与灵敏度存在取舍：分辨率开高会拉长瞬态采集、减慢扫描周期、摊薄每个母离子的信号，S/N 往往下降，追求低检出限时有时反而要降分辨率。"
+    ],
+    "verdict": "概念拆解清晰、配可复现的数值示例和仪器厂商课件图，纠正“分辨率高就等于测得准”这一常见混淆，对做液质方法开发和数据分析的人可直接迁移使用。",
+    "url": "https://mp.weixin.qq.com/s/y6HSAqqIf_5AQcUDFkMMiw",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/2026-12/%E8%B4%A8%E8%B0%B1%E6%A0%B8%E5%BF%83%E6%8C%87%E6%A0%87%EF%BC%8C%E6%90%9E%E6%B8%85%E6%A5%9A%E5%88%86%E8%BE%A8%E7%8E%87%E5%92%8C%E8%B4%A8%E9%87%8F%E7%B2%BE%E5%BA%A6-y6HSAq.md"
+  },
+  {
+    "source": "weixin",
+    "month": "2026-12",
+    "title": "怎么把微信随手记、公众号文章快速同步到 Obsidian？",
+    "clippedAt": "2026-12-10 10:36",
+    "publishedAt": "2026-10-19",
+    "priority": "中",
+    "keywords": [
+      "Obsidian",
+      "微信同步",
+      "WXLink",
+      "ilink 协议",
+      "稍后读剪存",
+      "知识管理"
+    ],
+    "summary": "作者开源了一个 Obsidian 插件 WXLink，用于解决「把微信里的随手笔记和公众号文章低阻力同步进 Obsidian」的问题。文章先回顾了早期两种方案——服务号+插件、小程序+插件，指出它们都要经过第三方服务器，存在隐私顾虑，自建又太重。WXLink 改用腾讯官方 ilink 机器人网关（即微信 ClawBot 思路，参考了 Wechatian 插件并做二次开发），作者称其为目前最安全、稳定的双向通信方案。随后给出安装路径：借助 Agent 自动安装、从 Releases 手动放入插件目录，或用 BRAT；配置时扫码连接个人微信，发「测试」验证。功能上支持文字、链接、语音、图片、附件，统一按天落入 WXLink/inbox 文档，链接会单独剪存为笔记，纯文字可用「#单独保存」等触发词生成独立笔记。最后提醒：Obsidian 未开启时消息会延迟补收但保留时长不明，高频使用建议关闭「总是回复」以免触发网关限流。",
+    "insights": [
+      "绕开第三方服务器的关键在于使用腾讯官方 ilink 机器人网关，隐私与稳定性优于服务号/小程序中转方案。",
+      "以「按天时间线收件箱 + 后续 Agent 整理」的两段式流程降低记录阻力，先收集再加工。",
+      "用「#单独保存」这类触发词区分随手记与独立笔记，让纯文本也能按需结构化落库。",
+      "开源插件 fork 自 Wechatian，说明个人化改造常比等待通用工具更高效。"
+    ],
+    "verdict": "属于工具向实操教程，安装步骤与配置细节可操作，但内容偏单一插件的使用说明，无深度观点，适合有同步需求时按需查阅而非精读。",
+    "url": "https://mp.weixin.qq.com/s/9PUPDB5HlZRzu0HRcsY0iQ",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/2026-12/%E6%80%8E%E4%B9%88%E6%8A%8A%E5%BE%AE%E4%BF%A1%E9%9A%8F%E6%89%8B%E8%AE%B0%E3%80%81%E5%85%AC%E4%BC%97%E5%8F%B7%E6%96%87%E7%AB%A0%E5%BF%AB%E9%80%9F%E5%90%8C%E6%AD%A5%E5%88%B0_Obsidian%EF%BC%9F-9PUPDB.md"
+  },
+  {
+    "source": "weixin",
+    "month": "2026-12",
+    "title": "手把手液质维护系列文——离子源（涉及AB SCIEX，waters，安捷伦，岛津等）",
+    "clippedAt": "2026-12-10 10:34",
+    "publishedAt": "2026-11-22",
+    "priority": "中",
+    "keywords": [
+      "离子源维护",
+      "液质联用",
+      "喷雾针堵塞",
+      "锥孔清洗",
+      "背景噪音",
+      "AB SCIEX"
+    ],
+    "summary": "这是一篇面向液质联用（LC-MS）使用者的离子源维护操作手册，按品牌分别整理。AB SCIEX 部分最详细，列出七类常见故障的排查路径：质谱图标变红或离子源安装异常时，先查真空读数、再查喷雾头触点锈蚀；离子源被误识别为 Heated Nebulizer；喷雾针堵塞的判断方法（用注射器推 50% 甲醇水，观察能否直线喷出）与更换步骤；喷雾不稳定时依次排查气路压力、加热头温度、接头漏液和 O 圈老化；尖端严重放电与背景噪音偏高的处理；最后给出喷雾针、喷头超声和腔体擦拭的清洗流程。Waters 部分按污染程度分级：轻度污染只需关闭真空隔离阀，拆下一级锥孔用 1:1 甲醇水超声 20 分钟；重度污染则需泄真空拆下离子源块，加入甲酸后须再用纯水和纯甲醇各超声 10 分钟以去除残留。安捷伦与岛津仅给出日清洁和周清洁的图示。文末强调 O 型圈密封组件绝不能超声清洗。",
+    "insights": [
+      "喷雾针堵塞可用注射器手动推 50% 甲醇水判断：能直线喷出即正常，否则需更换而非清洗。",
+      "Waters 离子源按污染程度分级处理：轻度污染只需清洗锥孔且无需泄真空，重度污染才拆离子源块，可省大量停机时间。",
+      "加甲酸辅助超声去污后必须用纯水、纯甲醇各超声 10 分钟清除残留，否则残留酸会持续影响信号。",
+      "所有 O 型圈密封组件严禁超声清洗；且定期维护能同时降低故障率与背景噪音，延长离子源寿命。"
+    ],
+    "verdict": "按品牌分列的故障排查与清洗步骤实操性强，但属常规厂商标配流程、无独到观点，仅对使用同型号仪器的实验室有查阅价值。",
+    "url": "https://mp.weixin.qq.com/s/nfim834bkQVgAqMAJdV6Lw",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/2026-12/%E6%89%8B%E6%8A%8A%E6%89%8B%E6%B6%B2%E8%B4%A8%E7%BB%B4%E6%8A%A4%E7%B3%BB%E5%88%97%E6%96%87%E2%80%94%E2%80%94%E7%A6%BB%E5%AD%90%E6%BA%90%EF%BC%88%E6%B6%89%E5%8F%8AAB_SCIEX%EF%BC%8Cwaters%EF%BC%8C%E5%AE%89%E6%8D%B7%E4%BC%A6%EF%BC%8C%E5%B2%9B%E6%B4%A5%E7%AD%89%EF%BC%89-nfim83.md"
+  },
+  {
+    "source": "weixin",
+    "month": "2026-12",
+    "title": "OpenMS Skills：让 AI Agent 真会用质谱软件，还自己造了个新技能",
+    "clippedAt": "2026-12-10 10:30",
+    "publishedAt": "2026-12-10",
+    "priority": "中",
+    "keywords": [
+      "OpenMS",
+      "AI Agent",
+      "质谱数据分析",
+      "agent-native 接口",
+      "可复用技能",
+      "ChatMRM"
+    ],
+    "summary": "多伦多大学 Röst 组（OpenMS/OpenSWATH 核心开发者）在 bioRxiv 发布预印本，提出把 OpenMS 使用知识打包成 158 个「技能」（5 个顶层技能 + 153 个对应 TOPP 工具的子技能），作为 agent harness 插件，让 LLM Agent 能正确配置和运行质谱工具链。评估分三层：一是在 151 个 TOPP 工具上做基准，有技能时耗时降 45.6%、token 降 53.8%，成功率几乎不变（451/453 vs 452/453）；二是 OpenLipid 脂质组流程 100 次独立运行全部通过数据准备验证，中位 14.74 分钟/次、单次 423 万输入 token；三是 Agent 自主开发出 ChatMRM 峰选择技能，在 5% FDR 下识别 224/230 个手工注释肽段（97.4%），与专用深度学习方法 DeepMRM（97.0%）打平。另用非标定量蛋白组数据比较三种引导程度，发现 Agent 自主组装工作流倍数变化最准（5.23）但覆盖度最低。",
+    "insights": [
+      "技能补的是「程序性知识」而非执行能力：TOPP 基准显示成功率不变而耗时降 45.6%，说明 Agent 缺的是参数配置与依赖顺序知识，不是动手能力。",
+      "技能粒度决定效率：153 个「一工具一技能」的细粒度打包，让 Agent 精确加载所需知识，而非被整份 OpenMS 文档淹没。",
+      "准确度与覆盖度存在权衡：非标定量中「No paper」条件倍数变化最接近真值（5.23）但可定量蛋白最少，单一指标不足以评价工作流质量。",
+      "Agent 自主组装流程可能优于强制指定一体化工具（5.23 vs ProteomicsLFQ 的 2.98），但该结论仅由一个 12 运行的小数据集支撑，不宜过度推广。"
+    ],
+    "verdict": "文章对预印本的方法设计与局限（模型版本依赖、验证边界、token 成本、样本量小）拆解扎实、有可迁移的工程判断，但核心结论仍属方向性判断，且原文已把要点讲透，精读增益有限。",
+    "url": "https://mp.weixin.qq.com/s/WdqLtHY2n3gDmQdTJga1kQ",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/2026-12/OpenMS_Skills%EF%BC%9A%E8%AE%A9_AI_Agent_%E7%9C%9F%E4%BC%9A%E7%94%A8%E8%B4%A8%E8%B0%B1%E8%BD%AF%E4%BB%B6%EF%BC%8C%E8%BF%98%E8%87%AA%E5%B7%B1%E9%80%A0%E4%BA%86%E4%B8%AA%E6%96%B0%E6%8A%80%E8%83%BD-WdqLtH.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "AI 人物志 -- 土豆姐 Lauren（@poteto）",
+    "clippedAt": "2026-12-10 08:24",
+    "publishedAt": "2026-12-08",
+    "priority": "中",
+    "keywords": [
+      "Lauren Tan",
+      "AI 编程工作流",
+      "许愿式编程",
+      "pstack",
+      "代码库治理",
+      "提示词"
+    ],
+    "summary": "本文汇总了 Lauren Tan（@poteto，中文技术圈称“土豆姐”）在 X 上公开的 AI 编程方法论。她金融专业出身、自学转行，曾任 Netflix、Meta React Compiler 团队与 Cursor 工程师，现为 Grok Bot 核心工程负责人。文章按五个维度编排：底层工程观（“倒金字塔纠偏法则”：先改架构 API，再把每次 Review 的坑固化成类型、Lint 和 CI 硬门禁，自然语言规则最后才用）、对话心法（“许愿式编程”，用“提速 100 倍”“删掉一半代码”等极端指令逼模型跳出局部最优，配合 be empirical 与“复述我的目标”防幻觉）、词汇边界（叫得出术语才要得到效果）、自动化工具（pstack 开源技能包、Samwise 园丁 Bot）、管理与零基础成长（用格鲁夫《高产出管理》管多 Agent）。文末为 X 创意工坊 CLI/MCP 的推广教程。",
+    "insights": [
+      "AI 写出垃圾代码的根因是仓库环境差，不是模型笨：先把错误状态用类型和架构设计成写不出来，自然语言规则应排在最后。",
+      "提示词要带点“妄想症”：给出提速 100 倍、删一半代码这类极端目标，模型才会去重构算法与数据结构，而非局部微调。",
+      "代码库里过时的文档、注释和膨胀的 AGENTS.md 是负债——没有校验机制，会污染上下文并让模型“降智”。",
+      "你只能向 AI 提出自己想象得到的需求，掌握 Optimistic UI、Coyote Time 这类精确术语，等于直接调用行业最佳实践库。"
+    ],
+    "verdict": "方法论密度不低且附大量一手链接，但本质是二手索引与摘要集合，细节需跳原文，末尾近三分之一是 xworkmind 工具推广。",
+    "url": "https://x.com/boss_leo_liu/status/2130271276753457356?a=RbleHkrGc6MbfFDVD2w&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/AI_%E4%BA%BA%E7%89%A9%E5%BF%97_--_%E5%9C%9F%E8%B1%86%E5%A7%90_Lauren%EF%BC%88%40poteto%EF%BC%89-457356.md"
+  },
+  {
+    "source": "weixin",
+    "month": "2026-12",
+    "title": "一文搞懂Orbitrap 质谱仪进化史--从 QE 到 Astral的架构升级进化",
+    "clippedAt": "2026-12-10 08:21",
+    "publishedAt": "2026-10-30",
+    "priority": "中",
+    "keywords": [
+      "Orbitrap",
+      "Q Exactive",
+      "三合一 Tribrid",
+      "Orbitrap Astral",
+      "高分辨质谱",
+      "架构演进"
+    ],
+    "summary": "文章以「一粒离子的旅程」为线索，先简述 Orbitrap 静电场轨道阱的工作原理（离子切向注入后在中心电极外绕行并轴向振荡，振荡频率与质荷比平方根成反比，镜像电流经傅里叶变换成谱），再拆解 QE 的完整离子通路：离子源→传输管→S-lens→弯曲 flatapole 甩掉中性粒子→四极杆选母离子→C-trap 冷却打包→（HCD 碎裂）→Orbitrap 检测。随后按四代梳理架构演进：QE 奠定「四极杆+轨道阱」范式，但一级二级串行挤在同一 Orbitrap，速度受限；三合一 Tribrid 增加线性离子阱，实现筛选/碎裂/高分辨终检的流水线并行，2022 年 Ascend 用双 IRM 消除等待空档，让 Orbitrap 45 Hz 与离子阱 50 Hz 同时跑满；OE 系列在同范式下重构光路（矩形传输管、离子漏斗、超高场 Orbitrap）做小型化与提速；Astral 换赛道，加入基于非对称反射镜折叠飞行（>25–30 米）的 Astral 分析器，与 Orbitrap 分工并行，半秒内产出 1 张 240K 分辨率 MS1 加 100 张 MS²。结论是竞争焦点已从分辨率转向速度、并行度与易用性。",
+    "insights": [
+      "Astral 的关键不在于把分辨率做得更高，而在于把「准」和「快」物理拆给两个分析器并行，从而绕开「分辨率越高扫描越慢」的约束。",
+      "三合一 Ascend 的双 IRM 设计说明：仪器性能瓶颈常常不在检测器本身，而在前后级之间的等待空档，加一个缓冲单元即可消除。",
+      "QE 到 OE 属于同一范式的部件级重构（矩形传输管、离子漏斗、超高场 Orbitrap），与三合一、Astral 的架构级变革是两种不同性质的进步，不应混为一谈。",
+      "选型逻辑清晰可操作：深度结构解析（TMT、PTM、完整蛋白）优先三合一以换取 MSⁿ 深度，大队列、单细胞、血浆高通量则优先 Astral。"
+    ],
+    "verdict": "系统梳理了四代 Orbitrap 的架构差异与离子通路，对做蛋白质组/代谢组的人有实际选型参考价值，但本质是官方资料与培训内容的二次整理，缺少原始数据与独立评测，属于高质量科普而非独到研究。",
+    "url": "https://mp.weixin.qq.com/s/cik4jTZoWAicN9LEIV_4ew",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/2026-12/%E4%B8%80%E6%96%87%E6%90%9E%E6%87%82Orbitrap_%E8%B4%A8%E8%B0%B1%E4%BB%AA%E8%BF%9B%E5%8C%96%E5%8F%B2--%E4%BB%8E_QE_%E5%88%B0_Astral%E7%9A%84%E6%9E%B6%E6%9E%84%E5%8D%87%E7%BA%A7%E8%BF%9B%E5%8C%96-cik4jT.md"
+  },
+  {
+    "source": "weixin",
+    "month": "2026-12",
+    "title": "100 张质谱图，不加技能准确率不到 4%，加了约 97%：DeepMind 把解析流程做成了技能",
+    "clippedAt": "2026-12-10 08:16",
+    "publishedAt": "2026-11-28",
+    "priority": "高",
+    "keywords": [
+      "质谱解析",
+      "AI Agent 技能",
+      "DeepMind",
+      "Antigravity",
+      "暗物质",
+      "工具链"
+    ],
+    "summary": "DeepMind 于 11 月 25 日发布 Mass Spec Skills，把分析化学家解析串联质谱的四步流程（查谱库、定分子式、PubChem 捞同分异构体、逐个碎片验证）封装成 Antigravity 平台上的 agent 技能，底层调用 matchms、GNPS、MoNA、SIRIUS、MAGMa、MetFrag 等开源工具。在 100 张谱图评测中，无工具无联网时三个模型准确率均不足 4%，仅给联网旗舰模型仍漏掉 1/4 到 1/3，加技能后均在 97% 左右，轻量模型 Flash 追平旗舰且 token 消耗大降。文中给出一个完整案例：前体 m/z 395.1387 定为 C20H21ClN6O，PubChem 845 个异构体中有多个覆盖率同为 97.7% 打平，最终靠“脲基能否丢失 HNCO”的反应路径合理性排除并锁定 CID 137835447。作者也指出该技能依赖查库与模拟、绑定 Antigravity、缺乏第三方复现等边界。",
+    "insights": [
+      "4% 到 97% 的跃升不是模型变强，而是把调好的专用工具链交给 agent，模型只负责判断与串联。",
+      "只给联网反而危险：agent 现写查询脚本在前体窗口、加合物、噪声峰处极易崩，模型越弱越明显。",
+      "高分候选覆盖率完全相同时，决定性证据来自化学反应路径是否走得通（该丢的 HNCO 有没有丢），而非分数本身。",
+      "可迁移模式：任何“工具齐全但流程太长没人愿意跑”的领域——材料表征、基因组注释、气候后处理——都能照此拆成技能。"
+    ],
+    "verdict": "有具体评测数据、完整推理案例和明确的失败边界，且“把专家多步流程封装成 agent 技能”这一方法论可迁移到多个领域，值得精读。",
+    "url": "https://mp.weixin.qq.com/s/DxRaX2pXQvt__KzeqK2JOw",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/2026-12/100_%E5%BC%A0%E8%B4%A8%E8%B0%B1%E5%9B%BE%EF%BC%8C%E4%B8%8D%E5%8A%A0%E6%8A%80%E8%83%BD%E5%87%86%E7%A1%AE%E7%8E%87%E4%B8%8D%E5%88%B0_4%25%EF%BC%8C%E5%8A%A0%E4%BA%86%E7%BA%A6_97%25%EF%BC%9ADeepMind_%E6%8A%8A%E8%A7%A3%E6%9E%90%E6%B5%81%E7%A8%8B%E5%81%9A%E6%88%90%E4%BA%86%E6%8A%80%E8%83%BD-DxRaX2.md"
+  },
+  {
+    "source": "weixin",
+    "month": "2026-12",
+    "title": "分享一个我自己的Agent调度Skill，让Claude、GPT和Gemini完美协同。",
+    "clippedAt": "2026-12-10 08:10",
+    "publishedAt": "2026-12-10",
+    "priority": "高",
+    "keywords": [
+      "多Agent协同",
+      "Agent Cast",
+      "Skill机制",
+      "ACP协议",
+      "AI工作流",
+      "Claude/Codex/Gemini"
+    ],
+    "summary": "作者开源了一个名为 Agent Cast 的 Skill，用来解决「希望多个模型分工协同，却只能在三个窗口之间复制粘贴」的痛点。它的思路是不自建编排框架，而是在你原有的 Claude Code、Codex、Antigravity 等客户端里加一层很薄的 Skill：由 Skill.md 负责传话，中台脚本负责调用本机已安装的其他 Agent，场景 Markdown 文件负责定义规则；支持 ACP 协议和命令行两种适配。作者把日常多模型协作归纳为五种场景：各出一份独立方案、请顾问核实方案事实、按能力派活、审改动并分级限轮、随便问。核心规则是派活时只给原始需求和约束，答案由主 Agent 核实验收，决策权留在人手上。",
+    "insights": [
+      "多模型协同的瓶颈不是模型能力，而是派活的接口；一层薄 Skill 加上本机脚本就够，无需引入重型编排工具。",
+      "让多个模型独立出方案时必须只给原始需求，不给自己的思路，否则第二个模型会顺着第一个模型的思路走，两份 Token 买不到两条思考路径。",
+      "给审查型 Agent 定死规则：只报问题并分高、中、低三级，说不清触发场景就不报，默认最多审两轮，避免问题无限衍生。",
+      "把协作经验沉淀成可复用的场景 Markdown 文件，新模型就像新入职的同事，可按细分能力招进团队，只负责一件事。"
+    ],
+    "verdict": "给出了开源可用的具体工具与五类可操作协作场景，规则细节（独立出方案、审查分级限轮）来自实践，信息密度高，可直接照做。",
+    "url": "https://mp.weixin.qq.com/s/DJbTeSLYLn3qVMPA2O_5_g",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/2026-12/%E5%88%86%E4%BA%AB%E4%B8%80%E4%B8%AA%E6%88%91%E8%87%AA%E5%B7%B1%E7%9A%84Agent%E8%B0%83%E5%BA%A6Skill%EF%BC%8C%E8%AE%A9Claude%E3%80%81GPT%E5%92%8CGemini%E5%AE%8C%E7%BE%8E%E5%8D%8F%E5%90%8C%E3%80%82-DJbTeS.md"
+  },
+  {
+    "source": "weixin",
+    "month": "2026-12",
+    "title": "Google AI Pro免费领取一年使用方法",
+    "clippedAt": "2026-12-09 19:56",
+    "publishedAt": "2026-11-18",
+    "priority": "低",
+    "keywords": [
+      "Google AI Pro",
+      "免费试用",
+      "美区账号",
+      "支付卡绑定",
+      "自动续费",
+      "IP 风控"
+    ],
+    "summary": "文章是一份不足两百字的操作指南，讲的是如何领取 Google AI Pro（Gemini 高级版）为期 12 个月的免费订阅：先用美国网络环境注册一个美区 Google 账号，全程保持美国 IP，登录后绑定一张可用的支付卡，再通过文中给出的 tokenized 领取链接完成兑换。作者给出三点提示：建议用「小号」而非主账号；订阅成功后立刻取消自动续费，以免到期被扣款；优惠随时可能下架。若页面返回 403 或 400，通常是 IP 被判定异常，需要更换节点重试。全文只列步骤，不解释原理，也未交代资格条件、支付卡要求、账号封禁或退款等风险，属于典型的短期优惠攻略。",
+    "insights": [
+      "所谓「免费用一年」本质上是利用地区定价与促销资格的差价，能否成功取决于账号注册地、IP 和支付方式三者是否一致。",
+      "作者把 403、400 报错归结为 IP 问题，这反过来说明平台风控首先检查网络环境，而不检查账号本身。",
+      "订阅后立即取消自动续费，是把「免费」真正变成零成本的关键一步，否则到期会按美区原价扣款。",
+      "这类教程有效期很短，并且违反服务条款，存在账号被封、支付信息外泄以及订阅中途被回收的风险。"
+    ],
+    "verdict": "这只是操作步骤型优惠教程，正文几乎没有信息密度，时效性强且涉及绕过区域限制的合规风险，除想立刻领取的人以外不值得精读。",
+    "url": "https://mp.weixin.qq.com/s/7NBJtCtvFvDTF64vqbHxiw",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/2026-12/Google_AI_Pro%E5%85%8D%E8%B4%B9%E9%A2%86%E5%8F%96%E4%B8%80%E5%B9%B4%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95-7NBJtC.md"
+  },
+  {
+    "source": "weixin",
+    "month": "2026-12",
+    "title": "Orca 再次封神！",
+    "clippedAt": "2026-12-09 17:43",
+    "publishedAt": "2026-12-08",
+    "priority": "中",
+    "keywords": [
+      "Orca",
+      "AI 编程 Agent",
+      "Bot 自动化",
+      "多 Agent 编排",
+      "git worktree",
+      "开源工具"
+    ],
+    "summary": "文章介绍开源桌面应用 Orca 从「多 Agent 工作台」升级为「Bot 宿主」的变化。Orca 本身不做模型，而是识别本机已装的 Claude Code、Codex 等 CLI，让每个任务跑在独立 git worktree 里互不干扰。新版本主打 Bots：每个 Bot 有名字、职责、记忆（SOUL.md、MEMORY.md）和自动化规则，可从 Slack、Linear、GitHub、Gmail、Webhook 接活，把任务拆给 worker 执行后交回 PR，遇到需要决策的问题挂在 Needs you 栏等人工拍板。还支持定时触发、每 4 小时只读巡检生成建议、凌晨自动整理记忆，手机端可审批。作者认为价值在于全链路留在用户自己手里（本机、自订阅、独立 worktree、PR 需人审），缺点是基于 Electron 体积和内存偏大、连接器首次配置繁琐。",
+    "insights": [
+      "AI 编程工具正从「人开窗口指挥 Agent」转向「养 Bot 常驻待命」，入口从 IDE 前移到 Slack、Linear、GitHub 等团队日常工具中。",
+      "把每个任务隔离到独立 git worktree、PR 必须人工验收，是用工程约束而非模型自觉来控制 Agent 风险的可迁移做法。",
+      "Bot 的记忆被简化为可读可改、可撤销的 Markdown 文件，比黑箱向量记忆更易于审计和纠错。",
+      "链路自持（本机运行、自有订阅、随时可接手工作区）是与云端托管型 Bot 的核心差异点，也是选型时的关键判据。"
+    ],
+    "verdict": "信息具体、功能描述翔实，对新形态有观察价值，但本质是产品更新介绍加作者好评，缺少深度论证与可复用方法，值得略读而非精读。",
+    "url": "https://mp.weixin.qq.com/s/mPlIjPT3SKPF-N1xeV6Tow",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/2026-12/Orca_%E5%86%8D%E6%AC%A1%E5%B0%81%E7%A5%9E%EF%BC%81-mPlIjP.md"
+  },
+  {
     "source": "weixin",
     "month": "2026-12",
     "title": "花99开 Google AI 会员，如果只用 Gemini 和 Antigravity 就亏大",
