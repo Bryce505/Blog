@@ -1,5 +1,159 @@
 [
   {
+    "source": "weixin",
+    "month": "2026-12",
+    "title": "N-糖链百科：天然N-糖链结构分析的色谱文库",
+    "clippedAt": "2026-12-11 12:33",
+    "publishedAt": "2026-12-11",
+    "priority": "中",
+    "keywords": [
+      "N-糖链",
+      "PGC-LC-MS",
+      "糖组学",
+      "岩藻糖连接",
+      "人工智能",
+      "结构解析"
+    ],
+    "summary": "文章通过三则糖科学论文速递介绍N-糖链结构解析的新工具：一是AI驱动糖链提取、序列解码、构象预测与糖-蛋白相互作用建模的综述；二是构建226种天然N-糖链标准品文库，用PGC-LC-MS整合保留时间、诊断碎片离子和结构归属，支持靶向与非靶向糖组学比对；三是用LODES/MSn从串联质谱从头判定岩藻糖连接方式，无需标准品且不同质谱仪CID谱一致。整体强调标准化数据、结构文库和可自动化方法对糖科学的价值。",
+    "insights": [
+      "天然N-糖链标准品文库把保留时间、诊断碎片离子和验证结构整合，可突破仅靠组成数据与预测结构进行解析的局限。",
+      "AI在糖科学中的关键不只是增大模型复杂度，更在于高质量结构与功能数据的标准化表示、元数据沉积和数据高效方法。",
+      "LODES/MSn可在无标准品条件下从头判定岩藻糖的核心与天线连接，且低分辨与高分辨CID谱一致，有利于自动化。",
+      "三篇工作共同指向糖链分析从经验比对走向可扩展、可标准化的结构注释体系。"
+    ],
+    "verdict": "内容为三篇前沿论文的摘要式速递，方法信息具体但受众较窄，适合糖组学或质谱读者按需精读。",
+    "url": "https://mp.weixin.qq.com/s/fgPuBT_xNjyUp4rh0xxBUA",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/2026-12/N-%E7%B3%96%E9%93%BE%E7%99%BE%E7%A7%91%EF%BC%9A%E5%A4%A9%E7%84%B6N-%E7%B3%96%E9%93%BE%E7%BB%93%E6%9E%84%E5%88%86%E6%9E%90%E7%9A%84%E8%89%B2%E8%B0%B1%E6%96%87%E5%BA%93-fgPuBT.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "从0到1带你速通Google Antigravity，最新版完全攻略来了。",
+    "clippedAt": "2026-12-11 12:15",
+    "publishedAt": "2026-12-11",
+    "priority": "高",
+    "keywords": [
+      "Antigravity",
+      "Gemini",
+      "多 Agent 协作",
+      "AI Coding",
+      "工作流自动化"
+    ],
+    "summary": "作者是 Google AI Ultra 付费用户，认为 Antigravity 经过近三周高频迭代、缓存机制优化后，体验终于到了「可以心安理得推荐」的程度。文章依次讲解安装（独立客户端或从 Mac Gemini 客户端切换、两者额度分开算）、界面与模型选择、设置项优化，再用做素材库的小项目演示 /grill-me、/swarm、/run-workflow、/boost、/teamwork、/browser、/automation 等斜杠命令。核心区分是：/swarm 让 AI 管 AI、/run-workflow 让代码管 AI，前者像项目团队、后者像生产流水线。作者也吐槽了 Orchestrator 模式因切换模型导致前缀缓存失效反而更烧额度，明确不建议使用。",
+    "insights": [
+      "Orchestrator「聪明模型规划+便宜模型执行」理论省钱，但模型切换导致前缀缓存 100% 失效，实际更烧额度，甚至改思考深度也会击穿缓存。",
+      "/swarm 与 /run-workflow 的本质区别是「AI 管理 AI」还是「代码管理 AI」：确定性流程交给脚本，语义判断等不确定环节才拉起 Agent。",
+      "/boost 用多个独立上下文的 Agent 接力审查、找反例来突破单 Agent 的思维惯性和死循环，相当于在模型推理之上叠加一层 Agent 协作推理。",
+      "/teamwork 用阶段性审计和上下文文件交接，解决长程任务的错误累积与上下文遗忘，官方研究称借此证明了悬置 13 年的 Courtade-Kumar 猜想。"
+    ],
+    "verdict": "一线付费用户的实操攻略，命令对比（广度/深度/确定性/长度）和缓存失效等坑点具体可操作，信息密度远超常规测评。",
+    "url": "https://x.com/Khazix0918/status/2131212874148393120?a=JonqTpcKuJV_QiJcTLA&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/%E4%BB%8E0%E5%88%B01%E5%B8%A6%E4%BD%A0%E9%80%9F%E9%80%9AGoogle_Antigravity%EF%BC%8C%E6%9C%80%E6%96%B0%E7%89%88%E5%AE%8C%E5%85%A8%E6%94%BB%E7%95%A5%E6%9D%A5%E4%BA%86%E3%80%82-393120.md"
+  },
+  {
+    "source": "weixin",
+    "month": "2026-12",
+    "title": "通过CHO 细胞培养工艺来降低单抗电荷异构体的策略",
+    "clippedAt": "2026-12-11 12:11",
+    "publishedAt": "2026-12-11",
+    "priority": "高",
+    "keywords": [
+      "CHO细胞流加培养",
+      "电荷异构体",
+      "锌离子",
+      "降温策略",
+      "关键质量属性CQA",
+      "DOE响应面"
+    ],
+    "summary": "文章以表达曲妥珠单抗的CHO‑DG44细胞流加培养为对象，系统考察上游工艺参数对电荷异构体的调控作用。摇瓶实验分三部分：一是降温时机，第0天即降至35℃主峰占比最高但表达量显著下降，第3天降温可兼顾表达量与电荷分布；二是收获时间，随培养延长酸性异构体持续累积、主峰下降，第14天收获较优；三是金属离子，Mn²⁺影响微弱，Zn²⁺既提升主峰又提高表达量（适宜区间70–130 μM），高浓度Cu²⁺（400 μM）则损伤细胞并提高碱性异构体。最后用DOE响应面预测最优组合（35.13℃、Zn²⁺ 79.82 μM），在3L反应器验证：主峰提升12%、酸峰下降16%，表达量无明显损失，且平行罐重现性良好。作者也指出结论限于特定细胞株与分子，不可直接照搬。",
+    "insights": [
+      "电荷异构体优先在上游培养环节调控：下游离子交换纯化虽能去除异构体，但以收率损失为代价，监管也更认可通过工艺参数优化产品质量。",
+      "降温并非越早越好——第0天降温主峰占比最高却牺牲表达量，说明质量指标与产量之间存在权衡，第3天降温是兼顾二者的折中点。",
+      "锌离子是少见的「一箭双雕」变量：作为羧肽酶B辅酶调控C端赖氨酸加工，既提高主峰、降低酸性异构体，又提升表达量，但超过150 μM会抑制细胞生长。",
+      "收获终点不能只看表达量：培养后期细胞凋亡释放水解酶加剧脱酰胺，酸性异构体随时间单调累积，必须同步监控电荷异构体质量指标。"
+    ],
+    "verdict": "给出了具体可复现的工艺参数（降温时机、收获天数、Zn²⁺浓度区间）、机制解释与3L罐验证数据，并主动说明适用边界，对生物制药工艺开发人员信息密度和可操作性都很高。",
+    "url": "https://mp.weixin.qq.com/s/QGcW92QjCh917xABvCQvGA",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/2026-12/%E9%80%9A%E8%BF%87CHO_%E7%BB%86%E8%83%9E%E5%9F%B9%E5%85%BB%E5%B7%A5%E8%89%BA%E6%9D%A5%E9%99%8D%E4%BD%8E%E5%8D%95%E6%8A%97%E7%94%B5%E8%8D%B7%E5%BC%82%E6%9E%84%E4%BD%93%E7%9A%84%E7%AD%96%E7%95%A5-QGcW92.md"
+  },
+  {
+    "source": "weixin",
+    "month": "2026-12",
+    "title": "从0到1带你速通Google Antigravity，最新版完全攻略来了。",
+    "clippedAt": "2026-12-11 10:47",
+    "publishedAt": "2026-12-11",
+    "priority": "高",
+    "keywords": [
+      "Antigravity",
+      "Gemini",
+      "Agent 编排",
+      "/swarm",
+      "/run-workflow",
+      "Prompt 缓存"
+    ],
+    "summary": "这是一篇面向实操的 Antigravity 完整使用教程，作者从早期批评者转为推荐者，理由是经过近三周高频迭代、核心缓存机制优化后，体验已到「用着还不错」的程度。文章先讲安装（独立客户端与 Gemini 客户端内切换的差异）、界面与模型选择、设置项（界面布局、防休眠、Verbose 展示、上下文与额度指示器），再以一个「素材库」项目串联各功能：用 /grill-me 苏格拉底式追问理清需求，用 /swarm 蜂群多 Agent 分工，用 /run-workflow 让 Python 脚本调度 Agent 处理历史素材，用 /boost 多 Agent 接力修 Bug，用 /teamwork 支撑长程项目，以及 /browser、/automation 等。文中还穿插了 Orchestrator 因缓存失效反而更费额度、Worktree 清理不完善等踩坑经验。",
+    "insights": [
+      "/swarm 是「AI 管理 AI」，/run-workflow 是「代码管理 AI」——确定性环节交给传统代码，语义判断环节才拉起 Agent，这是最有价值的设计思路。",
+      "Orchestrator 编排模式理论省额度实则更费：模型频繁切换导致前缀缓存失效，甚至改思考深度也会 100% 击穿缓存。",
+      "/boost 用多个独立上下文的 Agent 接力审查与验证，相当于在模型推理能力之上再加一层 Agent 协作层的推理能力。",
+      "/teamwork 用阶段性审计防错误累积、用文件记录做上下文交接防遗忘，是长程任务的两个关键机制。"
+    ],
+    "verdict": "不是泛泛介绍，而是给出具体命令用法、功能边界划分和真实的踩坑与额度经验，可直接照着上手省大量试错时间。",
+    "url": "https://mp.weixin.qq.com/s/JQ46HMbVTNYuuIWl6LHPBQ",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/2026-12/%E4%BB%8E0%E5%88%B01%E5%B8%A6%E4%BD%A0%E9%80%9F%E9%80%9AGoogle_Antigravity%EF%BC%8C%E6%9C%80%E6%96%B0%E7%89%88%E5%AE%8C%E5%85%A8%E6%94%BB%E7%95%A5%E6%9D%A5%E4%BA%86%E3%80%82-JQ46HM.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "分享一个我自己的Agent调度Skill，让Claude、GPT和Gemini完美协同。",
+    "clippedAt": "2026-12-11 08:12",
+    "publishedAt": "2026-12-10",
+    "priority": "高",
+    "keywords": [
+      "Agent Cast",
+      "多 Agent 协同",
+      "Skill",
+      "ACP 协议",
+      "多模型分工"
+    ],
+    "summary": "作者开源了一个叫 Agent Cast 的 Skill，用来解决「知道 Gemini 适合探索、Claude 适合统筹、GPT 适合干活，却只能在三个窗口间复制粘贴」的问题。它不重造 Harness，只做薄薄一层：Skill.md 负责传话，中台脚本负责调度，场景 .md 定义协同规则，通过 ACP 协议或各家命令行适配 Claude Code、Codex、Antigravity 及 DeepSeek、Kimi、MiniMax 等产品。装好后在当前对话里一句话就能把任务派给另一个 Agent，并回收、验收结果。作者把日常协同归纳为五种场景：各出独立方案、顾问核实方案、按能力派活、审改动（问题分级、默认最多两轮）、随便问；场景与默认模型都可自定义，MIT 开源。",
+    "insights": [
+      "派活让对方独立出方案时，只给原始需求、背景和约束，不要透露自己已想好的方案，否则第二模型会顺着第一模型的思路走，花两份 Token 只买到一条思考路径。",
+      "顾问角色的核心是核实事实（查代码、配置、数据），且主 Agent 必须复核顾问结论，不能因为某个模型语气自信就采信。",
+      "代码审查要给问题分级并限制轮次（默认两轮），否则会陷入「审出 12 个、修完又冒出 10 个」的无限循环，审查目的是交付而非穷尽。",
+      "与其学习复杂的多 Agent 编排工具，不如做一层依附各家 Harness 的轻量 Skill，把自己积累的协作经验沉淀成可复用的场景文档。"
+    ],
+    "verdict": "提供了可直接安装使用的开源 Skill 和五种经过实践打磨的多模型协作场景，方法可迁移、可自定义，不是营销软文。",
+    "url": "https://x.com/Khazix0918/status/2130869392066126206?a=9wx3kSNKv4sKLLo7-ew&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/%E5%88%86%E4%BA%AB%E4%B8%80%E4%B8%AA%E6%88%91%E8%87%AA%E5%B7%B1%E7%9A%84Agent%E8%B0%83%E5%BA%A6Skill%EF%BC%8C%E8%AE%A9Claude%E3%80%81GPT%E5%92%8CGemini%E5%AE%8C%E7%BE%8E%E5%8D%8F%E5%90%8C%E3%80%82-126206.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "如何像聪明人一样清晰表达，把脑子里的想法讲出杀伤力 － Dan Koe 中文翻译",
+    "clippedAt": "2026-12-11 08:08",
+    "publishedAt": "2026-12-10",
+    "priority": "高",
+    "keywords": [
+      "清晰表达",
+      "写作框架",
+      "金字塔原理",
+      "微型故事",
+      "跨学科融合",
+      "内容创作"
+    ],
+    "summary": "作者Dan Koe结合自己写作、出书和上播客的经历指出，清晰表达不靠临场灵感，而靠长期积累8到10个核心观点并反复打磨，形成可随时调用的“精选专辑”。他给出三套阶梯框架：微型故事按“问题—放大痛感—解法”抓注意力；金字塔原理按“结论—论据—证据”组织逻辑；跨学科融合用其他领域模型制造差异化视角，再用痛点、案例、数据、隐喻等8种“思想乐高”填充长内容。结论是持续刻意写作并公开发布，用真实反馈筛选和深化观点。",
+    "insights": [
+      "表达高手并非临场即兴，而是反复调用自己已打磨的8到10个核心观点，重复是深化而非炒冷饭。",
+      "微型故事用“问题—放大痛感—给出解法”三步快速抓住注意力，适合短内容和开场。",
+      "金字塔原理强调答案先行，用3到5条论据和细节证据支撑，适合长文、播客和会议表达。",
+      "跨学科融合通过借用其他领域模型形成差异化视角，再用8种“思想乐高”填充长内容。"
+    ],
+    "verdict": "文章提供了三套可复用的表达框架和八种内容积木，方法具体、实操性强，适合写作和公开表达场景直接套用。",
+    "url": "https://x.com/ChrisHKAI/status/2130989212077822130?s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/%E5%A6%82%E4%BD%95%E5%83%8F%E8%81%AA%E6%98%8E%E4%BA%BA%E4%B8%80%E6%A0%B7%E6%B8%85%E6%99%B0%E8%A1%A8%E8%BE%BE%EF%BC%8C%E6%8A%8A%E8%84%91%E5%AD%90%E9%87%8C%E7%9A%84%E6%83%B3%E6%B3%95%E8%AE%B2%E5%87%BA%E6%9D%80%E4%BC%A4%E5%8A%9B_%EF%BC%8D_Dan_Koe_%E4%B8%AD%E6%96%87%E7%BF%BB%E8%AF%91-822130.md"
+  },
+  {
     "source": "x",
     "month": "2026-12",
     "title": "Google Flow 一键成片引热议",
