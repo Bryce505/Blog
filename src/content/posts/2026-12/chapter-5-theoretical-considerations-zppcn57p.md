@@ -1,83 +1,85 @@
 ---
 draft: true
 reviewNotes:
-  - "正文过短: 2868/13096=22% < 40%"
+  - "正文过短: 2902/13045=22% < 40%"
   - "1 张图没取到，正文里留着「图片暂缺」占位"
-  - "减法模式下篇幅 2,630 字符（原文 16,470，比例 16%）超出 9,058～15,646 字符的区间"
-title: "ELISA 的理论基础：抗原性、抗体亲和力与亲合力"
+  - "减法模式下篇幅 3,151 字符（原文 16,405，比例 19%）超出 9,023～15,585 字符的区间"
+title: "ELISA 的理论基础：抗原性、抗体亲和力与 Avidity 的界定"
 date: 2026-12-13
 category: "02分子表征"
 primaryTag: "02分子表征/相互作用/亲和力Affinity"
-description: "导读：ELISA 的读数最终由三件事共同决定——抗原表面究竟有多少可被识别的位点、抗体与这些位点的结合有多强、以及抗血清本身的多克隆组成如何随稀释而改变。这篇笔记按抗原、抗体、免疫应答的顺序，梳理这几个理论前提及其对检测方案的影响。"
+description: "ELISA 的成败不只取决于操作细节，更取决于对抗原—抗体相互作用本身的理解。本文从抗原的大小与表位数量、epitope/epitype/paratope 的术语界定、affinity 与 avidity 的区别出发，再落到抗体应答的类型与稀释对血清表观亲和力的影响，梳理一套可用"
 tags:
   - "02分子表征/相互作用/亲和力Affinity"
 sourceNotes:
-  - "Analytical technology/ELISA Assay/Chapter-5-Theoretical-Considerations-ZPPCN57P.md"
+  - "Analytical technology/ELISA Assay/ELISA Guidebook-John R. Crowther/Chapter-5-Theoretical-Considerations-ZPPCN57P.md"
 ---
 
-导读：ELISA 的读数最终由三件事共同决定——抗原表面究竟有多少可被识别的位点、抗体与这些位点的结合有多强、以及抗血清本身的多克隆组成如何随稀释而改变。这篇笔记按抗原、抗体、免疫应答的顺序，梳理这几个理论前提及其对检测方案的影响。
+ELISA 的成败不只取决于操作细节，更取决于对抗原—抗体相互作用本身的理解。本文从抗原的大小与表位数量、epitope/epitype/paratope 的术语界定、affinity 与 avidity 的区别出发，再落到抗体应答的类型与稀释对血清表观亲和力的影响，梳理一套可用于解释检测结果、设定试剂浓度的理论框架。
 
-## 抗原分子的大小决定可结合位点数的上限
+## 抗原大小如何决定可结合的 Fab 数量
 
-分子越大，其复杂性也就越高。Fab 结合的面积大概是 20nm^2，也就是 epitope 的表面积；通过计算分子的球形表面积，再把表面积除以 20，可以获得 Fab 结合位点的最大数量。
+分子越大，其复杂性也就越高。Fab 与抗原结合的面积大概是 20 nm²，也就是 epitope 的表面积；通过计算分子的球形表面积，再把表面积除以 20，可以获得 Fab 结合位点的最大数量。
 
-这个估算有两个前提需要明确写出：
+这一估算有明确的前提限制：
 
-> [!warning] 计算的前提
-> "Such a calculation is based on the facts that the whole surface is antigenic (rarely true) and that the molecules bind maximally"（Crowther, 2009, p. 127）
+> “Such a calculation is based on the facts that the whole surface is antigenic (rarely true) and that the molecules bind maximally” (Crowther, 2009, p. 127)
 
-也就是说，整个表面均具抗原性这一假设很少成立，且分子须达到最大结合。因此该数值只是上限，不是真实表位数。
+即该计算假定整个表面都具有抗原性（这很少是真实的），并且分子达到最大结合。
 
-**应用**：据此可以 calculate how much antibody is needed to saturate any agent, or measure the level of antibody attachment as a function of available surface（Crowther, 2009, p. 127）——前者用于估算饱和所需的抗体量，后者用于把抗体结合量表达为可用表面的函数。
+在实际应用上，这一计算可用来完成两件事：
 
-## 术语界定：epitope、epitype 与 paratope
+> “calculate how much antibody is needed to saturate any agent, or measure the level of antibody attachment as a function of available surface” (Crowther, 2009, p. 127)
+
+## epitope、epitype 与 paratope 的界定
+
+三个术语在讨论抗体特异性时经常被混用，需要分开：
 
 - **epitope**：即 antigenic site，抗原上被抗体识别的位点。
-- **epitype**：抗原上的一个区域，由一组化学结构非常相似的抗体（例如 mAb，它们定义重叠或相互关联的表位）所识别；可视为识别同一抗原位点、但特异性略有不同的抗体所对应的区域（Crowther, 2009, p. 128）。
+- **epitype**：抗原上的一个区域，由一组化学结构非常相似的抗体（例如定义重叠或相互关联表位的 mAb）所识别；可视为识别与同一抗原位点反应的抗体特异性略有不同的区域。
+
+> “An epitype is an area on an antigen that is identified by a closely related set of antibodies identifying very similar chemical structures (e.g., mAbs, which define overlapping or interrelated epitopes).” (Crowther, 2009, p. 128)
+
 - **paratope**：抗体上结合抗原表位的部分。
 
-epitope 与 epitype 的区别在于前者是单个结合位点，后者是一组抗体所共同界定的、允许特异性细微差异的区域。
+与之对应，抗体的结合强度分两个层次：单一结合位点的 affinity 与整体的 avidity。
 
-## affinity 与 avidity：单点结合能与整体结合强度
+## affinity 与 avidity：从单一结合位点到整体结合能
 
-**affinity（结合亲和力）** 指单个 epitope 与 paratope 之间的结合能，即抗原 epitope 与抗体 paratope 在单一结合位点上的相互作用强度。它由非共价作用介导，包括氢键、静电作用、范德华力和疏水相互作用，并以平衡解离常数 K_D 定义。
+**affinity（binding affinity）** 指单一 epitope 与 paratope 之间的结合能量，也就是抗原 epitope 与抗体 paratope 在单一结合位点上的相互作用强度。该相互作用由非共价作用介导，包括氢键、静电作用、范德华力与疏水相互作用，并以平衡解离常数（K_D）定义。
 
-**avidity（功能性亲和力）** 指与抗原的整体结合能，即抗体在每个结合位点上总结合强度的度量，又称 functional affinity。其影响因素有三个：结合亲和力、价数（valency），以及抗体与抗原的结构排布。
+> “The binding energy between an antibody molecule and an antigen determinant is termed affinity.” (Crowther, 2009, p. 136)
 
-两者的关系可以这样表述：avidity 代表一个抗体群体与不同抗原位点结合时，各个亲和力的总和所给出的平均结合能（Crowther, 2009, p. 130）；在血清这样的异质体系中，它可以看作血清中所含异质性抗体与各种抗原位点（epitope）之间所有不同亲和力的总和（Crowther, 2009, p. 137）。
+**avidity** 又称 functional affinity，指抗体与抗原的总结合能，是抗体在全部结合位点上总结合强度的度量。
 
-## 稀释会改变血清的表观亲合力
+> “The avidity represents an average binding energy from the sum of all the individual affinities of a population of antibodies binding to different antigenic sites” (Crowther, 2009, p. 130)
 
-血清的 avidity 在稀释时可能发生变化，因为稀释可能把某些抗体群体稀释掉（Crowther, 2009, p. 137）。这一点在方法学上常被忽略。
+影响 avidity 的因素有三个：1) 各结合位点的 binding affinity；2) 抗体的效价（valency）；3) 抗体与抗原的结构排布。
 
-> [!example] 高亲和力与低亲和力抗体的竞争
-> 血清中可能含有少量对某复合抗原高亲和力的抗体，同时含有大量低亲和力抗体。在血清未被大幅稀释的免疫分析条件下，高、低亲和力抗体竞争抗原位点，高亲和力抗体优先反应；稀释后高亲和力抗体的浓度不断下降，最终只剩低亲和力抗体（Crowther, 2009, p. 137）。
+## 抗体应答的异质性与检测形式的选择
 
-当操作者用免疫分析比较不同抗血清对一组抗原的差异活性时，这类问题尤其重要：由于异质抗体群体的动力学——各抗体分子的相对浓度与亲和力——任何血清的稀释都可能影响其区分抗原的能力（Crowther, 2009, p. 137）。
-
-## 抗体的产生：主动免疫、被动免疫与接种途径
-
-抗原刺激后产生的是多克隆抗体，且抗体类型并不限于 IgG；各抗体类型的产生时间顺序见下图。
+抗原刺激机体产生的是多克隆抗体，且抗体类型并不仅限于 IgG，各 isotype 出现的时间顺序如下图所示：
 
 *[图片暂缺]*<!--missing-image: TMX6RAKJ.png|-->
 
-### 被动免疫与主动免疫
+被动免疫（passive immunization）是直接给予中和抗体；主动免疫（active immunization）则是给予抗原、由机体自身产生保护性抗体。
 
-- **被动免疫**：直接注射中和抗体。
-- **主动免疫**：给予抗原，由机体产生保护性抗体。
+经 sc（皮下）或 im（肌内）途径接种，可诱导产生多种 isotype。此时必须考虑检测策略：是测定总抗体、采用 isotype-specific assay，还是通过检测抗原清除来评估疫苗接种效果。
 
-### 接种途径如何影响检测策略
+经口服或吸入途径免疫时，问题进一步聚焦到黏膜抗体：
 
-疫苗注射方式为 sc（皮下注射）或 im（肌内注射），这种方式可以诱导产生多种抗体类型（isotype）；因此必须考虑：究竟是用总抗体检测、isotype-specific assay，还是检测抗原清除，来评估疫苗接种效果。
+> “The immunoassayist must decide whether an assay for isotype-specific antibodies, notably IgA, may provide deeper insight into the benefits of vaccination than an assay for total antibody” (Crowther, 2009, p. 140)
 
-口服或吸入免疫则引出另一个判断：免疫分析的设计者必须决定，针对 isotype-specific 抗体（尤其是 IgA）的检测，是否能比总抗体的检测更深入地反映疫苗接种的获益（Crowther, 2009, p. 140）。
+即在特定情形下，针对 IgA 等同型抗体的检测可能比总抗体检测更能说明疫苗带来的保护作用。
+
+## 稀释如何改变血清的表观 avidity
+
+血清的 avidity 并非固定值，稀释本身即可改变它，因为稀释会去除某些抗体群体：
+
+> “It is important to realize that the avidity of a serum may change on dilution because an operator may be diluting out certain populations of antibodies” (Crowther, 2009, p. 137)
+
+典型的场景是血清中同时存在少量高亲和力抗体与大量低亲和力抗体。在稀释倍数不大的免疫测定条件下，两类抗体竞争抗原位点，高亲和力抗体会优先反应；随稀释进行，高亲和力抗体的浓度不断下降，最终只剩下低亲和力抗体。由于异质性抗体群体的动力学（各抗体分子的相对浓度与亲和力），任何血清的稀释都可能影响其区分不同抗原的能力。在用免疫测定比较抗原与不同抗血清的差异活性时，这一点尤其需要留意。
 
 ## 小结
 
-这几个理论前提的实践含义可以归纳为三点。其一，按表面积除以 20nm^2 得到的 Fab 结合位点数只是上限，真实表位数取决于表面有多少区域真正具有抗原性、以及结合是否达到饱和。其二，affinity 描述单一结合位点，avidity 描述整体结合强度，二者在异质抗血清中不能互相替代；稀释会改变抗体的群体组成，从而改变表观 avidity 与区分抗原的能力。其三，免疫途径决定了产生的 isotype 谱，检测应针对总抗体、特定 isotype 还是抗原清除，是需要在方法设计阶段就明确的边界条件。
-
-笔记本身并未展开的是：这些理论参数如何落到具体的实验条件与判定标准上，需要结合具体方法（如夹心 ELISA 定量、cut-off 值计算、抗体滴度测定）另行讨论。
-
-## 依据与出处
-
-（本文为减法模式，仅整理原笔记内容，无新增外部依据。）
+这套理论框架的核心在于区分两个层次：单个 epitope–paratope 相互作用的 affinity，与由亲和力、效价和结构排布共同决定的 avidity。抗原表面积除以 20 nm² 的算法只给出结合位点数的上限，其成立依赖“全表面具抗原性”与“最大结合”两个很少同时满足的假设，因此更适合用于试剂饱和量的估算而非精确计量。多克隆血清的 avidity 还会随稀释而漂移，使得检测形式（总抗体、isotype-specific 还是抗原清除）与稀释方案的选择直接决定结果的可解释性。
