@@ -2,6 +2,80 @@
   {
     "source": "x",
     "month": "2026-12",
+    "title": "OpenAI 开源项目送 6 个月 Pro？",
+    "clippedAt": "2026-12-14 08:10",
+    "publishedAt": "2026-12-13",
+    "priority": "低",
+    "keywords": [
+      "OpenAI",
+      "Codex for Open Source",
+      "免费额度",
+      "开源项目",
+      "薅羊毛"
+    ],
+    "summary": "帖子称 OpenAI 通过「Codex for Open Source」计划，向有活跃公开开源项目的开发者免费提供 6 个月 ChatGPT Pro（价值约 200 美元/月）、额外 API 额度，优质仓库还可获 Codex Security 安全审计；申请只需填姓名、ChatGPT 邮箱和公开 GitHub 仓库链接，无需绑卡，滚动审核。文中所谓「GPT-6.3 Astra」等说法无可靠来源，整体是带引流性质的薅羊毛帖。",
+    "insights": [
+      "帖子的可信度存疑：文中「GPT-6.3 Astra」等模型名称不存在，说明作者在夸大或编造细节，不能当作官方信息。",
+      "真实可核查的信息只有一条：OpenAI 确有面向开源维护者的 Codex/API 支持计划，且申请入口是官方表单。",
+      "这类「限时白嫖」帖常靠制造紧迫感（赶紧占坑）来换取转发，实际审核标准和名额都以官方页面为准。"
+    ],
+    "verdict": "典型薅羊毛引流帖，含虚构模型名称等不实信息，除一个官方申请链接外无可验证内容，不值得花时间精读。",
+    "url": "https://x.com/hodu382759/status/2132111566115860912?a=FaLljgpFDTA8ZRmvnt8&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/OpenAI_%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE%E9%80%81_6_%E4%B8%AA%E6%9C%88_Pro%EF%BC%9F-860912.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "I'm 30. If you feel lost in your 20s, read this",
+    "clippedAt": "2026-12-14 06:51",
+    "publishedAt": "2026-12-14",
+    "priority": "高",
+    "keywords": [
+      "个人品牌",
+      "心流",
+      "创业",
+      "技能学习",
+      "身份探索",
+      "差异化"
+    ],
+    "summary": "作者认为稳定职业、保命技能都是被贩卖的幻觉，停滞即衰败，唯一出路是持续构建属于自己的东西。他用几个论据支撑：学习应先选一个项目再按需补技能，而非先学完再做；引用心理学家Marcia的四种身份状态，指出迷惘感来自「未探索也未承诺」，而自建项目让探索与承诺同时发生；引用契克森米哈赖的心流研究，说明挑战与技能不匹配会带来焦虑或无聊，工作反而比闲暇更容易进入心流。他提出「差异化」和「整合」两种驱动，把人为旁观者、齿轮、隐士、构建者四类，结论是普通人应做内容、品牌、产品三件套，把痴迷变成生意，并给出30分钟自问练习作为起点。",
+    "insights": [
+      "先选一个要构建的东西，再按需学技能，比先系统学完再动手快得多，因为项目会逼出具体问题。",
+      "迷惘的本质是既没探索也没承诺，而自建项目能让探索和承诺同时发生，避免陷入只上课不动手的循环。",
+      "心流要求自设目标与难度匹配：挑战太高会焦虑、太低会无聊，两者都会让心智滑向混乱。",
+      "单一技能会随技术贬值，能快速学会任何技能并把价值交付给他人的能力才是真正的护城河。"
+    ],
+    "verdict": "文章把身份探索、心流理论和一人商业模式串成一套完整框架，并附可立即执行的写作练习，信息密度高；但结尾夹带工作坊与PDF推广，阅读时需自行过滤营销部分。",
+    "url": "https://x.com/thedankoe/status/2132159151375876178?a=WbSuxtgIpkD1gn6doOc&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/I%27m_30._If_you_feel_lost_in_your_20s%2C_read_this-876178.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "SheerID 学生认证工单过审教程",
+    "clippedAt": "2026-12-13 23:49",
+    "publishedAt": "2026-12-10",
+    "priority": "低",
+    "keywords": [
+      "SheerID",
+      "Google 学生认证",
+      "工单申诉",
+      "材料造假",
+      "C2PA 水印"
+    ],
+    "summary": "帖子转述论坛用户的做法：先向 SheerID 提交工单，几天后等对方要求补充学生证明，再用英文模板回复并上传多张所谓的在校证明材料，其中材料可用 AI 生成，只需先去除 C2PA 水印。作者称首次回复需 2 到 8 天，整体约 11 天可通过 Google 学生认证。",
+    "insights": [
+      "该帖的核心做法是伪造学生身份材料并规避 AI 图像水印检测，属于违反平台条款的欺诈行为，可能导致账号封禁乃至法律风险。",
+      "所谓“丝滑通过”取决于审核人力和时长的不确定性，成功率没有保证，不值得投入时间冒这种风险。",
+      "正规途径（在校邮箱、学生证件、学信网等）仍是唯一稳妥方式，违规记录还可能牵连同一账号下的其他资产。"
+    ],
+    "verdict": "本质是教人伪造材料绕过身份审核的违规教程，风险远高于收益，没有精读价值。",
+    "url": "https://x.com/2363yzzy/status/2131021112444334360?a=wyThwhs17U99ZUYxkQc&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/SheerID_%E5%AD%A6%E7%94%9F%E8%AE%A4%E8%AF%81%E5%B7%A5%E5%8D%95%E8%BF%87%E5%AE%A1%E6%95%99%E7%A8%8B-334360.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
     "title": "用 Gemini 生成学生认证材料的炫耀帖",
     "clippedAt": "2026-12-13 17:40",
     "publishedAt": "2026-12-07",
