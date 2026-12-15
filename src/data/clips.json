@@ -2,6 +2,139 @@
   {
     "source": "x",
     "month": "2026-12",
+    "title": "Google AI Pro 隐藏 4.99 刀订阅入口",
+    "clippedAt": "2026-12-15 23:07",
+    "publishedAt": "2026-12-14",
+    "priority": "低",
+    "keywords": [
+      "Gemini Pro",
+      "Google AI Pro",
+      "隐藏订阅优惠",
+      "Google Play",
+      "开源脚本",
+      "订阅省钱"
+    ],
+    "summary": "帖子称，网友通过修改此前拉取免费 Pro 订阅的脚本，在 58 个订阅选项中筛出一个 75% OFF 优惠 ID（g1.2tb.ai.12months_ip_75p），对应 Google AI Pro 5TB 从原价 19.99 美元/月降至 4.99 美元/月，可连续优惠 12 个月，一年能省 180 美元；无需学生认证，走 Google Play 官方结账。作者也说明，目前只在结算页调出优惠，尚未实际付款，能否开通取决于个人账号，且一年后恢复原价。",
+    "insights": [
+      "所谓隐藏优惠本质是订阅接口里未被公开的优惠 ID，并非官方公开促销，随时可能失效或被回收。",
+      "这类脚本需要用户自行下载第三方 zip 并配置运行环境，存在账号与支付信息风险，且帖子明确说尚未完成付款验证。",
+      "即便开通成功，也只是锁定首年优惠，性价比需按一年周期和税费核算，而非长期低价。"
+    ],
+    "verdict": "典型的优惠分享帖，标题夸张，附带可执行文件下载和外部链接，关键信息未经验证，只是做风险提醒，不构成可依赖的方法论或洞见。",
+    "url": "https://x.com/nmyx888/status/2132500389253824647?a=y5b43NIW311k01vzP9s&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/Google_AI_Pro_%E9%9A%90%E8%97%8F_4.99_%E5%88%80%E8%AE%A2%E9%98%85%E5%85%A5%E5%8F%A3-824647.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "读 Anthropic 上下文工程文章的感悟",
+    "clippedAt": "2026-12-15 06:30",
+    "publishedAt": "2026-12-13",
+    "priority": "中",
+    "keywords": [
+      "上下文工程",
+      "Agent 设计",
+      "上下文腐烂",
+      "Anthropic",
+      "信息筛选"
+    ],
+    "summary": "作者说自己刚开始学上下文工程，按 Gemini 推荐读了 Anthropic《Effective context engineering for AI agents》的前半段。作者原先以为上下文就是把提示词、工具和资料尽量都放进窗口，信息越全越好；但按 Agent 设计思路推演后，他意识到关键难点在于：后端能提供给模型的东西太多，必须从中挑出重点再输入模型，而“怎么选”本身极难。文章把大模型比作人脑，指出 token 变多会出现“上下文腐烂”，能回忆起来的关键信息反而变少，像容量已满的队列，必须丢弃旧内容才能接收新内容。",
+    "insights": [
+      "上下文不是放得越全越好：输入内容一多，反而会稀释关键信息，出现上下文腐烂",
+      "Agent 设计的核心难题是“选什么放进上下文”，信息怎么获取反而是次要问题",
+      "“上下文像容量已满的队列”这个类比有助于理解：窗口不是仓库，必须主动丢弃内容才能维持质量"
+    ],
+    "verdict": "帖子只给出了个人读后感，并转述了 Anthropic 文章的几个概念；它本身没有展开方法细节，不过所引用的原文值得按链接去精读。",
+    "url": "https://x.com/antiAIvo/status/2132075700492398850?a=N1YC2VXwUA5e11u9jas&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/%E8%AF%BB_Anthropic_%E4%B8%8A%E4%B8%8B%E6%96%87%E5%B7%A5%E7%A8%8B%E6%96%87%E7%AB%A0%E7%9A%84%E6%84%9F%E6%82%9F-398850.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "四大视频平台，一路走好？",
+    "clippedAt": "2026-12-14 21:42",
+    "publishedAt": "2026-12-12",
+    "priority": "低",
+    "keywords": [
+      "悬念式引流",
+      "长视频平台",
+      "kanju.ai",
+      "无实质信息",
+      "X 帖子"
+    ],
+    "summary": "作者只写了一句“腾讯视频、爱奇艺、优酷和芒果TV，一路走好。以后再谢我吧”，并附上 kanju.ai 的链接，暗示自己做出了一个能替代或冲击这四家长视频平台的产品，但全文没有说明它是什么、怎么用，也没有提供任何数据、体验或论据，属于典型的悬念式引流帖。",
+    "insights": [
+      "帖子通篇只有立场宣言，加上一句“以后谢我”，既没有提供产品说明，也没有给出证据，因此信息量为零。",
+      "这类帖子是否值得跟进，取决于链接中的落地页，而不是帖子本身；建议先看产品形态，再决定要不要投入注意力。",
+      "对长视频平台发出“格局已变”式的喊话成本极低，因此可以把它看作营销信号，而不是行业判断。"
+    ],
+    "verdict": "这只是为自家产品做悬念引流的短帖，没有可验证信息，也没有可操作内容，除非对链接内容本身感兴趣，否则不值得花时间。",
+    "url": "https://x.com/EthanTideX/status/2131625092056805579?a=Ha4wFd0JVcG3I7k8jew&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/%E5%9B%9B%E5%A4%A7%E8%A7%86%E9%A2%91%E5%B9%B3%E5%8F%B0%EF%BC%8C%E4%B8%80%E8%B7%AF%E8%B5%B0%E5%A5%BD%EF%BC%9F-805579.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "斯坦福免费课：与AI思考不废脑",
+    "clippedAt": "2026-12-14 21:27",
+    "publishedAt": "2026-12-12",
+    "priority": "中",
+    "keywords": [
+      "斯坦福课程",
+      "Thinking with AI",
+      "AI 与思考能力",
+      "学习能力",
+      "免费资源"
+    ],
+    "summary": "作者推荐斯坦福今年新开的课程 Thinking with AI，指出该课一个有意思的关注点：如何在用 AI 的同时，不至于慢慢丢掉自己思考和学东西的能力。课程视频与练习均已免费公开，并附上项目页面链接。",
+    "insights": [
+      "用 AI 的隐藏成本是思考与学习能力的慢性退化，值得作为独立问题来设计对策",
+      "斯坦福把「与 AI 一起思考」开设成正式课程，说明 AI 素养正在进入大学课程体系",
+      "课程配套视频与练习免费公开，可作为自学的结构化材料"
+    ],
+    "verdict": "只是一条带链接的简短推荐，但指向的是免费公开、主题有实质价值的斯坦福课程资源，值得点开一看而非精读原帖。",
+    "url": "https://x.com/AIExplorerTim/status/2131611764630638791?a=yJfkb_s4iXVgJ1XBjK0&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/%E6%96%AF%E5%9D%A6%E7%A6%8F%E5%85%8D%E8%B4%B9%E8%AF%BE%EF%BC%9A%E4%B8%8EAI%E6%80%9D%E8%80%83%E4%B8%8D%E5%BA%9F%E8%84%91-638791.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "土豆姐直播内容译制分享",
+    "clippedAt": "2026-12-14 21:08",
+    "publishedAt": "2026-12-12",
+    "priority": "低",
+    "keywords": [
+      "土豆姐",
+      "直播译制",
+      "资源分享",
+      "X帖子"
+    ],
+    "summary": "作者花 52 块买下「土豆姐」一场直播的内容并逐句译成中文，直接公开分享，表示无需署名，鼓励读者当成自己翻译取用。实质性信息仅为资源分享，没有提出观点、案例或方法；若不知道「土豆姐」是谁，这条帖子本身没有信息量。",
+    "insights": [
+      "这是典型的资源型分享帖，价值几乎全在视频内容中，文本本身没有信息量。",
+      "「说自己翻译的也行」的措辞，暗示二次翻译或转发在圈内常见，若要使用需注意内容来源与版权边界。"
+    ],
+    "verdict": "纯转发资源链接和情绪表达，没有可判断的观点或方法，实际价值全在视频里，因此需回到原文才能评估。",
+    "url": "https://x.com/OpenCils/status/2131722707175911638?a=pdIIstmKqck3w0B_PVo&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/%E5%9C%9F%E8%B1%86%E5%A7%90%E7%9B%B4%E6%92%AD%E5%86%85%E5%AE%B9%E8%AF%91%E5%88%B6%E5%88%86%E4%BA%AB-911638.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "How to get dangerously good at learning anything with AI agents (Claude, ChatGPT, Gemini, Grok)",
+    "clippedAt": "2026-12-14 21:07",
+    "publishedAt": "2026-12-14",
+    "priority": "中",
+    "keywords": [],
+    "summary": "Greg Isenberg 提出的学习方法论：不要先让 AI 给你排课程表，而是先描述一个几个月后想真实应对的场景（如10分钟看留存图并提实验方案），写下能用的工具与时间限制，存为 goal.md；在学的第一天就做一次「期末考试」并原样保存答案与自信度，让 AI 按「能独立做／给提示能做／给提示也不会」分桶，只围绕最薄弱的一点去找行话、原始出处和真实案例；再让 AI 把网上的案例改造成停在揭晓答案前的决策题、角色扮演或数据文件用于反复练习，并用 mistakes.md 记录错误、隔几天换场景重考。文章引用一项近千名高中数学生的研究：用标准 GPT-4 界面的学生练习成绩高 48%，撤走 AI 后考试反而低 17%，而教师向模型提供解法与提示的第三组几乎消除了这种下滑；又用 Duolingo「一天一节课也算连续打卡」的实验（14 日留存相对提升 3.3%，但达成每日目标的人变少）示范什么叫「先自己做决定再看结果」。最后给出周一到周五的半小时节奏、让 agent 夜间备课的定时提示，以及一段可复制的搭建 prompt。",
+    "insights": [],
+    "verdict": "",
+    "url": "https://x.com/gregisenberg/status/2132214273338228872?s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/How_to_get_dangerously_good_at_learning_anything_with_AI_age-228872.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
     "title": "OpenAI 开源项目送 6 个月 Pro？",
     "clippedAt": "2026-12-14 08:10",
     "publishedAt": "2026-12-13",
