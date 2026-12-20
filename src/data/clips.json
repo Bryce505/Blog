@@ -2,6 +2,133 @@
   {
     "source": "x",
     "month": "2026-12",
+    "title": "Anna's Archive 免翻墙网址分享",
+    "clippedAt": "2026-12-19 19:56",
+    "publishedAt": "2026-12-19",
+    "priority": "低",
+    "keywords": [
+      "Anna's Archive",
+      "电子书资源",
+      "镜像站",
+      "网址分享",
+      "网络安全"
+    ],
+    "summary": "帖子给出两个声称可免翻墙访问的 Anna's Archive 地址（annas-archive.is 与 annasarchive.io），并说明「已测试可访问」；作者明确表示是否为原站需读者自行判断，未提供任何验证方法、来源说明或安全提示。",
+    "insights": [
+      "帖子只提供可用性结论，不提供域名真实性验证，镜像站存在钓鱼与假站风险，需自行核对官方渠道",
+      "对影子图书馆类资源站，域名频繁更换，保存「官方公布的镜像列表」比保存单个域名更可靠"
+    ],
+    "verdict": "内容仅为转发链接且未做任何验证，安全风险高，缺乏可操作信息，需自行求证真伪。",
+    "url": "https://x.com/435hz/status/2134192536465842260?a=jtb7staqtzTBkjaWGS0&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/Anna%27s_Archive_%E5%85%8D%E7%BF%BB%E5%A2%99%E7%BD%91%E5%9D%80%E5%88%86%E4%BA%AB-842260.md"
+  },
+  {
+    "source": "weixin",
+    "month": "2026-12",
+    "title": "FDA发布《良好审查指南：新药申请（NDA）和生物制品许可申请（BLA）》！",
+    "clippedAt": "2026-12-19 15:39",
+    "publishedAt": "2026-12-14",
+    "priority": "中",
+    "keywords": [
+      "FDA",
+      "临床药理学审查",
+      "MAPP 5100.7",
+      "NDA/BLA",
+      "良好审查实践",
+      "剂量优化"
+    ],
+    "summary": "文章完整翻译了FDA CDER药品评价与研究中心发布的MAPP 5100.7《良好审查实践和程序：新药申请（NDA）和生物制品许可申请（BLA）的临床药理学审查》，并附上中英文对照。该文件由临床药理学办公室（OCP）制定，首次以书面形式明确四项核心审查问题：临床药理学证据对有效性的支持程度、拟定剂量对一般人群是否适当、基于内在因素是否需对亚群调整剂量，以及食物-药物相互作用和药物-药物相互作用的管理策略；同时规定RPM、主审评员、整合审查主笔人、组长、签署人等角色的职责与署名条件，并给出基于议题（issue-based）的审查模板结构（如3.3.1至3.3.4节及附录中生物分析方法、PK/PD、群体PK、暴露-反应、生物标志物、机制性安全性评估等）。核心方法是基于风险的审查和全部证据的综合评估。",
+    "insights": [
+      "FDA首次把OCP的审查归入四个必须回答的问题，形成固定框架，使临床药理审查从逐项罗列研究转为围绕有效性证据、剂量适当性、内在因素亚群、相互作用四条主线组织。",
+      "审查采用基于议题的跨学科整合模板，并由主笔人牵头整合；所有署名者必须实质参与选题、起草或评审、批准，并共同承担OCP的立场与建议，以避免责任分散。",
+      "文件明确要求讨论“已评估但不影响暴露”的内在因素与相互作用，并说明支持阴性结论的数据是否充分，以避免只用一句“未发现影响”草率带过。",
+      "安全性原则上放到拟给药方案的风险-获益评估中讨论；只有在存在机制性依据、且重大安全风险可能超过疗效获益时，才在有效性证据部分提前提示。"
+    ],
+    "verdict": "这是官方监管政策文本的中英对照翻译，对从事FDA申报的注册、临床药理与定量药理人员有直接操作价值；但对普通读者而言偏窄、属程序性条款，且原文件本身公开可查，精读的必要性有限。",
+    "url": "https://mp.weixin.qq.com/s/LERhtW9xdHjG5pUB2BVLPw",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/2026-12/FDA%E5%8F%91%E5%B8%83%E3%80%8A%E8%89%AF%E5%A5%BD%E5%AE%A1%E6%9F%A5%E6%8C%87%E5%8D%97%EF%BC%9A%E6%96%B0%E8%8D%AF%E7%94%B3%E8%AF%B7%EF%BC%88NDA%EF%BC%89%E5%92%8C%E7%94%9F%E7%89%A9%E5%88%B6%E5%93%81%E8%AE%B8%E5%8F%AF%E7%94%B3%E8%AF%B7%EF%BC%88BLA%EF%BC%89%E3%80%8B%EF%BC%81-LERhtW.md"
+  },
+  {
+    "source": "weixin",
+    "month": "2026-12",
+    "title": "Claude Code 完全指南 ④ 高级篇",
+    "clippedAt": "2026-12-19 12:10",
+    "publishedAt": "2026-12-01",
+    "priority": "高",
+    "keywords": [
+      "Claude Code",
+      "MCP",
+      "Skills",
+      "Hooks",
+      "Subagents",
+      "权限配置"
+    ],
+    "summary": "这是系列教程的第 4 篇，主题是 Claude Code 的五类扩展机制，以及权限与 CI 集成。文章逐一介绍：MCP 通过 HTTP、SSE、stdio 三种传输方式连接外部数据源，支持 local、project、user 三级作用域，并给出 .mcp.json 的配置写法；Skills 是用 Markdown 打包的可复用工作流，说明目录位置、frontmatter 字段与 500 行以内的拆分建议；Hooks 在 PreToolUse、PostToolUse 等生命周期事件自动执行脚本，强调 hook 是硬性规则，而 CLAUDE.md 只是建议；Subagents 有独立上下文，分内置的只读、计划、通用三类，可自定义并隔离支线任务；最后给出权限 allow、ask、deny 规则、-p 非交互 CI 用法与最佳实践。结论是：五个扩展各有分工，应按需渐进引入，每加一个都会占用上下文；规则错了两次才写进 CLAUDE.md，流程重复三次才做成 Skill。",
+    "insights": [
+      "CLAUDE.md 只是建议，Hook 才是能强制拦截的硬规则，二者作用不同。",
+      "判断该不该抽象成配置的经验法则是：规则错两次才写入 CLAUDE.md，流程重复三次才做成 Skill。",
+      "扩展机制不是越多越好，每个 Skill 描述、MCP 工具定义都会在每次请求时注入上下文；保持精简、按需加载才是关键。",
+      "把子代理当作隔离支线任务上下文的方式：日志、搜索结果由它处理并只回传摘要，避免主对话被占满。"
+    ],
+    "verdict": "内容是高密度的实操配置指南，涵盖 MCP、Skills、Hooks、Subagents、权限五个扩展的具体语法、字段与取舍原则，具备可直接复制使用的方法和明确的经验法则，值得收藏精读。",
+    "url": "https://mp.weixin.qq.com/s/3BCIKquyALKhYTIi4L8riQ",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/2026-12/Claude_Code_%E5%AE%8C%E5%85%A8%E6%8C%87%E5%8D%97_%E2%91%A3_%E9%AB%98%E7%BA%A7%E7%AF%87-3BCIKq.md"
+  },
+  {
+    "source": "weixin",
+    "month": "2026-12",
+    "title": "Claude Code 完全指南 ② 基础篇",
+    "clippedAt": "2026-12-19 12:08",
+    "publishedAt": "2026-11-29",
+    "priority": "中",
+    "keywords": [
+      "Claude Code",
+      "AI 编程助手",
+      "权限模式",
+      "CLAUDE.md",
+      "上下文管理",
+      "工作流"
+    ],
+    "summary": "这是系列五篇中的第二篇，面向已经装好 Claude Code 的读者，讲日常怎么用。内容包括：启动与第一句话的写法；交互界面各区域的作用；「提问→规划→编辑→验证」的工作流，建议复杂任务先要方案、不要直接改代码；三种快捷输入前缀（/ 命令、! Shell、@ 引用文件）以及多行输入和粘贴图片的按键；五种权限模式（Manual、Accept Edits、Plan、分类器自动放行、bypassPermissions，后者慎用）与 Shift+Tab 切换；用 CLAUDE.md 写项目约定、/init 生成草稿、分层作用域与 200 行以内的建议；最后是用 /compact 压缩上下文、/clear 清空对话，以及用 -c、-r 恢复会话。全篇以命令清单和表格为主，属于操作手册式说明。",
+    "insights": [
+      "工作流的关键不在写代码，而在先让 Claude 说明要改哪些文件、怎么改，确认后再动手，把审查点放在编辑之前而非之后。",
+      "CLAUDE.md 的价值在于把你本来要反复解释的项目约定一次性写清；它要短（建议 200 行内），过长会挤占上下文、分散重点。",
+      "权限模式可以按风险场景调整：在陌生代码库或敏感项目里使用默认模式和 plan 模式，只有在长任务中，为了减少打断，才切换到自动放行。",
+      "上下文需要主动管理：长会话用 /compact 压缩，而不是一直累积，否则重点会被稀释。"
+    ],
+    "verdict": "内容准确、条理清晰的命令与配置速查，实用但没有独到观点或深层方法，适合作为查阅手册而非精读文章。",
+    "url": "https://mp.weixin.qq.com/s/SSesP8NcQh0K4h3Eda8JLw",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/2026-12/Claude_Code_%E5%AE%8C%E5%85%A8%E6%8C%87%E5%8D%97_%E2%91%A1_%E5%9F%BA%E7%A1%80%E7%AF%87-SSesP8.md"
+  },
+  {
+    "source": "weixin",
+    "month": "2026-12",
+    "title": "Claude Code 完全指南 ① 入门篇",
+    "clippedAt": "2026-12-19 12:07",
+    "publishedAt": "2026-11-28",
+    "priority": "中",
+    "keywords": [
+      "Claude Code",
+      "Agents",
+      "终端 CLI",
+      "安装配置",
+      "MCP",
+      "AI 编程工具"
+    ],
+    "summary": "该文是 Claude Code 五篇系列教程的第一篇，面向从「听说过大名」到装好、跑通的读者。开头先厘清定位：它是在终端里运行的 agentic coding tool，并非代码补全插件，能读整个代码库、跨文件改代码、跑命令、提交 Git、连 MCP 外部系统；文章用「观察—思考—调用工具—看结果」的 Agentic Loop 解释其工作原理，并逐一说明 CLAUDE.md、Skills、MCP、Subagents、Hooks 各对应循环的哪个环节。随后对比它与 Cursor、Copilot、Cline 的形态差异，点出网络、上下文窗口、改完需人工审查等局限。主体部分是 macOS、Linux、Windows（包括 WSL）的安装指南：列出原生脚本、Homebrew、apt、dnf、apk、WinGet、npm 各渠道的完整命令，以及签名指纹、PATH 报错、终端选错、首次登录、指定版本、更新与卸载等细节，最后以三条小结收尾。",
+    "insights": [
+      "Claude Code 的本质是「给目标自己想办法完成」的 Agent 循环，MCP、Skills、Hooks、Subagents 都是在这个循环不同位置插入的扩展点，理解循环比记功能清单更重要。",
+      "它的差异化优势在于终端原生自主代理能力与强可定制性，而非补全速度，因此更适合多文件重构、陌生代码库理解和批量机械改动。",
+      "官方推荐原生二进制安装而非 npm，Homebrew、WinGet 等包管理器不会自动更新，需手动升级，这是实际使用中最常见的问题。",
+      "默认配置需能访问 claude.ai 与 Anthropic API，中国大陆网络环境需提前处理连通性，且改完代码必须人工审查再提交或部署。"
+    ],
+    "verdict": "安装命令与排错细节扎实、可直接照做，但整体属于官方文档的整理复述，缺少独到观点，需要安装 Claude Code 时照着操作即可，不必精读。",
+    "url": "https://mp.weixin.qq.com/s/7R8Ke_3Jvk9OO0GCBApTKg",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/2026-12/Claude_Code_%E5%AE%8C%E5%85%A8%E6%8C%87%E5%8D%97_%E2%91%A0_%E5%85%A5%E9%97%A8%E7%AF%87-7R8Ke_.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
     "title": "开源插件 Craft Flow 接入 Google Flow",
     "clippedAt": "2026-12-17 13:18",
     "publishedAt": "2026-12-16",
