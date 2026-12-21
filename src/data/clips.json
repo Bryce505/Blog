@@ -2,6 +2,235 @@
   {
     "source": "x",
     "month": "2026-12",
+    "title": "Claude Code 最佳实践再思考",
+    "clippedAt": "2026-12-21 08:03",
+    "publishedAt": "2026-12-18",
+    "priority": "低",
+    "keywords": [
+      "Claude Code",
+      "AI 编程",
+      "最佳实践",
+      "仓库配置",
+      "长会话"
+    ],
+    "summary": "Anthropic 团队的一条推广帖：随着模型能力提升、会话时长大幅拉长，在 Claude Code 中与模型协作的方式也在改变；他们写了一篇深度文章，讲实际工作中这种变化是什么样，以及如何配置代码仓库，让你能信任模型交付的结果。帖文本身只给出链接，没有展开任何论据或方法细节。",
+    "insights": [
+      "模型变强、会话变长会改变人机协作的分工方式，旧的提示与工作流习惯需要重估",
+      "要信任 AI 交付的代码，关键在仓库层面的设置，而不只是单次对话的技巧"
+    ],
+    "verdict": "仅是一条指向官方博客的链接推广帖，正文无实质信息，需打开原文才有内容。",
+    "url": "https://x.com/ClaudeDevs/status/2133677663692947473?a=wcFrPFc3gTKiW4ucTrc&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/Claude_Code_%E6%9C%80%E4%BD%B3%E5%AE%9E%E8%B7%B5%E5%86%8D%E6%80%9D%E8%80%83-947473.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "Codex 做视频的 15 个开源仓库清单",
+    "clippedAt": "2026-12-21 07:33",
+    "publishedAt": "2026-12-20",
+    "priority": "低",
+    "keywords": [
+      "Codex Skill",
+      "AI Agent 做视频",
+      "Remotion",
+      "FFmpeg 自动化",
+      "开源工具清单",
+      "视频工作流"
+    ],
+    "summary": "作者列出 15 个让 Codex、Claude Code 自动做视频的开源项目，并按用途分为三类：Skill 类（video-shotcraft 的 124 种镜头卡、rea-video 逐镜头拆解、ffmpeg-skill 的 41 个剪辑工具、anything2explainer 主题转讲解视频）、出片引擎（HyperFrames、Remotion、Manim、Three.js）和后期管线（auto-editor 自动剪掉静音和口播停顿、faster-whisper 用于语音转字幕、MoviePy）。它给出的用法是先把 Skill 放进 skills 目录，再把引擎写进 AGENTS.md，然后让模型先出 10 秒样片并验收，再批量执行。",
+    "insights": [
+      "真正把 agent 变成剪辑师的路径是分层：Skill 负责决策和镜头编排，引擎负责渲染，后期工具负责处理素材；这三类工具缺一不可。",
+      "先让 agent 出 10 秒样片，由人工验收，再批量持续执行，是一种成本较低的验收流程，值得迁移到其他 agent 自动化场景。",
+      "把引擎能力写进 AGENTS.md，相当于给 agent 配置项目说明，这比在对话中反复描述更稳定。",
+      "清单里多个项目的 star 数（如 110k、121k）明显与实际不符，说明这份资源列表的可信度需要自行核实。"
+    ],
+    "verdict": "本质上是把现成链接做成的清单，再加上“转发给你的 Codex”这类引流话术；而且多项 star 数明显被夸大，因此没给出验证过程和实测效果，适合当成快速查找索引，而不必精读。",
+    "url": "https://x.com/MarkBaii/status/2134524599576690720?a=Po6xfEML3QBzy5EzquI&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/Codex_%E5%81%9A%E8%A7%86%E9%A2%91%E7%9A%84_15_%E4%B8%AA%E5%BC%80%E6%BA%90%E4%BB%93%E5%BA%93%E6%B8%85%E5%8D%95-690720.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "免费社区大学申请换学生邮箱福利",
+    "clippedAt": "2026-12-21 07:30",
+    "publishedAt": "2026-12-20",
+    "priority": "中",
+    "keywords": [
+      "教育优惠",
+      "学生邮箱",
+      "信息差",
+      "云服务额度",
+      "社区大学",
+      "AI 工具"
+    ],
+    "summary": "作者指出美国部分社区大学申请零成本、门槛低（有高中毕业证即可，无需文书和面试），一两天就发学生邮箱。用这个邮箱可领 Google AI Pro 学生版一年含 5TB 云盘、OpenAI 100 美元 Codex 额度、Azure 100 美元云额度、JetBrains 学生包、GitHub 学生包与 Copilot，以及 Spotify、Apple Music 学生价。帖子给出三所免费申请的学校：Atlantic Cape、Otero、Northampton，并附上申请入口和步骤，提醒 Atlantic Cape 12 月 21 日至 1 月 4 日放寒假。",
+    "insights": [
+      "“信息差”的利润来自流程门槛而非资源稀缺：申请免费社区大学即获得学生身份凭证",
+      "学生身份是科技产品定价体系中的一条漏洞，同一份邮箱可叠加多个平台的免费额度",
+      "时效性是这个套利机会的关键变量，学年、假期和活动截止日期决定窗口期",
+      "该做法存在违反各平台服务条款的风险，资格真实性与后续注销问题需自行评估"
+    ],
+    "verdict": "步骤具体、附学校与截止日期，可操作性强，但本质是叠加领取优惠的清单，存在合规与账号风险，且深度观点较少。",
+    "url": "https://x.com/Zhuhuifei1226/status/2134498190884049108?a=zETvmW8elT8WWMkKzrw&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/%E5%85%8D%E8%B4%B9%E7%A4%BE%E5%8C%BA%E5%A4%A7%E5%AD%A6%E7%94%B3%E8%AF%B7%E6%8D%A2%E5%AD%A6%E7%94%9F%E9%82%AE%E7%AE%B1%E7%A6%8F%E5%88%A9-049108.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "0元白嫖美国.edu邮箱的8个渠道",
+    "clippedAt": "2026-12-21 07:30",
+    "publishedAt": "2026-12-19",
+    "priority": "低",
+    "keywords": [
+      "edu邮箱",
+      "SheerID验证",
+      "社区大学申请",
+      "临时邮箱",
+      "edu.eu.org",
+      "Muse自动化"
+    ],
+    "summary": "作者称截至2026年底仍有免费拿到美国大学学生身份的办法：从 Atlantic Cape、Otero、Northampton、Maricopa 四所社区大学免申请费提交入学申请，不选课、不缴费也能拿到真实 .edu 邮箱、学生 ID 和录取信，用来通过 SheerID 验证；另有 DuckMail、1TempMail 等 .edu.kg、.edu.gr 临时邮箱，以及 nic.eu.org 免费 edu.eu.org 三级域可自建别名邮局。文末引导把流程交给 Muse 自动填写并批量接收验证码。",
+    "insights": [
+      "所谓“真实学生身份”其实是把免申请费、不选课的开放录取当作绕过 SheerID 学生优惠验证的捷径，属于滥用机制而非正规途径。",
+      "临时 edu 后缀邮箱（.edu.kg、.edu.gr）只能通过宽松的后缀校验，面对 SheerID 这类真实学籍核验基本无效。",
+      "edu.eu.org 三级域自建邮局是成本最低的长期方案，但需要人工审核并用 Cloudflare 路由配合。",
+      "整套操作依赖具体学校的招生系统细节，时效性极强，随时可能被修补或封号，作者本人也承认过去有“被封号”风险。"
+    ],
+    "verdict": "本质是薅学生优惠、滥用学校申请的灰产教程，末尾还带 Muse 工具推广，信息易失效且存在合规风险，不值得按指南照做。",
+    "url": "https://x.com/half_of_snow/status/2134229555435258362?a=ehXVmbyR4CLjHeWt_UI&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/0%E5%85%83%E7%99%BD%E5%AB%96%E7%BE%8E%E5%9B%BD.edu%E9%82%AE%E7%AE%B1%E7%9A%848%E4%B8%AA%E6%B8%A0%E9%81%93-258362.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "用 fxtwitter API 让 Agent 读取 X 内容",
+    "clippedAt": "2026-12-21 07:28",
+    "publishedAt": "2026-12-21",
+    "priority": "中",
+    "keywords": [
+      "fxtwitter",
+      "Agent 工具",
+      "X 内容抓取",
+      "API",
+      "Antigravity"
+    ],
+    "summary": "作者推荐 fxtwitter API 作为让 AI Agent 访问 Twitter/X 内容（包括 X Article）的方案：开源免费，限制为每 IP 每分钟 1000 次请求，普通用途足够。使用时只要提示 Agent 用 fxtwitter 请求即可，并附官方文档链接。作者补充，自己曾把 X 链接直接交给 Antigravity，回头看会话历史发现它主动调用了 fxtwitter API；但部分模型不知道该工具，需主动提示。",
+    "insights": [
+      "fxtwitter API 是让 Agent 绕过 X 官方接口限制、读取推文与长文的低成本方案，限额对个人用途充裕",
+      "部分模型会自主选择第三方抓取服务，但可靠性不稳定，工程上应在提示词中显式指定工具",
+      "遇到“Agent 居然能直接抓到”的情况，值得回溯会话历史，往往能发现可复用的隐藏工具链"
+    ],
+    "verdict": "提供了一条具体可用的工具与限额信息，实用但内容简短，属于单点技巧而非深度分析。",
+    "url": "https://x.com/dotey/status/2134778081307173318?a=SGELwTUJskbNoVgGSCA&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/%E7%94%A8_fxtwitter_API_%E8%AE%A9_Agent_%E8%AF%BB%E5%8F%96_X_%E5%86%85%E5%AE%B9-173318.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "Google Antigravity 手机端使用完整配置与 24 小时云端电脑指南",
+    "clippedAt": "2026-12-20 18:59",
+    "publishedAt": "2026-12-19",
+    "priority": "高",
+    "keywords": [
+      "Google Antigravity",
+      "Remote Control",
+      "Remote Agents",
+      "PWA",
+      "云端开发环境",
+      "agy CLI"
+    ],
+    "summary": "文章系统介绍如何用手机通过 Google Antigravity 遥控电脑上的 AI，以及如何使用 24 小时云端电脑。作者拆解两条链路：本地 Remote Control 通过 agy CLI 后台守护进程或桌面 App 开启，手机端以 PWA 添加到主屏幕；云端 Remote Agents 提供可绑定 GitHub、跑测试、实时预览和定时任务的 Ubuntu 容器。文中给出 iPhone 用 Safari 安装避免白屏、Mac 防休眠、远程安全断开、共享额度计费等避坑说明，并建议日常采用官方 PWA 加云端代理，局域网可用 agy --hub 或 Tailscale 提速。",
+    "insights": [
+      "手机端并非独立 App，最稳方案是 Safari/Chrome 将网页添加为 PWA，iPhone 应避开 Chrome 添加主屏幕以免登录态隔离导致白屏。",
+      "本地 Remote Control 走 Google 加密中转，不要求同一 Wi-Fi 或内网穿透，但需电脑开机联网且不休眠，可用 Keep computer awake 或 caffeinate 保活。",
+      "Remote Agents 本质是 24 小时在线云 Linux 开发机，能绑定 GitHub、开云端终端/浏览器并跑定时任务，但读不到本地未同步文件和本地桌面软件。",
+      "云端与本地共用账号额度池，不另收云主机费；免费版和 Google AI Plus 不支持，需 Pro/Ultra 或企业账号，并警惕失控定时任务消耗额度。"
+    ],
+    "verdict": "内容为可操作的完整配置指南，覆盖安装、PWA 避坑、云端能力、计费与安全，信息密度高，适合需要远程使用 AI 的读者精读。",
+    "url": "https://x.com/ai_goge/status/2134120156876161231?a=yNvnb4Xi1-GihQ3j9og&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/Google_Antigravity_%E6%89%8B%E6%9C%BA%E7%AB%AF%E4%BD%BF%E7%94%A8%E5%AE%8C%E6%95%B4%E9%85%8D%E7%BD%AE%E4%B8%8E_24_%E5%B0%8F%E6%97%B6%E4%BA%91%E7%AB%AF%E7%94%B5%E8%84%91%E6%8C%87%E5%8D%97-161231.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "AI 10X acceleration in 2027",
+    "clippedAt": "2026-12-20 14:20",
+    "publishedAt": "2026-12-18",
+    "priority": "中",
+    "keywords": [
+      "AI指数加速",
+      "Agentic Swarm",
+      "弱RSI",
+      "认知差与落地差",
+      "AI网络安全",
+      "生物黑客"
+    ],
+    "summary": "作者认为AI能力按指数复合增长，而传播与扩散是线性的，由此产生「认知差」与「落地差」：实验室领先湾区AI圈约半年，领先科技圈约一年，领先世界更久；因此头部实验室今天的营收在3—5年后看会显得很小。他把2025年11月Claude Opus 4.5发布看作Agentic时代与弱RSI的定调时刻，并预测2027年会是更大的爆发年：agentic swarm成为默认形态（OpenAI曾用约1万个agent并行攻克Navier–Stokes）、企业像重接电线一样按AI重构组织流程、三十年的安全债被LLM引爆并催生首家AI原生安全巨头、数学之后生物与材料等领域因S曲线叠加而「突然可用」、生物医药受监管庇护而民间生物黑客先行、消费与企业市场终将大收敛。",
+    "insights": [
+      "能力指数增长而传播扩散线性，导致实验室、AI公司、科技圈、普通世界之间存在多层时间差；这个滞后本身就是最大的商业与投资机会。",
+      "估值原则：指数型公司才配指数估值，为线性公司付指数价格是市场崩坏的信号（作者称2020—2021和当前都在发生）。",
+      "Agentic swarm将取代单体agent成为默认形态，企业组织会转向更小团队+更强信息流通，roadmap让位于evals。",
+      "命名即政治：用「swarm」这类词描述多智能体协同，会直接影响公众与监管态度，AI行业在PR上系统性失分。"
+    ],
+    "verdict": "观点密度高、框架清晰（认知差/落地差、S曲线叠加、AI品味、大收敛），但多为个人定性预测且作者自承省略了原计划的数据图表，缺乏可验证依据，适合快速扫读而非精读。",
+    "url": "https://x.com/eladgil/status/2133665154470683001?a=VRLPKNuyQ2HLpykvBZ8&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/AI_10X_acceleration_in_2027-683001.md"
+  },
+  {
+    "source": "weixin",
+    "month": "2026-12",
+    "title": "Obsidian连接器：打通跨agent的记忆共享",
+    "clippedAt": "2026-12-20 13:39",
+    "publishedAt": "2026-12-17",
+    "priority": "高",
+    "keywords": [
+      "Obsidian Connectors",
+      "跨Agent记忆共享",
+      "Now.md状态页",
+      "Agent Skills",
+      "Claude",
+      "ChatGPT"
+    ],
+    "summary": "文章介绍Obsidian官方推出的Connectors连接器：把一个本地Markdown笔记库当作公共记事本，同时接入Claude、ChatGPT、Cursor、Codex、Grok Bot等多个Agent，从而解决在各AI之间反复交底、无法共享上下文的问题。文中给出官方插件入口地址、开启Obsidian CLI（桌面端1.12.7以上）的前置步骤、各客户端的一键安装命令，以及推荐的落地做法：先只维护一个项目目录下的Now.md状态页，记录已完成项和唯一的Next step，由所有AI读取；每轮结束让AI把进度写回文件。文章还介绍了仓库自带的7个官方Skill（Markdown读写、Bases、Canvas、CLI检索等），提示纯云端Agent需改用obsidian-headless，并提醒不要把敏感笔记整库开放。最后提供4组可直接复制的提示词：首次建档、跨AI续写、收尾回写、双端分工交接。",
+    "insights": [
+      "跨AI协作的断层源于记忆被平台各自锁定；把记忆放回本地Markdown，是绕开这一问题的根本办法。",
+      "用单页Now.md（只包含已完成项和唯一的Next step）作为公共状态记录，比让AI检索整个笔记库更稳妥，也能节省token。",
+      "像计划安排一样的“收尾时把进度写入文件”，比“开工时重新交代背景”更关键；前者让多Agent交接可以重复进行，后者一次昂贵的成本可以省掉。",
+      "连接器本身不上传文件，但只要AI读取了笔记，内容就会进入该模型的上下文；因此隔离出项目目录是第一道隐私保护措施。"
+    ],
+    "verdict": "给出完整可执行的配置路径、安装命令和4组现成提示词，方法可直接使用；同时用“单页Now.md”这一反直觉的极简做法解决多AI协作中记忆不互通的常见问题，信息密度较高。",
+    "url": "https://mp.weixin.qq.com/s/i7UiXc1fFd2ku1Q8cFBdHQ",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/2026-12/Obsidian%E8%BF%9E%E6%8E%A5%E5%99%A8%EF%BC%9A%E6%89%93%E9%80%9A%E8%B7%A8agent%E7%9A%84%E8%AE%B0%E5%BF%86%E5%85%B1%E4%BA%AB-i7UiXc.md"
+  },
+  {
+    "source": "weixin",
+    "month": "2026-12",
+    "title": "Claude Code 团队发布新版最佳实践",
+    "clippedAt": "2026-12-20 13:35",
+    "publishedAt": "2026-12-20",
+    "priority": "高",
+    "keywords": [
+      "Claude Code",
+      "最佳实践",
+      "auto mode",
+      "沙箱",
+      "deny 规则",
+      "hook"
+    ],
+    "summary": "Claude Code 团队（Lydia Hallie）重写官方最佳实践，核心论点是重心已从写 prompt 转向配置 setup。因为模型能连续跑数小时、多会话并行，人退出 loop 后，原先由人做的引导、审批、拒绝、检查、启动会话，要分别交给模型、auto mode、deny 规则与沙箱、测试/hook/CI/新审查者、主会话。全文按引导、审批、检查、编排四部分展开，共 11 条建议：删掉 CLAUDE.md 里对新模型已过时的强调指令、清理旧 allow 规则、配置 autoMode 信任名单与 deny 规则、开操作系统级沙箱、把长会话搬到云端、用退出码为 2 的 hook 强制检查、每个 PR 跑同一套 CI 与 CODEOWNERS、让 Claude 先审 PR，最后用主会话编排多个云端 thread。文中附了大量可直接复制的配置与 prompt。",
+    "insights": [
+      "模型变强、人退出 loop 之后，每个原本由人把关的环节都必须由模型、harness 或环境中的一个接手——这是配置优先于 prompt 的根本原因。",
+      "CLAUDE.md 里的 IMPORTANT、NEVER 等强调对新模型会起反作用；规则应写成普通句子并说明原因，真正不可破的约束要落到 deny 规则、hook 或 CI。",
+      "权限只审查命令文本，npm test 这类命令的副作用只能靠操作系统级沙箱限制读写与联网，且沙箱是兜底而非安全边界。",
+      "hook 退出码决定行为：检查失败必须转成 exit 2 并写入 stderr，否则 Claude Code 会当成 hook 损坏而直接结束会话。"
+    ],
+    "verdict": "官方团队署名重写的一手方法论，信息密度极高，涵盖权限、沙箱、云端会话、hook、CI 与多会话编排，并给出可直接复制的配置与 prompt，具备很强的操作性。",
+    "url": "https://mp.weixin.qq.com/s/kCWGtcBeYFWnohMAwR-tQQ",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/2026-12/Claude_Code_%E5%9B%A2%E9%98%9F%E5%8F%91%E5%B8%83%E6%96%B0%E7%89%88%E6%9C%80%E4%BD%B3%E5%AE%9E%E8%B7%B5-kCWGtc.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
     "title": "Anna's Archive 免翻墙网址分享",
     "clippedAt": "2026-12-19 19:56",
     "publishedAt": "2026-12-19",
