@@ -2,6 +2,157 @@
   {
     "source": "x",
     "month": "2026-12",
+    "title": "推荐视频：Gemini 4 Neon 压制对手？",
+    "clippedAt": "2026-12-25 23:18",
+    "publishedAt": "2026-12-24",
+    "priority": "低",
+    "keywords": [
+      "Gemini 4 Neon",
+      "模型对比",
+      "Antigravity",
+      "视频推荐"
+    ],
+    "summary": "作者发帖呼吁花 17 分钟看一段视频，声称把 Gemini 4 Neon 的能力发挥到极致后，在很多场景下明显优于 GPT-6.3 Astra 和 Opus 5.6，并附上所谓的 Antigravity 完整课程链接。正文没有给出任何具体测试、方法或数据，本质上是一条带链接的推荐和引导视频观看的帖子。",
+    "insights": [
+      "对比只有主张没有依据，模型强弱判断需回到具体任务实测",
+      "“把潜力全发挥出来”的说法暗示结论高度依赖提示词和使用技巧"
+    ],
+    "verdict": "只是转发视频链接和吹捧式推荐，没有任何可验证的论据或可操作方法。",
+    "url": "https://x.com/EXM7777/status/2135770336826146830/video/1?Ob=nXuS4358ItKzbxV255Y&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/%E6%8E%A8%E8%8D%90%E8%A7%86%E9%A2%91%EF%BC%9AGemini_4_Neon_%E5%8E%8B%E5%88%B6%E5%AF%B9%E6%89%8B%EF%BC%9F-146830.md"
+  },
+  {
+    "source": "weixin",
+    "month": "2026-12",
+    "title": "8.1 万次下载 Obsidian 知识库插件：Karpathy LLM Wiki 3 步装好",
+    "clippedAt": "2026-12-25 17:30",
+    "publishedAt": "2026-12-25",
+    "priority": "中",
+    "keywords": [
+      "Obsidian",
+      "LLM Wiki",
+      "插件安装教程",
+      "知识管理",
+      "双链笔记",
+      "RAG 与编译式索引"
+    ],
+    "summary": "文章介绍 Obsidian 社区插件 Karpathy LLM Wiki：它把笔记库编译成带双链的百科式页面（实体页、概念页、来源页），作者用 Karpathy 的比喻解释——RAG 像解释器、每次查询都临时去原文里找，LLM Wiki 像编译器、先编译出中间产物供后续查询。查询时靠双链图谱检索，不用向量库、Python 或嵌入模型，答案必须带 [[链接]] 脚注。原文分三层：先用大白话讲原理，再拆插件目录结构与四条规则（原笔记只读、答案必须有引用、手改页面加 reviewed: true 后重建时跳过、自动维护默认关闭），最后给出实测三步：在插件市场安装并启用、填 DeepSeek API Key 并测试连接、把 Wiki 输出语言改为中文后摄入一篇笔记试跑。还列了版本门槛 1.11.4、语言开关分两处、PDF 需开 MinerU、wiki/ 目录名不要改四个常见问题，以及适合与不适合装的三类人。",
+    "insights": [
+      "RAG 在每次查询时都临时去原文里找，这种机制像解释器；LLM Wiki 先把笔记库编译成中间产物，后续查询直接查这套编译结果，这个类比有助于理解长期个人知识库的架构选择。",
+      "不用向量库和嵌入模型，只靠实体页、概念页、来源页加双链图谱检索，就能让 AI 基于你自己的资料回答问题，降低本地部署门槛。",
+      "每条结论强制脚注到 [[链接]] 页面，手改过的页面加 reviewed: true 标记后，重建时会跳过该页面，这种控制权交给用户的策略，值得迁移到其他 AI 生成内容的工作流。",
+      "先用一篇内容完整的笔记试跑，检查引用是否正确、同一概念是否被拆成两页；等确认没问题，再批量摄入，已摄入的文件会自动跳过，既不重复扣费，也便于控制生成质量。"
+    ],
+    "verdict": "这是一篇实操性不错的安装配置教程，三条规则和四个容易出问题的点有复用价值；但核心概念以介绍和复述为主，篇幅多为踩坑清单与引导关注，信息密度一般，适合准备动手时对照操作，而非精读。",
+    "url": "https://mp.weixin.qq.com/s/t-yVvSopGpGiPuMlUvtDng",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/2026-12/8.1_%E4%B8%87%E6%AC%A1%E4%B8%8B%E8%BD%BD_Obsidian_%E7%9F%A5%E8%AF%86%E5%BA%93%E6%8F%92%E4%BB%B6%EF%BC%9AKarpathy_LLM_Wiki_3_%E6%AD%A5%E8%A3%85%E5%A5%BD-t-yVvS.md"
+  },
+  {
+    "source": "weixin",
+    "month": "2026-12",
+    "title": "只带手机出门：Tailscale + Orca 把工位装进口袋",
+    "clippedAt": "2026-12-25 14:27",
+    "publishedAt": "2026-12-24",
+    "priority": "高",
+    "keywords": [
+      "Tailscale",
+      "Orca",
+      "AI agent 远程编排",
+      "点对点 Mesh 网络",
+      "移动办公",
+      "远程开发环境"
+    ],
+    "summary": "文章介绍一套「只带手机远程办公」的工具组合：Tailscale 基于 WireGuard 建点对点 Mesh 虚拟局域网（tailnet），让手机无需公网 IP 和端口映射就能直连家里 Mac，并用 MagicDNS、Tailscale SSH、tailscale serve 完成内网 HTTPS 暴露；Orca 则把 Mac 上的 AI agent、worktree、自动化、bots 变成可远程「呼出」的运行时，通过 orca pair --mobile 扫码配对、orca serve 无界面常驻，手机只负责发指令和看结果。作者给出五步落地流程（装客户端、起运行时、扫码配对、配 SSH 兜底、tailscale serve 内网暴露），并列出四个使用场景（通勤启动任务、咖啡馆做决策、离开工位不断档、工具兜底）和五类坑（休眠断连、Tailscale 未开、同 tailnet 限制、设备撤销、最小权限）。结论是手机不是操作台而是遥控器，算力和环境留在常在线机器上。",
+    "insights": [
+      "移动办公的关键不是把电脑变小，而是把算力留在常在线的主机上，手机只做触发和决策的开关。",
+      "Tailscale 用 tailnet 替代公网暴露和端口转发，安全性来自「只有自己人可达」，而不是依赖绕过它。",
+      "手机屏幕小反而是优点：物理限制逼你只做最关键的判断，把执行交给 agent。",
+      "长期当「分身主机」的前提是被远程那台机器不休眠、不断电，以及定期用 orca pair revoke 清理僵尸设备。"
+    ],
+    "verdict": "提供了具体命令、五步落地流程和安全边界说明，观点（手机是遥控器不是操作台）清晰且可迁移，属于信息密度高、可立即动手的方法论文章。",
+    "url": "https://mp.weixin.qq.com/s/xwMj1tEDmRqHQ6RZ5xn6vg",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/2026-12/%E5%8F%AA%E5%B8%A6%E6%89%8B%E6%9C%BA%E5%87%BA%E9%97%A8%EF%BC%9ATailscale_%2B_Orca_%E6%8A%8A%E5%B7%A5%E4%BD%8D%E8%A3%85%E8%BF%9B%E5%8F%A3%E8%A2%8B-xwMj1t.md"
+  },
+  {
+    "source": "weixin",
+    "month": "2026-12",
+    "title": "如何识别CQAs和CPPs（来自FDA）",
+    "clippedAt": "2026-12-25 14:25",
+    "publishedAt": "2026-12-25",
+    "priority": "低",
+    "keywords": [
+      "CQA 关键质量属性",
+      "CPP 关键工艺参数",
+      "FDA CDER",
+      "QbD 质量源于设计",
+      "工艺验证",
+      "生物药"
+    ],
+    "summary": "这是一篇资源推荐短文，介绍的是 FDA CDER 专家关于如何识别关键质量属性（CQA）和关键工艺参数（CPP）的报告。作者说明该报告发布于2015年，以化药工艺为主要案例，但其方法论原理同样适用于生物药学习者参考。正文几乎没有实质性文字内容，核心信息（PPT 幻灯片）全部以图片形式呈现；文末还附带了“星辰纯视界”小程序的推广，包括专题讨论、法规学习、文献阅读、资料下载等栏目。全文没有对报告内容做任何转述或解读，结论性信息只有一句：报告虽旧，但原理可迁移至生物药。读者若不打开原文逐页查看图片，几乎无法获得任何知识增量。",
+    "insights": [
+      "CQA 与 CPP 的识别是 QbD 与工艺验证体系中的核心步骤：先定义质量属性，再定义控制它的工艺参数。",
+      "2015 年基于化药工艺的 FDA 报告，其识别逻辑对生物药工艺开发同样具有参考价值。",
+      "本文是资料分享，有效信息都在幻灯片图片里；不打开原文几乎无法获得内容本身。"
+    ],
+    "verdict": "正文几乎没有可读文字，核心内容都在无法转写的幻灯片图片中；文末主要为小程序推广，属于资源转发和引流帖，若要精读应直接去找 FDA 原报告。",
+    "url": "https://mp.weixin.qq.com/s/CwHgkDRM3TQy0Tg_xnG_1g",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/2026-12/%E5%A6%82%E4%BD%95%E8%AF%86%E5%88%ABCQAs%E5%92%8CCPPs%EF%BC%88%E6%9D%A5%E8%87%AAFDA%EF%BC%89-CwHgkD.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "8个AI视频制作Skill清单与工作流",
+    "clippedAt": "2026-12-25 12:26",
+    "publishedAt": "2026-12-24",
+    "priority": "中",
+    "keywords": [
+      "AI视频",
+      "Google Flow",
+      "Veo",
+      "Codex",
+      "Agent Skills",
+      "提示词工程"
+    ],
+    "summary": "作者分享了自己用 Google Flow 制作《地球弹珠》的实践，以及给 Codex 安装视频制作 Skill 后整理出的 8 个可收藏的资源，涵盖分镜剧本、提示词优化、专业镜头语言、多镜头连续性、短视频钩子、提示词质检等，并给出了 GitHub 链接。他还提出了一套组合流程：短视频编剧负责创意，分镜 Skill 负责剧本，摄影指导负责镜头，提示词 Skill 负责视觉，连续性 Skill 负责场记，Lint 负责质检，Google Flow 负责生成，Codex 负责后期。另提到一个节省额度的做法：让 GPT 担任导演，指挥 Gemini 操作 Google Flow；作者称已实际跑通，并计划做同一剧本下单 Skill 与多 Skill 协作的对比实验。",
+    "insights": [
+      "AI 视频生成的瓶颈正在从模型能力转向制片流程：分镜、提示词、提示词质检、连续性管理均可拆成独立 Skill 由 Agent 调用。",
+      "多镜头连续性（人物长相、服装、道具方向）是叙事短片能否成立的关键环节，单独做成场记型 Skill 比笼统调参更有效。",
+      "提示词 Lint 在提交前拦截冲突，是控制生成积分成本的可操作手段，这类前置校验值得迁移到其他高成本生成场景。",
+      "作者提出的 Agent 协作方案（GPT 做导演、Gemini 内置浏览器操作 Google Flow）显示浏览器操作型 Agent 正在成为调度生成工具的通用接口。"
+    ],
+    "verdict": "这是一份带链接的资源清单，实操价值在于把 8 个 Skill 按影视工序分工并串联成工作流，但没有给出实测效果对比；是否值得精读取决于你是否正在搭建 AI 视频流水线。",
+    "url": "https://x.com/kezhang4027050/status/2136061072201175389?5F=GOf0VB8D9eBwyZ-yk6c&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/8%E4%B8%AAAI%E8%A7%86%E9%A2%91%E5%88%B6%E4%BD%9CSkill%E6%B8%85%E5%8D%95%E4%B8%8E%E5%B7%A5%E4%BD%9C%E6%B5%81-175389.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "如何像战略天才一样思考：一套把大脑升级到“五维”的认知指南 － Dan Koe 中文翻译 + 读后感",
+    "clippedAt": "2026-12-25 12:21",
+    "publishedAt": "2026-12-24",
+    "priority": "中",
+    "keywords": [
+      "思维层级",
+      "整合理论",
+      "四象限",
+      "身份认同",
+      "认知升级",
+      "战略思考"
+    ],
+    "summary": "本文翻译 Dan Koe 的长文，并附译者读后感。作者认为，愚蠢思考的本质是「过早停止思考」：一旦触到知识边界就关闭大脑；其四个特征是单一视角、机械简化、部落化、从不发问。他把思考拆成三轴：横向的「思维路线」（领域宽度）、纵向的「思维层级」（本能→顺从→个人主义→整合→创造五层）、跨维度的「思维海拔」（各领域层级的平均值）。他用游戏技能树比喻说明：创业者卡关往往源于前置技能（带团队、精力管理、精神危机）没点满。第四维是内在外在×个体集体的四象限，第五维叠加时间与「超越并包含」的演化规律（物质、心智、社会），最后指出真正的拦路虎是身份认同：把观念焊死成「我是谁」，被反驳就觉得生存受威胁。译者结合 37 岁同时承担全职、副业、父母、育儿的中年处境，说明「稳住底线，再给副业加杠杆」的全局视角。",
+    "insights": [
+      "愚蠢思考的判定标准不是智商，而是遇到刺痛自己的观点时是否关闭大脑；「知道」是横向堆知识，「理解」是纵向升级认知系统。",
+      "高阶能力常被其他领域的前置能力卡住：商业到不了整合层，可能缺的是带团队、精力管理或精神层面的答案。",
+      "任何社会议题都可用「内在/外在×个体/集体」四象限拆问，再加时间轴看演化规律；先拉远镜头，再拉近对准原问题找破局点。",
+      "阻碍思考升级的真正原因是身份认同：感到被冒犯的那一刻，恰恰是唯一可操作的升级入口。"
+    ],
+    "verdict": "框架完整且可当自查清单，但内容基本是肯·威尔伯整合理论与螺旋动力学的通俗转述，没有原创论证，适合略读提炼框架而非精读。",
+    "url": "https://x.com/sohochrishk/status/2135936191862370555?2N=c5kltMyEx2X8TX14kfw&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/%E5%A6%82%E4%BD%95%E5%83%8F%E6%88%98%E7%95%A5%E5%A4%A9%E6%89%8D%E4%B8%80%E6%A0%B7%E6%80%9D%E8%80%83%EF%BC%9A%E4%B8%80%E5%A5%97%E6%8A%8A%E5%A4%A7%E8%84%91%E5%8D%87%E7%BA%A7%E5%88%B0%E2%80%9C%E4%BA%94%E7%BB%B4%E2%80%9D%E7%9A%84%E8%AE%A4%E7%9F%A5%E6%8C%87%E5%8D%97_%EF%BC%8D_Dan_Koe_%E4%B8%AD%E6%96%87%E7%BF%BB%E8%AF%91_%2B_%E8%AF%BB%E5%90%8E%E6%84%9F-370555.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
     "title": "Devin 向 ChatGPT 用户送 30 天免费额度",
     "clippedAt": "2026-12-25 07:00",
     "publishedAt": "2026-12-24",
