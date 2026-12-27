@@ -1,52 +1,98 @@
 ---
 draft: true
 reviewNotes:
-  - "正文过短: 2134/13096=16% < 40%"
+  - "正文过短: 3552/13045=27% < 40%"
   - "1 张图没取到，正文里留着「图片暂缺」占位"
-  - "减法模式下篇幅 1,755 字符（原文 16,470，比例 11%）超出 9,058～15,646 字符的区间"
-title: "ELISA 理论基础：抗原表位、抗体亲和力与免疫应答"
+  - "减法模式下篇幅 3,451 字符（原文 16,405，比例 21%）超出 9,023～15,585 字符的区间"
+title: "ELISA 的理论基础：抗原表位、抗体亲和力与亲合力"
 date: 2026-12-27
 category: "02分子表征"
 primaryTag: "02分子表征/相互作用/亲和力Affinity"
-description: "本文整理 ELISA 检测所依赖的几项理论前提：抗原尺寸如何限制可结合位点的数量、抗原-抗体识别的术语体系、亲和力与亲合力的区别，以及免疫应答产物的异质性对检测设计提出的约束。内容按抗原、抗体、免疫应答的顺序展开。"
+description: "ELISA 的检测性能并不只由操作步骤决定，它直接受制于抗原的物理化学性质、表位的分布，以及抗体—抗原结合过程中的两类结合强度。本文梳理这几条理论前提：从抗原尺寸如何限制可结合位点总量，到 affinity 与 avidity 的内涵差异，再到抗体的产生方式与血清稀释如何影响检测"
 tags:
   - "02分子表征/相互作用/亲和力Affinity"
 sourceNotes:
-  - "Analytical technology/ELISA Assay/Chapter-5-Theoretical-Considerations-ZPPCN57P.md"
+  - "Analytical technology/ELISA Assay/ELISA Guidebook-John R. Crowther/Chapter-5-Theoretical-Considerations-ZPPCN57P.md"
 ---
 
-本文整理 ELISA 检测所依赖的几项理论前提：抗原尺寸如何限制可结合位点的数量、抗原-抗体识别的术语体系、亲和力与亲合力的区别，以及免疫应答产物的异质性对检测设计提出的约束。内容按抗原、抗体、免疫应答的顺序展开。
+ELISA 的检测性能并不只由操作步骤决定，它直接受制于抗原的物理化学性质、表位的分布，以及抗体—抗原结合过程中的两类结合强度。本文梳理这几条理论前提：从抗原尺寸如何限制可结合位点总量，到 affinity 与 avidity 的内涵差异，再到抗体的产生方式与血清稀释如何影响检测结果。
 
-## 抗原尺寸与可结合位点数量的估算
+## 抗原尺寸如何限制可结合位点的数量
 
-分子越大，其复杂性越高。Fab 与抗原结合的面积大约是 20nm^2，这也是表位所占的表面积；据此计算分子的球形表面积，再除以 20，即可得到 Fab 结合位点的最大数量。
+分子越大，其复杂性也就越高。
 
-这一估算依赖两个前提：整个表面都具有抗原性，并且分子达到最大结合；前者很少成立 (Crowther, 2009)。它的用途在于计算饱和某一抗原需要多少抗体，或者测量抗体结合量随可用表面的变化 (Crowther, 2009)。
+Fab 结合的面积大概是 20nm^2，也就是 epitope 的表面积；通过计算分子的球形表面积，再把表面积除以 20，可以获得 Fab 结合位点的最大数量。
 
-## 表位、表位型与副位：识别界面的术语体系
+需要明确这一估算的前提：
 
-抗原位点即表位（epitope）。表位型（epitype）指抗原上一个由一组化学结构非常相似的抗体所识别的区域，这类抗体如识别重叠或相互关联表位的 mAb；它也可以理解为同一抗原位点上抗体特异性略有差异的区域 (Crowther, 2009)。抗体一侧与之对应的结合部位称为副位（paratope）。
+> “Such a calculation is based on the facts that the whole surface is antigenic (rarely true) and that the molecules bind maximally” (Crowther, 2009)
 
-## 亲和力与亲合力：单点强度与总体功能亲和力
+也就是说，该计算基于两个假设：整个表面具有抗原性、且分子达到最大结合。但前者很少真实成立。因此，这个数字给出的是理论上限，而不是实际可结合位点数。
 
-亲和力（affinity）指单个表位与副位之间的结合能，即抗原表位与抗体副位在**单一结合位点**上相互作用的强度。它由非共价作用介导，包括氢键、静电作用、范德华力和疏水相互作用，其大小由平衡解离常数（K<sub>D</sub>）定义。
+即便如此，它仍有两项实用价值：计算使某抗原达到饱和所需的抗体量，或测定抗体结合量随可及表面变化的函数关系。
 
-亲合力（avidity）又称功能亲和力，指抗体在所有结合位点上与抗原结合的总强度，也就是与抗原结合的总能量。它代表抗体群与不同抗原位点结合时各个亲和力之和的平均结合能 (Crowther, 2009)；对多克隆血清而言，可以看作血清中异质性抗体与各抗原位点之间所有不同亲和力的总和 (Crowther, 2009)。影响亲合力的因素有三个：结合亲和力、价数，以及抗体与抗原的结构排列。
+## 表位、表位型与互补位
 
-## 抗血清稀释会改变亲合力，进而影响抗原鉴别
+**epitope** 指抗原位点（antigenic site）；**paratope** 指抗体上结合抗原表位的部分。两者共同界定一次结合事件。
 
-血清的亲合力会随稀释而改变，因为稀释可能把某些抗体群稀释掉 (Crowther, 2009)。典型情形是血清中同时存在少量高亲和力抗体和大量低亲和力抗体：在稀释倍数不大的条件下，两类抗体竞争抗原位点，高亲和力抗体优先反应；稀释后高亲和力抗体的浓度下降，最终只剩低亲和力抗体 (Crowther, 2009)。
+在此之上还有一层分类：**epitype**（表位型）。
 
-当用免疫测定比较不同抗血清对某一抗原的差异活性时，这一问题尤为关键；任何血清的稀释都会因其异质性抗体群的动态（各抗体分子的相对浓度与亲和力）而影响鉴别抗原的能力 (Crowther, 2009)。
+> “An epitype is an area on an antigen that is identified by a closely related set of antibodies identifying very similar chemical structures (e.g., mAbs, which define overlapping or interrelated epitopes). An epitype can be regarded as an area identifying slightly different specificities of antibodies reacting with the same antigenic site” (Crowther, 2009)
 
-## 免疫应答中的抗体类型与免疫方式对检测设计的约束
+换言之，epitype 是抗原上的一个区域，由一组化学结构非常相似的抗体识别，例如 overlapping 或 interrelated 的单抗。它描述的其实是同一抗原位点周边抗体特异性的细微差异；在评估抗体对的兼容性时，这一区分比笼统地谈 epitope 更有意义。
 
-抗原刺激产生的是多克隆抗体，且类型不限于 IgG。抗体类型产生的时间顺序见下图 (Crowther, 2009)。
+## 亲和力与亲合力：两个层级的结合强度
+
+### Affinity：单个结合位点的强度
+
+affinity 有两层表述：一是单个 epitope 与 paratope 之间的能量；二是抗原 epitope 与抗体 paratope 在**单一结合位点**处的相互作用强度。抗体分子与抗原决定簇之间的结合能称为亲和力。
+
+其分子基础是非共价相互作用，包括氢键、静电作用、Van der Waals 力与疏水相互作用，并由**平衡解离常数（K_D）**定义。
+
+### Avidity：抗体整体的结合强度
+
+avidity 又称 functional affinity，指一个抗体在各个结合位点上的总结合强度，即与抗原的整体结合能。
+
+> “The avidity represents an average binding energy from the sum of all the individual affinities of a population of antibodies binding to different antigenic sites” (Crowther, 2009)
+
+在血清语境下，这一表述更直白：
+
+> “Avidity can be regarded as the sum of all the different affinities between the heterogeneous antibodies contained in a serum and the various antigenic sites (epitopes)” (Crowther, 2009)
+
+影响 avidity 的因素有三个：1) the binding affinity, 2) valency, and 3) the structural arrangement of the antibody and antigen in question。换言之，单价结合强度只是其中之一；抗体的价数以及抗体与抗原的空间排布同样参与决定整体结果。
+
+## 抗体的产生：多克隆应答与免疫方式
+
+抗原刺激机体产生的是多克隆抗体，且抗体类型并不仅限于 IgG；抗体类型产生的时间顺序见下图。
 
 *[图片暂缺]*<!--missing-image: TMX6RAKJ.png|-->
 
-免疫方式上，被动免疫指直接给予中和抗体；主动免疫指给予抗原，使机体产生保护性抗体。皮下（sc）或肌内（im）注射可以诱导产生多种抗体类型（isotype），因此评估疫苗接种效果时须先决定：采用总抗体检测、isotype-specific assay，还是检测抗原清除。对口服或吸入免疫而言，免疫测定开发者还必须判断：同型抗体（特别是 IgA）的检测是否比总抗体检测更能反映疫苗接种的获益 (Crowther, 2009)。
+(Crowther, 2009)
 
-## 小结：这些概念的适用边界
+就免疫方式而言，被动免疫指直接给予中和抗体；主动免疫指给予抗原，由机体产生保护性抗体。两者的区别决定了检测要回答的问题：前者是血循环中已有多少外源抗体，后者是机体自身应答的强度与类型。
 
-基于球形表面积除数得到的位点数只是理论上限，其两处前提（整个表面均具抗原性、结合达到最大）在实际抗原上通常不成立，因此只适合用来估算饱和用量或局部比较。亲和力与亲合力的区分提示：用多克隆抗血清进行定量时，血清状态与稀释倍数本身就是方法学变量；当不同稀释度下异质性抗体群被选择性稀释时，抗原鉴别能力会随之改变。至于免疫应答一端，抗体类型的多样性决定了“测什么”须先于“怎么测”：总抗体、isotype-specific 抗体与抗原清除检测回答的并非同一个问题。上述讨论停留在原理层面，具体检测体系如何设定浓度-反应关系，需另行论证。
+## 血清稀释会改变亲合力，也会改变抗原辨别力
+
+avidity 并非血清的固有常数：
+
+> “It is important to realize that the avidity of a serum may change on dilution because an operator may be diluting out certain populations of antibodies” (Crowther, 2009)
+
+原文给出的典型情形是：血清中可能含有**少量高亲和力抗体**与**大量低亲和力抗体**。在稀释不大的免疫检测条件下，高、低亲和力抗体竞争抗原位点，高亲和力抗体优先反应；一旦稀释到一定程度，高亲和力抗体的浓度被压低，剩下的便只有低亲和力抗体。作者明确指出，这种问题在以下的比较中尤其重要：用不同抗血清以差异活性比较抗原时。由于异质性抗体群体的动力学（各种抗体分子的相对浓度与亲和力），任何血清的稀释都可能影响其区分抗原的能力。
+
+对方法开发而言，这一点的直接含义是：稀释倍数不只是信号强弱的调节，它可能改变检测所「看到」的抗体组成。
+
+## 免疫途径与检测形式的选择
+
+sc（皮下注射）或 im（肌内注射）等疫苗注射方式可诱导产生多种抗体类型（isotype）；因此，评估疫苗接种效果时，必须在总抗体检测、isotype-specific assay 或直接检测抗原清除之间作出选择。
+
+口服或吸入免疫时，这个问题更突出：
+
+> “The immunoassayist must decide whether an assay for isotype-specific antibodies, notably IgA, may provide deeper insight into the benefits of vaccination than an assay for total antibody” (Crowther, 2009, p. 140)
+
+也就是说，对黏膜途径免疫，检测 isotype-specific 抗体（尤其是 IgA）是否比检测总抗体更能揭示疫苗的获益，是免疫检测设计者必须预先回答的问题。
+
+## 概念的适用边界
+
+上述几组概念各自有明确的前提：位点数估算假设全部表面具抗原性且结合达到最大，只能当作上限使用；affinity 描述单一结合位点，avidity 则是对异质抗体群体的加总或平均，因此它随稀释条件漂移；isotype 谱取决于免疫途径，检测形式的选择必须与免疫方式匹配。
+
+尚未解决的问题在于：avidity 既然随稀释而改变，那么在不同稀释度下比较不同抗血清对抗原的辨别力时，如何区分「抗体谱差异」与「稀释效应」，仍需要在实验设计层面单独交代。
