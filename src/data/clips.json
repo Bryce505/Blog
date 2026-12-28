@@ -1,5 +1,57 @@
 [
   {
+    "source": "x",
+    "month": "2026-12",
+    "title": "每月 28 元用上 Gemini 4 Carbon，日区 Google AI Pro 保姆级 5 步上车教程",
+    "clippedAt": "2026-12-27 17:35",
+    "publishedAt": "2026-11-25",
+    "priority": "中",
+    "keywords": [
+      "Google AI Pro",
+      "日区学生优惠",
+      "SheerID 认证",
+      "Gemini 4 Carbon",
+      "订阅薅羊毛",
+      "风控保号"
+    ],
+    "summary": "文章介绍通过日区学生优惠，以约 ¥720/月（约合 28-33 元/月）开通 Google AI Pro，而非黑五 $99 年付。作者给出的理由是：价格腰斩、按月付费可随时退出、通过年度复验后最长 4 年锁定 75% OFF、还能解锁 Gemini 4 Carbon 与 Antigravity 中的 Gemini 4 系列模型。实操部分列出 5 步：先清理旧区订阅或换全新 Gmail，再用无痕模式测试账号资格，并把支付资料切换到日本，接着绑定外币或虚拟卡（作者推荐 Starryblu 返现卡并通过邀请链接注册），然后挂负责登录节点的日本网络并选择 ¥720/月档，最后完成 SheerID 学生认证并付款；同时提醒不要选 ¥0 的 AI Plus 试用档，因为这会占用优惠资格。文末给出 SheerID 材料避坑点、Telegram 付费代过审 bot 的备用方案以及年度复验、专号专用等保号原则。",
+    "insights": [
+      "日区学生月付在价格和灵活性上优于黑五年付：月付可随时取消，通过年度复验还能长期锁定 75% OFF，避免被年付锁死。",
+      "不要选择 ¥0 的 AI Plus 试用档：免费档是功能缩水的试用版，不仅拿不到 Gemini 4 系列新模型，还会占用账号的学生优惠资格。",
+      "SheerID 审核失败多因材料不规范、姓名、学校、证件三处信息不一致或反复提交，改用英文校名全称、一次性交齐规范材料更有效；地区加学信网截图的旧路径已大面积失效。",
+      "攻略类内容夹带虚拟卡邀请链接与付费代过审 bot，读者需自行评估推广倾向与账号风控、二次验证风险。"
+    ],
+    "verdict": "步骤与避坑细节具体、可操作性强，但本质是带邀请返现的薅羊毛教程，且涉及跨区订阅、代过审等有账号风险的操作，适合有需求时按需查阅而非精读。",
+    "url": "https://x.com/MarkBaii/status/2125442308879597756?Yg=uT9B_UEIfuGD5RUkY2U&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/%E6%AF%8F%E6%9C%88_28_%E5%85%83%E7%94%A8%E4%B8%8A_Gemini_4_Carbon%EF%BC%8C%E6%97%A5%E5%8C%BA_Google_AI_Pro_%E4%BF%9D%E5%A7%86%E7%BA%A7_5_%E6%AD%A5%E4%B8%8A%E8%BD%A6%E6%95%99%E7%A8%8B-597756.md"
+  },
+  {
+    "source": "x",
+    "month": "2026-12",
+    "title": "【中译】90% 的人都用废了 Antigravity：17 分钟吃透 Gemini 4 Neon，实战反超 GPT-6.3 Astra 与 Opus 5.6",
+    "clippedAt": "2026-12-27 11:47",
+    "publishedAt": "2026-12-26",
+    "priority": "高",
+    "keywords": [
+      "Antigravity",
+      "Gemini 4 Neon",
+      "gemini-decision-1",
+      "AGENTS.md",
+      "Skill 模块化",
+      "Agent 工作流"
+    ],
+    "summary": "文章是中译整理自 Machina 一支 17 分钟实战视频，主张把 Gemini 4 Neon 放进 Antigravity、经开源客户端 T3 Code 接入官方 agy CLI，而不是在网页对话框里测模型上限。作者用一套自动扫街获客系统（ATLAS）演示：抓取纽约 36 家商户、体检官网的移动端排版与预订链路，用 0 输出成本的 gemini-decision-1 约 619 毫秒判完 216 项、砍掉 28 家低质线索，再以 Nano Banana 3 和 Veo 3.1 出图出片、Claude Opus 5.5 重做官网，/swarm 并行交付，并用 .agents/hooks.json 硬拦截外发动作。方法上强调 AGENTS.md 压到 50 至 60 行、流程拆成按需加载的 SKILL.md、跨厂商模型互审。",
+    "insights": [
+      "同一模型放进具备读写文件、开浏览器、跑命令与自验收能力的执行底座（Harness），产出与网页聊天框相比天差地别，测模型不能只测对话框。",
+      "生成与判断要分家：创造内容交给生成模型，海选、打分、质检验先用 0 输出 token 的决策模型做前置漏斗，成本与速度形成明显优势。",
+      "上下文精简本身能提升表现：AGENTS.md 只留目录地图、验收命令、模型分工与安全红线，详细流程拆成按需加载的 SKILL.md，避免注意力被稀释。",
+      "安全不能靠自然语言祈祷，要把安全红线写进确定性 Hook，在工具调用前拦截外发动作；重要任务让不同厂商模型互相复核以发现盲区。"
+    ],
+    "verdict": "这是一份少见的、从模型路由到 Hook 防线都给出可复现配置的完整 Agent 工程范式，方法论可迁移到其他业务与工具（文中模型版本名称较新，需自行核对）。",
+    "url": "https://x.com/sky_circle1216/status/2136687256350212497?9W=EjadMeTY6Dc-NCKtmgk&s=19",
+    "snapshot": "https://raw.githubusercontent.com/Bryce505/Notes/master/archive/x/2026-12/%E3%80%90%E4%B8%AD%E8%AF%91%E3%80%9190%25_%E7%9A%84%E4%BA%BA%E9%83%BD%E7%94%A8%E5%BA%9F%E4%BA%86_Antigravity%EF%BC%9A17_%E5%88%86%E9%92%9F%E5%90%83%E9%80%8F_Gemini_4_Neon%EF%BC%8C%E5%AE%9E%E6%88%98%E5%8F%8D%E8%B6%85_GPT-6.-212497.md"
+  },
+  {
     "source": "weixin",
     "month": "2026-12",
     "title": "Obsidian迎来新变化：个人知识库开始成为多个AI Agent的共享记忆",
